@@ -1,0 +1,342 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 342,
+  "height": 176,
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "domain": false,
+      "ticks": false,
+      "gridColor": "#e4e6ed",
+      "labelFontSize": 12,
+      "labelColor": "#415368",
+      "labelPadding": 8,
+      "title": null
+    },
+    "background": "#ffffff"
+  },
+  "params": [
+    {
+      "name": "language",
+      "bind": {
+        "input": "select",
+        "options": [
+          "All",
+          "Swedish",
+          "English",
+          "Arabic",
+          "Spanish",
+          "Chinese",
+          "Hindi",
+          "French",
+          "German",
+          "Portuguese",
+          "Japanese",
+          "Bengali",
+          "Russian",
+          "Korean",
+          "Italian",
+          "Indonesian",
+          "Turkish",
+          "Danish",
+          "Norwegian",
+          "Finnish",
+          "Dutch",
+          "Polish",
+          "Ukrainian",
+          "Urdu",
+          "Persian",
+          "Vietnamese",
+          "Thai",
+          "Filipino",
+          "Swahili",
+          "Tamil",
+          "Hebrew",
+          "Malay",
+          "Punjabi"
+        ]
+      },
+      "value": "All"
+    },
+    {
+      "name": "task",
+      "bind": {
+        "input": "select",
+        "options": [
+          "All",
+          "Support",
+          "Search"
+        ]
+      },
+      "value": "All"
+    }
+  ],
+  "transform": [
+    {
+      "filter": "language === 'All' || datum.language === language"
+    },
+    {
+      "filter": "task === 'All' || datum.task === task"
+    },
+    {
+      "calculate": "datum.draft",
+      "as": "score"
+    }
+  ],
+  "mark": {
+    "type": "bar",
+    "size": 84,
+    "stroke": "#222222",
+    "strokeWidth": 1
+  },
+  "encoding": {
+    "x": {
+      "field": "model",
+      "type": "nominal",
+      "title": "Model",
+      "axis": {
+        "labelAngle": 0
+      }
+    },
+    "y": {
+      "aggregate": "mean",
+      "field": "score",
+      "type": "quantitative",
+      "title": "Pass rate",
+      "axis": {
+        "format": ".0%",
+        "tickCount": 5
+      },
+      "scale": {
+        "domain": [
+          0,
+          1
+        ]
+      }
+    },
+    "color": {
+      "field": "model",
+      "type": "nominal",
+      "scale": {
+        "domain": [
+          "Cedar",
+          "Reed"
+        ],
+        "range": [
+          "#1749a1",
+          "#c45519"
+        ]
+      },
+      "legend": null
+    }
+  },
+  "data": {
+    "values": [
+      {
+        "model": "Cedar",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Cedar",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Cedar",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Cedar",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Cedar",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Cedar",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Cedar",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Cedar",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Cedar",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 0,
+        "draft": 0
+      },
+      {
+        "model": "Cedar",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 0,
+        "draft": 0
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 0
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 0
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 0
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 0,
+        "draft": 0
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Search",
+        "final": 0,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Search",
+        "final": 0,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Search",
+        "final": 0,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "English",
+        "task": "Support",
+        "final": 0,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "English",
+        "task": "Support",
+        "final": 0,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "English",
+        "task": "Support",
+        "final": 0,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "English",
+        "task": "Search",
+        "final": 1,
+        "draft": 0
+      },
+      {
+        "model": "Reed",
+        "language": "English",
+        "task": "Search",
+        "final": 1,
+        "draft": 0
+      },
+      {
+        "model": "Reed",
+        "language": "English",
+        "task": "Search",
+        "final": 1,
+        "draft": 0
+      }
+    ]
+  }
+}

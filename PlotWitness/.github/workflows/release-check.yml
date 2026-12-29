@@ -1,0 +1,47 @@
+name: Private release checks
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SOURCE_DATE_EPOCH: "1798416000"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: Validate distributions in a fresh environment
+        run: |
+          python -m pip install build twine numpy==2.3.5
+          python -m build --outdir dist python
+          python -m twine check --strict dist/*
+          python -m pip install --no-deps dist/*.whl
+          python -m unittest discover -s python/tests
+          plotwitness-lab demo --db "$RUNNER_TEMP/runs.db" --out "$RUNNER_TEMP/history.html"
+      - name: Regenerate public example fixtures and the research analysis
+        run: |
+          python integrations/facts_demo.py
+          plotwitness-facts examples/facts/responses.json --max-unsupported 16 --max-citation-errors 11 --max-losses 0
+          rc=0
+          plotwitness-facts examples/facts/responses.json --max-unsupported 0 || rc=$?
+          test "$rc" = 1
+          python integrations/version_demo.py
+          python research/analyze.py
+          python research/rotation_view.py
+      - name: Verify the offline desktop and standalone views
+        run: |
+          npm ci --ignore-scripts --no-fund --no-audit
+          npm run build
+          npm test
+          git diff --exit-code -- site examples/order/history.json examples/facts research
+          sha256sum dist/* site/index.html site/runs.html research/same-score.html

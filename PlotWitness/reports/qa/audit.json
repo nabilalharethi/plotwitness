@@ -1,0 +1,102 @@
+{
+  "format": "answers",
+  "tests": 2700,
+  "losses": 406,
+  "gains": 665,
+  "balancedGroups": 0,
+  "groups": [
+    {
+      "language": "Arabic",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 249,
+      "passesB": 297,
+      "losses": 159,
+      "gains": 207,
+      "deltaPP": 5.333333333333333
+    },
+    {
+      "language": "English",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 245,
+      "passesB": 342,
+      "losses": 123,
+      "gains": 220,
+      "deltaPP": 10.777777777777779
+    },
+    {
+      "language": "Swedish",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 231,
+      "passesB": 345,
+      "losses": 124,
+      "gains": 238,
+      "deltaPP": 12.666666666666666
+    }
+  ],
+  "study": {
+    "reference": "mT0-small",
+    "candidate": "mT0-base",
+    "passages": 488,
+    "questions": 900,
+    "replicates": 10000,
+    "languages": {
+      "English": {
+        "pairs": 900,
+        "a": 245,
+        "b": 342,
+        "losses": 123,
+        "gains": 220,
+        "delta": 10.778,
+        "ci95": [
+          6.8,
+          14.749
+        ]
+      },
+      "Swedish": {
+        "pairs": 900,
+        "a": 231,
+        "b": 345,
+        "losses": 124,
+        "gains": 238,
+        "delta": 12.667,
+        "ci95": [
+          8.594,
+          16.759
+        ]
+      },
+      "Arabic": {
+        "pairs": 900,
+        "a": 249,
+        "b": 297,
+        "losses": 159,
+        "gains": 207,
+        "delta": 5.333,
+        "ci95": [
+          1.214,
+          9.375
+        ]
+      }
+    },
+    "overall": {
+      "pairs": 2700,
+      "a": 725,
+      "b": 984,
+      "losses": 406,
+      "gains": 665,
+      "delta": 9.593,
+      "ci95": [
+        6.481,
+        12.78
+      ]
+    },
+    "opposite": 53,
+    "englishGainOtherLoss": 25,
+    "bothWrongDifferent": 750
+  }
+}

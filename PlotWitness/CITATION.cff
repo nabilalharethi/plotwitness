@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use PlotWitness, cite this software and the original datasets you used."
+type: software
+authors:
+  - family-names: "Al-Harethi"
+    given-names: "Nabil"
+title: "PlotWitness"
+version: "1.0.0"
+abstract: "Offline inspection of multilingual model responses, source citations and changes in interactive charts."
+keywords:
+  - human-computer interaction
+  - model evaluation
+  - information visualization
+  - regression testing

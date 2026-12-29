@@ -1,0 +1,4 @@
+5ca61f0702c709b9031d17e9e51d20d795e108324f4b8fed0174b6777df9f15f  PlotWitness-1.0.0-Linux-x64.zip
+5260ce04ca3c89e2c5a26e9e923c8916b8214b4e2dcac92e68f456c7c8546fc0  PlotWitness-1.0.0-Windows-x64.zip
+5ccf0b714cd04d4b75b0fe6005b61a421a8307cb98538bc69d1bcd2f6d40c21e  PlotWitness-1.0.0-macOS-AppleSilicon.zip
+4793c53fd8ebde9afce6ebeec09afcc2ec8bf08093da79187098e0b1283c7173  PlotWitness-1.0.0-macOS-Intel.zip

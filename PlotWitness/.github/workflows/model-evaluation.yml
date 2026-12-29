@@ -1,0 +1,43 @@
+name: Model regression checks
+on: [pull_request, push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  sdk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    strategy:
+      matrix:
+        python: ['3.10', '3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install ./python
+      - run: python -m unittest discover -s python/tests -v
+      - name: Check that the demonstration catches a Swedish regression
+        run: |
+          python python/examples/support.py
+          rc=0
+          plotwitness-eval before.csv after.csv --max-slice-drop-pp 5 --json blocked.json || rc=$?
+          test "$rc" = 1
+          python -c "import json; assert json.load(open('blocked.json'))['failures'][0]['language']=='Swedish'"
+      - name: Recompute source-block statistics
+        run: |
+          python integrations/paired_study.py
+          git diff --exit-code -- examples/world/blocks.csv examples/world/paired.json reports/paired.html
+      - name: Compare verified model runs against the committed budgets
+        run: |
+          plotwitness-eval examples/world/mini.csv examples/world/e5.csv \
+            --blocks examples/world/blocks.csv --max-losses 1791 --max-drop-pp 0 \
+            --max-slice-drop-pp 0 --min-slice-size 900 --json regression.json
+      - name: Retain the aggregate decision only
+        if: always() && hashFiles('regression.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: regression-${{ matrix.python }}
+          path: regression.json
+          retention-days: 7

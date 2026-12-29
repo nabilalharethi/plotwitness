@@ -1,0 +1,354 @@
+{
+  "version": 2,
+  "strict": true,
+  "status": "different",
+  "controls": [
+    {
+      "name": "language",
+      "initial": "All",
+      "domain": [
+        "All",
+        "English",
+        "Swedish",
+        "Arabic"
+      ]
+    },
+    {
+      "name": "task",
+      "initial": "All",
+      "domain": [
+        "All",
+        "Evaluation"
+      ]
+    }
+  ],
+  "fields": [],
+  "originalRows": 2700,
+  "total": "8",
+  "complete": true,
+  "nonempty": true,
+  "checked": 8,
+  "different": 8,
+  "first": 0,
+  "records": [
+    {
+      "values": {
+        "language": "All",
+        "task": "All"
+      },
+      "changes": {},
+      "left": [
+        "Model: A / B; Pass rate: 27.74%; model: A / B  ·  y=0.277407407407 (higher up)"
+      ],
+      "right": [
+        "Model: A / B; Pass rate: 29.56%; model: A / B  ·  y=0.295555555556 (higher up)"
+      ],
+      "diff": [
+        {
+          "label": "Model: A / B; Pass rate: 27.74%; model: A / B  ·  y=0.277407407407 (higher up)",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: A / B; Pass rate: 29.56%; model: A / B  ·  y=0.295555555556 (higher up)",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "English",
+        "task": "All"
+      },
+      "changes": {
+        "language": "English"
+      },
+      "left": [
+        "Model: A / B; Pass rate: 28.33%; model: A / B  ·  y=0.283333333333 (higher up)"
+      ],
+      "right": [
+        "Model: A / B; Pass rate: 28.89%; model: A / B  ·  y=0.288888888889 (higher up)"
+      ],
+      "diff": [
+        {
+          "label": "Model: A / B; Pass rate: 28.33%; model: A / B  ·  y=0.283333333333 (higher up)",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: A / B; Pass rate: 28.89%; model: A / B  ·  y=0.288888888889 (higher up)",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Swedish",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Swedish"
+      },
+      "left": [
+        "Model: A / B; Pass rate: 27.67%; model: A / B  ·  y=0.276666666667 (higher up)"
+      ],
+      "right": [
+        "Model: A / B; Pass rate: 30.89%; model: A / B  ·  y=0.308888888889 (higher up)"
+      ],
+      "diff": [
+        {
+          "label": "Model: A / B; Pass rate: 27.67%; model: A / B  ·  y=0.276666666667 (higher up)",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: A / B; Pass rate: 30.89%; model: A / B  ·  y=0.308888888889 (higher up)",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Arabic",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Arabic"
+      },
+      "left": [
+        "Model: A / B; Pass rate: 27.22%; model: A / B  ·  y=0.272222222222 (higher up)"
+      ],
+      "right": [
+        "Model: A / B; Pass rate: 28.89%; model: A / B  ·  y=0.288888888889 (higher up)"
+      ],
+      "diff": [
+        {
+          "label": "Model: A / B; Pass rate: 27.22%; model: A / B  ·  y=0.272222222222 (higher up)",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: A / B; Pass rate: 28.89%; model: A / B  ·  y=0.288888888889 (higher up)",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "All",
+        "task": "Evaluation"
+      },
+      "changes": {
+        "task": "Evaluation"
+      },
+      "left": [
+        "Model: A / B; Pass rate: 27.74%; model: A / B  ·  y=0.277407407407 (higher up)"
+      ],
+      "right": [
+        "Model: A / B; Pass rate: 29.56%; model: A / B  ·  y=0.295555555556 (higher up)"
+      ],
+      "diff": [
+        {
+          "label": "Model: A / B; Pass rate: 27.74%; model: A / B  ·  y=0.277407407407 (higher up)",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: A / B; Pass rate: 29.56%; model: A / B  ·  y=0.295555555556 (higher up)",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "English",
+        "task": "Evaluation"
+      },
+      "changes": {
+        "language": "English",
+        "task": "Evaluation"
+      },
+      "left": [
+        "Model: A / B; Pass rate: 28.33%; model: A / B  ·  y=0.283333333333 (higher up)"
+      ],
+      "right": [
+        "Model: A / B; Pass rate: 28.89%; model: A / B  ·  y=0.288888888889 (higher up)"
+      ],
+      "diff": [
+        {
+          "label": "Model: A / B; Pass rate: 28.33%; model: A / B  ·  y=0.283333333333 (higher up)",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: A / B; Pass rate: 28.89%; model: A / B  ·  y=0.288888888889 (higher up)",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Swedish",
+        "task": "Evaluation"
+      },
+      "changes": {
+        "language": "Swedish",
+        "task": "Evaluation"
+      },
+      "left": [
+        "Model: A / B; Pass rate: 27.67%; model: A / B  ·  y=0.276666666667 (higher up)"
+      ],
+      "right": [
+        "Model: A / B; Pass rate: 30.89%; model: A / B  ·  y=0.308888888889 (higher up)"
+      ],
+      "diff": [
+        {
+          "label": "Model: A / B; Pass rate: 27.67%; model: A / B  ·  y=0.276666666667 (higher up)",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: A / B; Pass rate: 30.89%; model: A / B  ·  y=0.308888888889 (higher up)",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Arabic",
+        "task": "Evaluation"
+      },
+      "changes": {
+        "language": "Arabic",
+        "task": "Evaluation"
+      },
+      "left": [
+        "Model: A / B; Pass rate: 27.22%; model: A / B  ·  y=0.272222222222 (higher up)"
+      ],
+      "right": [
+        "Model: A / B; Pass rate: 28.89%; model: A / B  ·  y=0.288888888889 (higher up)"
+      ],
+      "diff": [
+        {
+          "label": "Model: A / B; Pass rate: 27.22%; model: A / B  ·  y=0.272222222222 (higher up)",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: A / B; Pass rate: 28.89%; model: A / B  ·  y=0.288888888889 (higher up)",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    }
+  ],
+  "audit": {
+    "format": "answers",
+    "tests": 2700,
+    "losses": 360,
+    "gains": 409,
+    "balancedGroups": 0,
+    "groups": [
+      {
+        "language": "English",
+        "task": "Evaluation",
+        "model": "A / B",
+        "n": 900,
+        "passesA": 255,
+        "passesB": 260,
+        "losses": 113,
+        "gains": 118,
+        "deltaPP": 0.5555555555555556
+      },
+      {
+        "language": "Arabic",
+        "task": "Evaluation",
+        "model": "A / B",
+        "n": 900,
+        "passesA": 245,
+        "passesB": 260,
+        "losses": 123,
+        "gains": 138,
+        "deltaPP": 1.6666666666666667
+      },
+      {
+        "language": "Swedish",
+        "task": "Evaluation",
+        "model": "A / B",
+        "n": 900,
+        "passesA": 249,
+        "passesB": 278,
+        "losses": 124,
+        "gains": 153,
+        "deltaPP": 3.2222222222222223
+      }
+    ],
+    "study": {
+      "reference": "MiniLM",
+      "candidate": "E5-small",
+      "passages": 488,
+      "questions": 900,
+      "replicates": 10000,
+      "languages": {
+        "English": {
+          "pairs": 900,
+          "a": 255,
+          "b": 260,
+          "losses": 113,
+          "gains": 118,
+          "delta": 0.556,
+          "ci95": [
+            -2.769,
+            3.88
+          ]
+        },
+        "Swedish": {
+          "pairs": 900,
+          "a": 249,
+          "b": 278,
+          "losses": 124,
+          "gains": 153,
+          "delta": 3.222,
+          "ci95": [
+            -0.439,
+            6.793
+          ]
+        },
+        "Arabic": {
+          "pairs": 900,
+          "a": 245,
+          "b": 260,
+          "losses": 123,
+          "gains": 138,
+          "delta": 1.667,
+          "ci95": [
+            -1.78,
+            5.257
+          ]
+        }
+      },
+      "overall": {
+        "pairs": 2700,
+        "a": 749,
+        "b": 798,
+        "losses": 360,
+        "gains": 409,
+        "delta": 1.815,
+        "ci95": [
+          -0.438,
+          4.083
+        ]
+      },
+      "opposite": 78,
+      "englishGainOtherLoss": 24,
+      "bothWrongDifferent": 644
+    }
+  }
+}

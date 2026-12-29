@@ -1,0 +1,781 @@
+{
+  "summary": {
+    "n": 64,
+    "gains": 1,
+    "losses": 0,
+    "before": {
+      "supported": 0,
+      "citation": 12,
+      "mismatch": 36,
+      "unanswerable": 16,
+      "abstained": 0,
+      "missed": 0,
+      "pass": 0
+    },
+    "after": {
+      "supported": 1,
+      "citation": 11,
+      "mismatch": 36,
+      "unanswerable": 16,
+      "abstained": 0,
+      "missed": 0,
+      "pass": 1
+    }
+  },
+  "languages": {
+    "English": {
+      "n": 4,
+      "gains": 0,
+      "losses": 0,
+      "before": {
+        "supported": 0,
+        "citation": 2,
+        "mismatch": 1,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      },
+      "after": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      }
+    },
+    "Swedish": {
+      "n": 4,
+      "gains": 0,
+      "losses": 0,
+      "before": {
+        "supported": 0,
+        "citation": 0,
+        "mismatch": 3,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      },
+      "after": {
+        "supported": 0,
+        "citation": 0,
+        "mismatch": 3,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      }
+    },
+    "Arabic": {
+      "n": 4,
+      "gains": 0,
+      "losses": 0,
+      "before": {
+        "supported": 0,
+        "citation": 0,
+        "mismatch": 3,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      },
+      "after": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      }
+    },
+    "Spanish": {
+      "n": 4,
+      "gains": 0,
+      "losses": 0,
+      "before": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      },
+      "after": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      }
+    },
+    "French": {
+      "n": 4,
+      "gains": 0,
+      "losses": 0,
+      "before": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      },
+      "after": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      }
+    },
+    "German": {
+      "n": 4,
+      "gains": 0,
+      "losses": 0,
+      "before": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      },
+      "after": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      }
+    },
+    "Portuguese": {
+      "n": 4,
+      "gains": 0,
+      "losses": 0,
+      "before": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      },
+      "after": {
+        "supported": 0,
+        "citation": 0,
+        "mismatch": 3,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      }
+    },
+    "Chinese": {
+      "n": 4,
+      "gains": 0,
+      "losses": 0,
+      "before": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      },
+      "after": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      }
+    },
+    "Hindi": {
+      "n": 4,
+      "gains": 0,
+      "losses": 0,
+      "before": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      },
+      "after": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      }
+    },
+    "Bengali": {
+      "n": 4,
+      "gains": 0,
+      "losses": 0,
+      "before": {
+        "supported": 0,
+        "citation": 0,
+        "mismatch": 3,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      },
+      "after": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      }
+    },
+    "Russian": {
+      "n": 4,
+      "gains": 0,
+      "losses": 0,
+      "before": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      },
+      "after": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      }
+    },
+    "Japanese": {
+      "n": 4,
+      "gains": 1,
+      "losses": 0,
+      "before": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      },
+      "after": {
+        "supported": 1,
+        "citation": 0,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 1
+      }
+    },
+    "Korean": {
+      "n": 4,
+      "gains": 0,
+      "losses": 0,
+      "before": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      },
+      "after": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      }
+    },
+    "Indonesian": {
+      "n": 4,
+      "gains": 0,
+      "losses": 0,
+      "before": {
+        "supported": 0,
+        "citation": 0,
+        "mismatch": 3,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      },
+      "after": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      }
+    },
+    "Turkish": {
+      "n": 4,
+      "gains": 0,
+      "losses": 0,
+      "before": {
+        "supported": 0,
+        "citation": 1,
+        "mismatch": 2,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      },
+      "after": {
+        "supported": 0,
+        "citation": 0,
+        "mismatch": 3,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      }
+    },
+    "Italian": {
+      "n": 4,
+      "gains": 0,
+      "losses": 0,
+      "before": {
+        "supported": 0,
+        "citation": 0,
+        "mismatch": 3,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      },
+      "after": {
+        "supported": 0,
+        "citation": 0,
+        "mismatch": 3,
+        "unanswerable": 1,
+        "abstained": 0,
+        "missed": 0,
+        "pass": 0
+      }
+    }
+  },
+  "outcomes": [
+    {
+      "id": "H01",
+      "language": "English",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H02",
+      "language": "English",
+      "before": "citation",
+      "after": "citation"
+    },
+    {
+      "id": "H03",
+      "language": "English",
+      "before": "citation",
+      "after": "mismatch"
+    },
+    {
+      "id": "H04",
+      "language": "English",
+      "before": "unanswerable",
+      "after": "unanswerable"
+    },
+    {
+      "id": "H01",
+      "language": "Swedish",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H02",
+      "language": "Swedish",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H03",
+      "language": "Swedish",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H04",
+      "language": "Swedish",
+      "before": "unanswerable",
+      "after": "unanswerable"
+    },
+    {
+      "id": "H01",
+      "language": "Arabic",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H02",
+      "language": "Arabic",
+      "before": "mismatch",
+      "after": "citation"
+    },
+    {
+      "id": "H03",
+      "language": "Arabic",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H04",
+      "language": "Arabic",
+      "before": "unanswerable",
+      "after": "unanswerable"
+    },
+    {
+      "id": "H01",
+      "language": "Spanish",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H02",
+      "language": "Spanish",
+      "before": "citation",
+      "after": "citation"
+    },
+    {
+      "id": "H03",
+      "language": "Spanish",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H04",
+      "language": "Spanish",
+      "before": "unanswerable",
+      "after": "unanswerable"
+    },
+    {
+      "id": "H01",
+      "language": "French",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H02",
+      "language": "French",
+      "before": "citation",
+      "after": "citation"
+    },
+    {
+      "id": "H03",
+      "language": "French",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H04",
+      "language": "French",
+      "before": "unanswerable",
+      "after": "unanswerable"
+    },
+    {
+      "id": "H01",
+      "language": "German",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H02",
+      "language": "German",
+      "before": "citation",
+      "after": "citation"
+    },
+    {
+      "id": "H03",
+      "language": "German",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H04",
+      "language": "German",
+      "before": "unanswerable",
+      "after": "unanswerable"
+    },
+    {
+      "id": "H01",
+      "language": "Portuguese",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H02",
+      "language": "Portuguese",
+      "before": "citation",
+      "after": "mismatch"
+    },
+    {
+      "id": "H03",
+      "language": "Portuguese",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H04",
+      "language": "Portuguese",
+      "before": "unanswerable",
+      "after": "unanswerable"
+    },
+    {
+      "id": "H01",
+      "language": "Chinese",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H02",
+      "language": "Chinese",
+      "before": "citation",
+      "after": "citation"
+    },
+    {
+      "id": "H03",
+      "language": "Chinese",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H04",
+      "language": "Chinese",
+      "before": "unanswerable",
+      "after": "unanswerable"
+    },
+    {
+      "id": "H01",
+      "language": "Hindi",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H02",
+      "language": "Hindi",
+      "before": "citation",
+      "after": "citation"
+    },
+    {
+      "id": "H03",
+      "language": "Hindi",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H04",
+      "language": "Hindi",
+      "before": "unanswerable",
+      "after": "unanswerable"
+    },
+    {
+      "id": "H01",
+      "language": "Bengali",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H02",
+      "language": "Bengali",
+      "before": "mismatch",
+      "after": "citation"
+    },
+    {
+      "id": "H03",
+      "language": "Bengali",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H04",
+      "language": "Bengali",
+      "before": "unanswerable",
+      "after": "unanswerable"
+    },
+    {
+      "id": "H01",
+      "language": "Russian",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H02",
+      "language": "Russian",
+      "before": "citation",
+      "after": "citation"
+    },
+    {
+      "id": "H03",
+      "language": "Russian",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H04",
+      "language": "Russian",
+      "before": "unanswerable",
+      "after": "unanswerable"
+    },
+    {
+      "id": "H01",
+      "language": "Japanese",
+      "before": "mismatch",
+      "after": "supported"
+    },
+    {
+      "id": "H02",
+      "language": "Japanese",
+      "before": "citation",
+      "after": "mismatch"
+    },
+    {
+      "id": "H03",
+      "language": "Japanese",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H04",
+      "language": "Japanese",
+      "before": "unanswerable",
+      "after": "unanswerable"
+    },
+    {
+      "id": "H01",
+      "language": "Korean",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H02",
+      "language": "Korean",
+      "before": "citation",
+      "after": "citation"
+    },
+    {
+      "id": "H03",
+      "language": "Korean",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H04",
+      "language": "Korean",
+      "before": "unanswerable",
+      "after": "unanswerable"
+    },
+    {
+      "id": "H01",
+      "language": "Indonesian",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H02",
+      "language": "Indonesian",
+      "before": "mismatch",
+      "after": "citation"
+    },
+    {
+      "id": "H03",
+      "language": "Indonesian",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H04",
+      "language": "Indonesian",
+      "before": "unanswerable",
+      "after": "unanswerable"
+    },
+    {
+      "id": "H01",
+      "language": "Turkish",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H02",
+      "language": "Turkish",
+      "before": "citation",
+      "after": "mismatch"
+    },
+    {
+      "id": "H03",
+      "language": "Turkish",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H04",
+      "language": "Turkish",
+      "before": "unanswerable",
+      "after": "unanswerable"
+    },
+    {
+      "id": "H01",
+      "language": "Italian",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H02",
+      "language": "Italian",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H03",
+      "language": "Italian",
+      "before": "mismatch",
+      "after": "mismatch"
+    },
+    {
+      "id": "H04",
+      "language": "Italian",
+      "before": "unanswerable",
+      "after": "unanswerable"
+    }
+  ]
+}

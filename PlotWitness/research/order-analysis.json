@@ -1,0 +1,175 @@
+{
+  "mt0-small": {
+    "pilot": {
+      "n": 512,
+      "changed": 511,
+      "same_letter": 292,
+      "original": 135,
+      "always": 0,
+      "ever": 452,
+      "changed_but_never_correct": 59,
+      "counts_by_layout": [
+        135,
+        128,
+        158,
+        125
+      ],
+      "counts_correct_0_to_4": [
+        60,
+        366,
+        78,
+        8,
+        0
+      ],
+      "switch_interval_pct": [
+        99.41,
+        100.0
+      ]
+    },
+    "replication": {
+      "n": 512,
+      "changed": 512,
+      "same_letter": 287,
+      "original": 142,
+      "always": 0,
+      "ever": 447,
+      "changed_but_never_correct": 65,
+      "counts_by_layout": [
+        142,
+        118,
+        111,
+        152
+      ],
+      "counts_correct_0_to_4": [
+        65,
+        377,
+        64,
+        6,
+        0
+      ],
+      "switch_interval_pct": [
+        100.0,
+        100.0
+      ]
+    },
+    "pooled": {
+      "n": 1024,
+      "changed": 1023,
+      "same_letter": 579,
+      "original": 277,
+      "always": 0,
+      "ever": 899,
+      "changed_but_never_correct": 124,
+      "counts_by_layout": [
+        277,
+        246,
+        269,
+        277
+      ],
+      "counts_correct_0_to_4": [
+        125,
+        743,
+        142,
+        14,
+        0
+      ],
+      "switch_interval_pct": [
+        99.71,
+        100.0
+      ]
+    }
+  },
+  "mt0-base": {
+    "pilot": {
+      "n": 512,
+      "changed": 364,
+      "same_letter": 79,
+      "original": 183,
+      "always": 72,
+      "ever": 345,
+      "changed_but_never_correct": 91,
+      "counts_by_layout": [
+        183,
+        168,
+        189,
+        161
+      ],
+      "counts_correct_0_to_4": [
+        167,
+        176,
+        54,
+        43,
+        72
+      ],
+      "switch_interval_pct": [
+        61.72,
+        80.08
+      ]
+    },
+    "replication": {
+      "n": 512,
+      "changed": 430,
+      "same_letter": 78,
+      "original": 171,
+      "always": 53,
+      "ever": 372,
+      "changed_but_never_correct": 111,
+      "counts_by_layout": [
+        171,
+        184,
+        192,
+        160
+      ],
+      "counts_correct_0_to_4": [
+        140,
+        187,
+        88,
+        44,
+        53
+      ],
+      "switch_interval_pct": [
+        75.98,
+        90.82
+      ]
+    },
+    "pooled": {
+      "n": 1024,
+      "changed": 794,
+      "same_letter": 157,
+      "original": 354,
+      "always": 125,
+      "ever": 717,
+      "changed_but_never_correct": 202,
+      "counts_by_layout": [
+        354,
+        352,
+        381,
+        321
+      ],
+      "counts_correct_0_to_4": [
+        307,
+        363,
+        142,
+        87,
+        125
+      ],
+      "switch_interval_pct": [
+        71.39,
+        83.3
+      ]
+    }
+  },
+  "paired_difference_pp": {
+    "small_minus_base": 22.36,
+    "interval": [
+      16.6,
+      28.52
+    ]
+  },
+  "method": {
+    "seed": 20261229,
+    "draws": 10000,
+    "strata": "sample and original correct letter",
+    "unit": "question with all languages, models and rotations"
+  }
+}

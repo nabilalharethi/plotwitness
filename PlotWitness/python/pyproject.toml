@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plotwitness"
+version = "1.0.0"
+description = "Compare paired model predictions, inspect regressions offline and enforce evaluation budgets."
+authors = [{ name = "Nabil Al-Harethi" }]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+classifiers = ["Private :: Do Not Upload"]
+
+[project.scripts]
+plotwitness-lab = "plotwitness.lab:main"
+plotwitness-facts = "plotwitness.facts:main"
+plotwitness-eval = "plotwitness.__main__:main"
+
+[tool.setuptools]
+packages = ["plotwitness"]
+
+[tool.setuptools.package-data]
+plotwitness = ["review.html", "history.html", "facts.html"]

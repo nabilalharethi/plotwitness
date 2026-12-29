@@ -1,0 +1,1704 @@
+{
+  "format": "answers",
+  "tests": 14400,
+  "losses": 1791,
+  "gains": 2264,
+  "balancedGroups": 0,
+  "groups": [
+    {
+      "language": "English",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 255,
+      "passesB": 260,
+      "losses": 113,
+      "gains": 118,
+      "deltaPP": 0.5555555555555556
+    },
+    {
+      "language": "Indonesian",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 244,
+      "passesB": 258,
+      "losses": 110,
+      "gains": 124,
+      "deltaPP": 1.5555555555555556
+    },
+    {
+      "language": "Chinese",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 246,
+      "passesB": 260,
+      "losses": 107,
+      "gains": 121,
+      "deltaPP": 1.5555555555555556
+    },
+    {
+      "language": "Arabic",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 245,
+      "passesB": 260,
+      "losses": 123,
+      "gains": 138,
+      "deltaPP": 1.6666666666666667
+    },
+    {
+      "language": "Bengali",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 238,
+      "passesB": 254,
+      "losses": 160,
+      "gains": 176,
+      "deltaPP": 1.7777777777777777
+    },
+    {
+      "language": "Turkish",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 250,
+      "passesB": 270,
+      "losses": 106,
+      "gains": 126,
+      "deltaPP": 2.2222222222222223
+    },
+    {
+      "language": "Korean",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 252,
+      "passesB": 277,
+      "losses": 117,
+      "gains": 142,
+      "deltaPP": 2.7777777777777777
+    },
+    {
+      "language": "Swedish",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 249,
+      "passesB": 278,
+      "losses": 124,
+      "gains": 153,
+      "deltaPP": 3.2222222222222223
+    },
+    {
+      "language": "Japanese",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 267,
+      "passesB": 304,
+      "losses": 117,
+      "gains": 154,
+      "deltaPP": 4.111111111111111
+    },
+    {
+      "language": "Hindi",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 243,
+      "passesB": 280,
+      "losses": 111,
+      "gains": 148,
+      "deltaPP": 4.111111111111111
+    },
+    {
+      "language": "Russian",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 251,
+      "passesB": 290,
+      "losses": 110,
+      "gains": 149,
+      "deltaPP": 4.333333333333333
+    },
+    {
+      "language": "French",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 242,
+      "passesB": 281,
+      "losses": 98,
+      "gains": 137,
+      "deltaPP": 4.333333333333333
+    },
+    {
+      "language": "German",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 246,
+      "passesB": 286,
+      "losses": 98,
+      "gains": 138,
+      "deltaPP": 4.444444444444445
+    },
+    {
+      "language": "Portuguese",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 237,
+      "passesB": 278,
+      "losses": 111,
+      "gains": 152,
+      "deltaPP": 4.555555555555555
+    },
+    {
+      "language": "Italian",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 230,
+      "passesB": 279,
+      "losses": 99,
+      "gains": 148,
+      "deltaPP": 5.444444444444445
+    },
+    {
+      "language": "Spanish",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 229,
+      "passesB": 282,
+      "losses": 87,
+      "gains": 140,
+      "deltaPP": 5.888888888888889
+    }
+  ],
+  "study": {
+    "reference": "MiniLM",
+    "candidate": "E5-small",
+    "passages": 488,
+    "questions": 900,
+    "replicates": 10000,
+    "languages": {
+      "English": {
+        "pairs": 900,
+        "a": 255,
+        "b": 260,
+        "losses": 113,
+        "gains": 118,
+        "delta": 0.556,
+        "ci95": [
+          -2.769,
+          3.88
+        ],
+        "p": 0.7934956850753797,
+        "adjustedP": 1
+      },
+      "Swedish": {
+        "pairs": 900,
+        "a": 249,
+        "b": 278,
+        "losses": 124,
+        "gains": 153,
+        "delta": 3.222,
+        "ci95": [
+          -0.439,
+          6.793
+        ],
+        "p": 0.0958768993348875,
+        "adjustedP": 0.7670151946791
+      },
+      "Arabic": {
+        "pairs": 900,
+        "a": 245,
+        "b": 260,
+        "losses": 123,
+        "gains": 138,
+        "delta": 1.667,
+        "ci95": [
+          -1.78,
+          5.257
+        ],
+        "p": 0.3900842255313396,
+        "adjustedP": 1
+      },
+      "Spanish": {
+        "pairs": 900,
+        "a": 229,
+        "b": 282,
+        "losses": 87,
+        "gains": 140,
+        "delta": 5.889,
+        "ci95": [
+          2.655,
+          9.163
+        ],
+        "p": 0.0005100026875961611,
+        "adjustedP": 0.008160043001538577
+      },
+      "French": {
+        "pairs": 900,
+        "a": 242,
+        "b": 281,
+        "losses": 98,
+        "gains": 137,
+        "delta": 4.333,
+        "ci95": [
+          0.906,
+          7.659
+        ],
+        "p": 0.014122065027087564,
+        "adjustedP": 0.18358684535213834
+      },
+      "German": {
+        "pairs": 900,
+        "a": 246,
+        "b": 286,
+        "losses": 98,
+        "gains": 138,
+        "delta": 4.444,
+        "ci95": [
+          1.218,
+          7.675
+        ],
+        "p": 0.009259189543011434,
+        "adjustedP": 0.12962865360216008
+      },
+      "Portuguese": {
+        "pairs": 900,
+        "a": 237,
+        "b": 278,
+        "losses": 111,
+        "gains": 152,
+        "delta": 4.556,
+        "ci95": [
+          0.893,
+          8.26
+        ],
+        "p": 0.01718066741392443,
+        "adjustedP": 0.20482795952131055
+      },
+      "Chinese": {
+        "pairs": 900,
+        "a": 246,
+        "b": 260,
+        "losses": 107,
+        "gains": 121,
+        "delta": 1.556,
+        "ci95": [
+          -1.657,
+          4.72
+        ],
+        "p": 0.3699299644914316,
+        "adjustedP": 1
+      },
+      "Hindi": {
+        "pairs": 900,
+        "a": 243,
+        "b": 280,
+        "losses": 111,
+        "gains": 148,
+        "delta": 4.111,
+        "ci95": [
+          0.557,
+          7.65
+        ],
+        "p": 0.027325589848584592,
+        "adjustedP": 0.27321458569065205
+      },
+      "Bengali": {
+        "pairs": 900,
+        "a": 238,
+        "b": 254,
+        "losses": 160,
+        "gains": 176,
+        "delta": 1.778,
+        "ci95": [
+          -2.308,
+          5.896
+        ],
+        "p": 0.4270206228013014,
+        "adjustedP": 1
+      },
+      "Russian": {
+        "pairs": 900,
+        "a": 251,
+        "b": 290,
+        "losses": 110,
+        "gains": 149,
+        "delta": 4.333,
+        "ci95": [
+          0.9,
+          7.762
+        ],
+        "p": 0.01706899662677588,
+        "adjustedP": 0.20482795952131055
+      },
+      "Japanese": {
+        "pairs": 900,
+        "a": 267,
+        "b": 304,
+        "losses": 117,
+        "gains": 154,
+        "delta": 4.111,
+        "ci95": [
+          0.553,
+          7.667
+        ],
+        "p": 0.027321458569065205,
+        "adjustedP": 0.27321458569065205
+      },
+      "Korean": {
+        "pairs": 900,
+        "a": 252,
+        "b": 277,
+        "losses": 117,
+        "gains": 142,
+        "delta": 2.778,
+        "ci95": [
+          -0.777,
+          6.187
+        ],
+        "p": 0.14184923204849906,
+        "adjustedP": 0.9929446243394934
+      },
+      "Indonesian": {
+        "pairs": 900,
+        "a": 244,
+        "b": 258,
+        "losses": 110,
+        "gains": 124,
+        "delta": 1.556,
+        "ci95": [
+          -1.804,
+          4.878
+        ],
+        "p": 0.3936366603929702,
+        "adjustedP": 1
+      },
+      "Turkish": {
+        "pairs": 900,
+        "a": 250,
+        "b": 270,
+        "losses": 106,
+        "gains": 126,
+        "delta": 2.222,
+        "ci95": [
+          -1.002,
+          5.408
+        ],
+        "p": 0.20023288321083602,
+        "adjustedP": 1
+      },
+      "Italian": {
+        "pairs": 900,
+        "a": 230,
+        "b": 279,
+        "losses": 99,
+        "gains": 148,
+        "delta": 5.444,
+        "ci95": [
+          2.227,
+          8.691
+        ],
+        "p": 0.0012372998231308372,
+        "adjustedP": 0.018559497346962557
+      }
+    },
+    "overall": {
+      "pairs": 14400,
+      "a": 3924,
+      "b": 4397,
+      "losses": 1791,
+      "gains": 2264,
+      "delta": 3.285,
+      "ci95": [
+        1.709,
+        4.931
+      ],
+      "p": 0.00007385108180935848
+    },
+    "opposite": 431,
+    "englishGainOtherLoss": 71,
+    "bothWrongDifferent": 3554,
+    "order": {
+      "questions": 64,
+      "languages": [
+        "English",
+        "Swedish",
+        "Arabic",
+        "Spanish",
+        "French",
+        "German",
+        "Portuguese",
+        "Chinese",
+        "Hindi",
+        "Bengali",
+        "Russian",
+        "Japanese",
+        "Korean",
+        "Indonesian",
+        "Turkish",
+        "Italian"
+      ],
+      "layouts": 4,
+      "models": {
+        "mT0-small": {
+          "languages": {
+            "English": {
+              "cases": 64,
+              "originalCorrect": 17,
+              "allCorrect": 0,
+              "stableWrong": 0,
+              "changed": 64,
+              "sameSlot": 28,
+              "correctPicks": 72,
+              "lost": 17,
+              "recovered": 37
+            },
+            "Swedish": {
+              "cases": 64,
+              "originalCorrect": 12,
+              "allCorrect": 0,
+              "stableWrong": 0,
+              "changed": 64,
+              "sameSlot": 33,
+              "correctPicks": 61,
+              "lost": 12,
+              "recovered": 42
+            },
+            "Arabic": {
+              "cases": 64,
+              "originalCorrect": 17,
+              "allCorrect": 0,
+              "stableWrong": 0,
+              "changed": 64,
+              "sameSlot": 31,
+              "correctPicks": 73,
+              "lost": 17,
+              "recovered": 40
+            },
+            "Spanish": {
+              "cases": 64,
+              "originalCorrect": 17,
+              "allCorrect": 0,
+              "stableWrong": 0,
+              "changed": 64,
+              "sameSlot": 30,
+              "correctPicks": 70,
+              "lost": 17,
+              "recovered": 36
+            },
+            "French": {
+              "cases": 64,
+              "originalCorrect": 16,
+              "allCorrect": 0,
+              "stableWrong": 0,
+              "changed": 64,
+              "sameSlot": 43,
+              "correctPicks": 62,
+              "lost": 16,
+              "recovered": 42
+            },
+            "German": {
+              "cases": 64,
+              "originalCorrect": 21,
+              "allCorrect": 0,
+              "stableWrong": 0,
+              "changed": 64,
+              "sameSlot": 35,
+              "correctPicks": 67,
+              "lost": 21,
+              "recovered": 34
+            },
+            "Portuguese": {
+              "cases": 64,
+              "originalCorrect": 15,
+              "allCorrect": 0,
+              "stableWrong": 0,
+              "changed": 64,
+              "sameSlot": 49,
+              "correctPicks": 63,
+              "lost": 15,
+              "recovered": 45
+            },
+            "Chinese": {
+              "cases": 64,
+              "originalCorrect": 18,
+              "allCorrect": 0,
+              "stableWrong": 0,
+              "changed": 64,
+              "sameSlot": 35,
+              "correctPicks": 69,
+              "lost": 18,
+              "recovered": 40
+            },
+            "Hindi": {
+              "cases": 64,
+              "originalCorrect": 19,
+              "allCorrect": 0,
+              "stableWrong": 1,
+              "changed": 63,
+              "sameSlot": 36,
+              "correctPicks": 70,
+              "lost": 19,
+              "recovered": 38
+            },
+            "Bengali": {
+              "cases": 64,
+              "originalCorrect": 16,
+              "allCorrect": 0,
+              "stableWrong": 0,
+              "changed": 64,
+              "sameSlot": 36,
+              "correctPicks": 68,
+              "lost": 16,
+              "recovered": 43
+            },
+            "Russian": {
+              "cases": 64,
+              "originalCorrect": 20,
+              "allCorrect": 0,
+              "stableWrong": 0,
+              "changed": 64,
+              "sameSlot": 33,
+              "correctPicks": 64,
+              "lost": 20,
+              "recovered": 34
+            },
+            "Japanese": {
+              "cases": 64,
+              "originalCorrect": 18,
+              "allCorrect": 0,
+              "stableWrong": 0,
+              "changed": 64,
+              "sameSlot": 29,
+              "correctPicks": 67,
+              "lost": 18,
+              "recovered": 35
+            },
+            "Korean": {
+              "cases": 64,
+              "originalCorrect": 20,
+              "allCorrect": 0,
+              "stableWrong": 0,
+              "changed": 64,
+              "sameSlot": 37,
+              "correctPicks": 68,
+              "lost": 20,
+              "recovered": 38
+            },
+            "Indonesian": {
+              "cases": 64,
+              "originalCorrect": 17,
+              "allCorrect": 0,
+              "stableWrong": 0,
+              "changed": 64,
+              "sameSlot": 56,
+              "correctPicks": 65,
+              "lost": 17,
+              "recovered": 45
+            },
+            "Turkish": {
+              "cases": 64,
+              "originalCorrect": 20,
+              "allCorrect": 0,
+              "stableWrong": 0,
+              "changed": 64,
+              "sameSlot": 29,
+              "correctPicks": 65,
+              "lost": 20,
+              "recovered": 32
+            },
+            "Italian": {
+              "cases": 64,
+              "originalCorrect": 14,
+              "allCorrect": 0,
+              "stableWrong": 0,
+              "changed": 64,
+              "sameSlot": 39,
+              "correctPicks": 65,
+              "lost": 14,
+              "recovered": 41
+            }
+          },
+          "overall": {
+            "cases": 1024,
+            "originalCorrect": 277,
+            "allCorrect": 0,
+            "stableWrong": 1,
+            "changed": 1023,
+            "sameSlot": 579,
+            "correctPicks": 1069,
+            "lost": 277,
+            "recovered": 622
+          },
+          "replicationDifferences": 0,
+          "withoutB258": {
+            "cases": 1008,
+            "originalCorrect": 277,
+            "allCorrect": 0,
+            "stableWrong": 1,
+            "changed": 1007,
+            "sameSlot": 571,
+            "correctPicks": 1052,
+            "lost": 277,
+            "recovered": 608
+          }
+        },
+        "mT0-base": {
+          "languages": {
+            "English": {
+              "cases": 64,
+              "originalCorrect": 24,
+              "allCorrect": 8,
+              "stableWrong": 5,
+              "changed": 51,
+              "sameSlot": 9,
+              "correctPicks": 92,
+              "lost": 16,
+              "recovered": 22
+            },
+            "Swedish": {
+              "cases": 64,
+              "originalCorrect": 28,
+              "allCorrect": 13,
+              "stableWrong": 7,
+              "changed": 44,
+              "sameSlot": 9,
+              "correctPicks": 106,
+              "lost": 15,
+              "recovered": 18
+            },
+            "Arabic": {
+              "cases": 64,
+              "originalCorrect": 16,
+              "allCorrect": 7,
+              "stableWrong": 5,
+              "changed": 52,
+              "sameSlot": 10,
+              "correctPicks": 75,
+              "lost": 9,
+              "recovered": 27
+            },
+            "Spanish": {
+              "cases": 64,
+              "originalCorrect": 25,
+              "allCorrect": 9,
+              "stableWrong": 5,
+              "changed": 50,
+              "sameSlot": 13,
+              "correctPicks": 94,
+              "lost": 16,
+              "recovered": 23
+            },
+            "French": {
+              "cases": 64,
+              "originalCorrect": 18,
+              "allCorrect": 8,
+              "stableWrong": 8,
+              "changed": 48,
+              "sameSlot": 10,
+              "correctPicks": 83,
+              "lost": 10,
+              "recovered": 23
+            },
+            "German": {
+              "cases": 64,
+              "originalCorrect": 25,
+              "allCorrect": 12,
+              "stableWrong": 9,
+              "changed": 43,
+              "sameSlot": 11,
+              "correctPicks": 94,
+              "lost": 13,
+              "recovered": 20
+            },
+            "Portuguese": {
+              "cases": 64,
+              "originalCorrect": 22,
+              "allCorrect": 9,
+              "stableWrong": 2,
+              "changed": 53,
+              "sameSlot": 16,
+              "correctPicks": 93,
+              "lost": 13,
+              "recovered": 25
+            },
+            "Chinese": {
+              "cases": 64,
+              "originalCorrect": 27,
+              "allCorrect": 8,
+              "stableWrong": 8,
+              "changed": 48,
+              "sameSlot": 10,
+              "correctPicks": 97,
+              "lost": 19,
+              "recovered": 20
+            },
+            "Hindi": {
+              "cases": 64,
+              "originalCorrect": 18,
+              "allCorrect": 5,
+              "stableWrong": 9,
+              "changed": 50,
+              "sameSlot": 14,
+              "correctPicks": 72,
+              "lost": 13,
+              "recovered": 25
+            },
+            "Bengali": {
+              "cases": 64,
+              "originalCorrect": 22,
+              "allCorrect": 5,
+              "stableWrong": 5,
+              "changed": 54,
+              "sameSlot": 9,
+              "correctPicks": 87,
+              "lost": 17,
+              "recovered": 26
+            },
+            "Russian": {
+              "cases": 64,
+              "originalCorrect": 22,
+              "allCorrect": 9,
+              "stableWrong": 7,
+              "changed": 48,
+              "sameSlot": 11,
+              "correctPicks": 91,
+              "lost": 13,
+              "recovered": 22
+            },
+            "Japanese": {
+              "cases": 64,
+              "originalCorrect": 22,
+              "allCorrect": 7,
+              "stableWrong": 8,
+              "changed": 49,
+              "sameSlot": 7,
+              "correctPicks": 87,
+              "lost": 15,
+              "recovered": 21
+            },
+            "Korean": {
+              "cases": 64,
+              "originalCorrect": 22,
+              "allCorrect": 8,
+              "stableWrong": 5,
+              "changed": 51,
+              "sameSlot": 5,
+              "correctPicks": 91,
+              "lost": 14,
+              "recovered": 21
+            },
+            "Indonesian": {
+              "cases": 64,
+              "originalCorrect": 24,
+              "allCorrect": 5,
+              "stableWrong": 7,
+              "changed": 52,
+              "sameSlot": 7,
+              "correctPicks": 90,
+              "lost": 19,
+              "recovered": 23
+            },
+            "Turkish": {
+              "cases": 64,
+              "originalCorrect": 21,
+              "allCorrect": 7,
+              "stableWrong": 8,
+              "changed": 49,
+              "sameSlot": 8,
+              "correctPicks": 81,
+              "lost": 14,
+              "recovered": 21
+            },
+            "Italian": {
+              "cases": 64,
+              "originalCorrect": 18,
+              "allCorrect": 5,
+              "stableWrong": 7,
+              "changed": 52,
+              "sameSlot": 8,
+              "correctPicks": 75,
+              "lost": 13,
+              "recovered": 26
+            }
+          },
+          "overall": {
+            "cases": 1024,
+            "originalCorrect": 354,
+            "allCorrect": 125,
+            "stableWrong": 105,
+            "changed": 794,
+            "sameSlot": 157,
+            "correctPicks": 1408,
+            "lost": 229,
+            "recovered": 363
+          },
+          "replicationDifferences": 0,
+          "withoutB258": {
+            "cases": 1008,
+            "originalCorrect": 346,
+            "allCorrect": 124,
+            "stableWrong": 105,
+            "changed": 779,
+            "sameSlot": 153,
+            "correctPicks": 1380,
+            "lost": 222,
+            "recovered": 356
+          }
+        }
+      },
+      "waves": {
+        "pilot": {
+          "questions": 32,
+          "languages": [
+            "English",
+            "Swedish",
+            "Arabic",
+            "Spanish",
+            "French",
+            "German",
+            "Portuguese",
+            "Chinese",
+            "Hindi",
+            "Bengali",
+            "Russian",
+            "Japanese",
+            "Korean",
+            "Indonesian",
+            "Turkish",
+            "Italian"
+          ],
+          "layouts": 4,
+          "models": {
+            "mT0-small": {
+              "languages": {
+                "English": {
+                  "cases": 32,
+                  "originalCorrect": 8,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 14,
+                  "correctPicks": 36,
+                  "lost": 8,
+                  "recovered": 18
+                },
+                "Swedish": {
+                  "cases": 32,
+                  "originalCorrect": 7,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 17,
+                  "correctPicks": 33,
+                  "lost": 7,
+                  "recovered": 21
+                },
+                "Arabic": {
+                  "cases": 32,
+                  "originalCorrect": 8,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 16,
+                  "correctPicks": 36,
+                  "lost": 8,
+                  "recovered": 21
+                },
+                "Spanish": {
+                  "cases": 32,
+                  "originalCorrect": 9,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 17,
+                  "correctPicks": 33,
+                  "lost": 9,
+                  "recovered": 16
+                },
+                "French": {
+                  "cases": 32,
+                  "originalCorrect": 7,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 24,
+                  "correctPicks": 32,
+                  "lost": 7,
+                  "recovered": 23
+                },
+                "German": {
+                  "cases": 32,
+                  "originalCorrect": 12,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 12,
+                  "correctPicks": 38,
+                  "lost": 12,
+                  "recovered": 16
+                },
+                "Portuguese": {
+                  "cases": 32,
+                  "originalCorrect": 9,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 24,
+                  "correctPicks": 32,
+                  "lost": 9,
+                  "recovered": 21
+                },
+                "Chinese": {
+                  "cases": 32,
+                  "originalCorrect": 9,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 15,
+                  "correctPicks": 37,
+                  "lost": 9,
+                  "recovered": 20
+                },
+                "Hindi": {
+                  "cases": 32,
+                  "originalCorrect": 8,
+                  "allCorrect": 0,
+                  "stableWrong": 1,
+                  "changed": 31,
+                  "sameSlot": 19,
+                  "correctPicks": 38,
+                  "lost": 8,
+                  "recovered": 21
+                },
+                "Bengali": {
+                  "cases": 32,
+                  "originalCorrect": 8,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 20,
+                  "correctPicks": 34,
+                  "lost": 8,
+                  "recovered": 22
+                },
+                "Russian": {
+                  "cases": 32,
+                  "originalCorrect": 11,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 17,
+                  "correctPicks": 34,
+                  "lost": 11,
+                  "recovered": 17
+                },
+                "Japanese": {
+                  "cases": 32,
+                  "originalCorrect": 9,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 14,
+                  "correctPicks": 36,
+                  "lost": 9,
+                  "recovered": 19
+                },
+                "Korean": {
+                  "cases": 32,
+                  "originalCorrect": 8,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 19,
+                  "correctPicks": 33,
+                  "lost": 8,
+                  "recovered": 21
+                },
+                "Indonesian": {
+                  "cases": 32,
+                  "originalCorrect": 8,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 28,
+                  "correctPicks": 32,
+                  "lost": 8,
+                  "recovered": 23
+                },
+                "Turkish": {
+                  "cases": 32,
+                  "originalCorrect": 7,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 15,
+                  "correctPicks": 29,
+                  "lost": 7,
+                  "recovered": 17
+                },
+                "Italian": {
+                  "cases": 32,
+                  "originalCorrect": 7,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 21,
+                  "correctPicks": 33,
+                  "lost": 7,
+                  "recovered": 21
+                }
+              },
+              "overall": {
+                "cases": 512,
+                "originalCorrect": 135,
+                "allCorrect": 0,
+                "stableWrong": 1,
+                "changed": 511,
+                "sameSlot": 292,
+                "correctPicks": 546,
+                "lost": 135,
+                "recovered": 317
+              },
+              "replicationDifferences": 0
+            },
+            "mT0-base": {
+              "languages": {
+                "English": {
+                  "cases": 32,
+                  "originalCorrect": 13,
+                  "allCorrect": 4,
+                  "stableWrong": 3,
+                  "changed": 25,
+                  "sameSlot": 5,
+                  "correctPicks": 46,
+                  "lost": 9,
+                  "recovered": 9
+                },
+                "Swedish": {
+                  "cases": 32,
+                  "originalCorrect": 15,
+                  "allCorrect": 8,
+                  "stableWrong": 5,
+                  "changed": 19,
+                  "sameSlot": 5,
+                  "correctPicks": 54,
+                  "lost": 7,
+                  "recovered": 8
+                },
+                "Arabic": {
+                  "cases": 32,
+                  "originalCorrect": 9,
+                  "allCorrect": 4,
+                  "stableWrong": 2,
+                  "changed": 26,
+                  "sameSlot": 6,
+                  "correctPicks": 41,
+                  "lost": 5,
+                  "recovered": 14
+                },
+                "Spanish": {
+                  "cases": 32,
+                  "originalCorrect": 12,
+                  "allCorrect": 6,
+                  "stableWrong": 3,
+                  "changed": 23,
+                  "sameSlot": 8,
+                  "correctPicks": 47,
+                  "lost": 6,
+                  "recovered": 11
+                },
+                "French": {
+                  "cases": 32,
+                  "originalCorrect": 9,
+                  "allCorrect": 5,
+                  "stableWrong": 6,
+                  "changed": 21,
+                  "sameSlot": 3,
+                  "correctPicks": 41,
+                  "lost": 4,
+                  "recovered": 10
+                },
+                "German": {
+                  "cases": 32,
+                  "originalCorrect": 14,
+                  "allCorrect": 7,
+                  "stableWrong": 4,
+                  "changed": 21,
+                  "sameSlot": 6,
+                  "correctPicks": 48,
+                  "lost": 7,
+                  "recovered": 10
+                },
+                "Portuguese": {
+                  "cases": 32,
+                  "originalCorrect": 11,
+                  "allCorrect": 5,
+                  "stableWrong": 2,
+                  "changed": 25,
+                  "sameSlot": 8,
+                  "correctPicks": 45,
+                  "lost": 6,
+                  "recovered": 11
+                },
+                "Chinese": {
+                  "cases": 32,
+                  "originalCorrect": 13,
+                  "allCorrect": 4,
+                  "stableWrong": 7,
+                  "changed": 21,
+                  "sameSlot": 4,
+                  "correctPicks": 47,
+                  "lost": 9,
+                  "recovered": 9
+                },
+                "Hindi": {
+                  "cases": 32,
+                  "originalCorrect": 8,
+                  "allCorrect": 2,
+                  "stableWrong": 7,
+                  "changed": 23,
+                  "sameSlot": 6,
+                  "correctPicks": 31,
+                  "lost": 6,
+                  "recovered": 11
+                },
+                "Bengali": {
+                  "cases": 32,
+                  "originalCorrect": 12,
+                  "allCorrect": 3,
+                  "stableWrong": 4,
+                  "changed": 25,
+                  "sameSlot": 4,
+                  "correctPicks": 45,
+                  "lost": 9,
+                  "recovered": 11
+                },
+                "Russian": {
+                  "cases": 32,
+                  "originalCorrect": 11,
+                  "allCorrect": 3,
+                  "stableWrong": 5,
+                  "changed": 24,
+                  "sameSlot": 5,
+                  "correctPicks": 43,
+                  "lost": 8,
+                  "recovered": 10
+                },
+                "Japanese": {
+                  "cases": 32,
+                  "originalCorrect": 12,
+                  "allCorrect": 5,
+                  "stableWrong": 7,
+                  "changed": 20,
+                  "sameSlot": 2,
+                  "correctPicks": 45,
+                  "lost": 7,
+                  "recovered": 8
+                },
+                "Korean": {
+                  "cases": 32,
+                  "originalCorrect": 11,
+                  "allCorrect": 5,
+                  "stableWrong": 4,
+                  "changed": 23,
+                  "sameSlot": 3,
+                  "correctPicks": 45,
+                  "lost": 6,
+                  "recovered": 9
+                },
+                "Indonesian": {
+                  "cases": 32,
+                  "originalCorrect": 14,
+                  "allCorrect": 4,
+                  "stableWrong": 6,
+                  "changed": 22,
+                  "sameSlot": 4,
+                  "correctPicks": 50,
+                  "lost": 10,
+                  "recovered": 11
+                },
+                "Turkish": {
+                  "cases": 32,
+                  "originalCorrect": 9,
+                  "allCorrect": 3,
+                  "stableWrong": 5,
+                  "changed": 24,
+                  "sameSlot": 4,
+                  "correctPicks": 36,
+                  "lost": 6,
+                  "recovered": 11
+                },
+                "Italian": {
+                  "cases": 32,
+                  "originalCorrect": 10,
+                  "allCorrect": 4,
+                  "stableWrong": 6,
+                  "changed": 22,
+                  "sameSlot": 6,
+                  "correctPicks": 37,
+                  "lost": 6,
+                  "recovered": 9
+                }
+              },
+              "overall": {
+                "cases": 512,
+                "originalCorrect": 183,
+                "allCorrect": 72,
+                "stableWrong": 76,
+                "changed": 364,
+                "sameSlot": 79,
+                "correctPicks": 701,
+                "lost": 111,
+                "recovered": 162
+              },
+              "replicationDifferences": 0
+            }
+          }
+        },
+        "replication": {
+          "questions": 32,
+          "languages": [
+            "English",
+            "Swedish",
+            "Arabic",
+            "Spanish",
+            "French",
+            "German",
+            "Portuguese",
+            "Chinese",
+            "Hindi",
+            "Bengali",
+            "Russian",
+            "Japanese",
+            "Korean",
+            "Indonesian",
+            "Turkish",
+            "Italian"
+          ],
+          "layouts": 4,
+          "models": {
+            "mT0-small": {
+              "languages": {
+                "English": {
+                  "cases": 32,
+                  "originalCorrect": 9,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 14,
+                  "correctPicks": 36,
+                  "lost": 9,
+                  "recovered": 19
+                },
+                "Swedish": {
+                  "cases": 32,
+                  "originalCorrect": 5,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 16,
+                  "correctPicks": 28,
+                  "lost": 5,
+                  "recovered": 21
+                },
+                "Arabic": {
+                  "cases": 32,
+                  "originalCorrect": 9,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 15,
+                  "correctPicks": 37,
+                  "lost": 9,
+                  "recovered": 19
+                },
+                "Spanish": {
+                  "cases": 32,
+                  "originalCorrect": 8,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 13,
+                  "correctPicks": 37,
+                  "lost": 8,
+                  "recovered": 20
+                },
+                "French": {
+                  "cases": 32,
+                  "originalCorrect": 9,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 19,
+                  "correctPicks": 30,
+                  "lost": 9,
+                  "recovered": 19
+                },
+                "German": {
+                  "cases": 32,
+                  "originalCorrect": 9,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 23,
+                  "correctPicks": 29,
+                  "lost": 9,
+                  "recovered": 18
+                },
+                "Portuguese": {
+                  "cases": 32,
+                  "originalCorrect": 6,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 25,
+                  "correctPicks": 31,
+                  "lost": 6,
+                  "recovered": 24
+                },
+                "Chinese": {
+                  "cases": 32,
+                  "originalCorrect": 9,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 20,
+                  "correctPicks": 32,
+                  "lost": 9,
+                  "recovered": 20
+                },
+                "Hindi": {
+                  "cases": 32,
+                  "originalCorrect": 11,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 17,
+                  "correctPicks": 32,
+                  "lost": 11,
+                  "recovered": 17
+                },
+                "Bengali": {
+                  "cases": 32,
+                  "originalCorrect": 8,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 16,
+                  "correctPicks": 34,
+                  "lost": 8,
+                  "recovered": 21
+                },
+                "Russian": {
+                  "cases": 32,
+                  "originalCorrect": 9,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 16,
+                  "correctPicks": 30,
+                  "lost": 9,
+                  "recovered": 17
+                },
+                "Japanese": {
+                  "cases": 32,
+                  "originalCorrect": 9,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 15,
+                  "correctPicks": 31,
+                  "lost": 9,
+                  "recovered": 16
+                },
+                "Korean": {
+                  "cases": 32,
+                  "originalCorrect": 12,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 18,
+                  "correctPicks": 35,
+                  "lost": 12,
+                  "recovered": 17
+                },
+                "Indonesian": {
+                  "cases": 32,
+                  "originalCorrect": 9,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 28,
+                  "correctPicks": 33,
+                  "lost": 9,
+                  "recovered": 22
+                },
+                "Turkish": {
+                  "cases": 32,
+                  "originalCorrect": 13,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 14,
+                  "correctPicks": 36,
+                  "lost": 13,
+                  "recovered": 15
+                },
+                "Italian": {
+                  "cases": 32,
+                  "originalCorrect": 7,
+                  "allCorrect": 0,
+                  "stableWrong": 0,
+                  "changed": 32,
+                  "sameSlot": 18,
+                  "correctPicks": 32,
+                  "lost": 7,
+                  "recovered": 20
+                }
+              },
+              "overall": {
+                "cases": 512,
+                "originalCorrect": 142,
+                "allCorrect": 0,
+                "stableWrong": 0,
+                "changed": 512,
+                "sameSlot": 287,
+                "correctPicks": 523,
+                "lost": 142,
+                "recovered": 305
+              },
+              "replicationDifferences": 0,
+              "withoutB258": {
+                "cases": 496,
+                "originalCorrect": 142,
+                "allCorrect": 0,
+                "stableWrong": 0,
+                "changed": 496,
+                "sameSlot": 279,
+                "correctPicks": 506,
+                "lost": 142,
+                "recovered": 291
+              }
+            },
+            "mT0-base": {
+              "languages": {
+                "English": {
+                  "cases": 32,
+                  "originalCorrect": 11,
+                  "allCorrect": 4,
+                  "stableWrong": 2,
+                  "changed": 26,
+                  "sameSlot": 4,
+                  "correctPicks": 46,
+                  "lost": 7,
+                  "recovered": 13
+                },
+                "Swedish": {
+                  "cases": 32,
+                  "originalCorrect": 13,
+                  "allCorrect": 5,
+                  "stableWrong": 2,
+                  "changed": 25,
+                  "sameSlot": 4,
+                  "correctPicks": 52,
+                  "lost": 8,
+                  "recovered": 10
+                },
+                "Arabic": {
+                  "cases": 32,
+                  "originalCorrect": 7,
+                  "allCorrect": 3,
+                  "stableWrong": 3,
+                  "changed": 26,
+                  "sameSlot": 4,
+                  "correctPicks": 34,
+                  "lost": 4,
+                  "recovered": 13
+                },
+                "Spanish": {
+                  "cases": 32,
+                  "originalCorrect": 13,
+                  "allCorrect": 3,
+                  "stableWrong": 2,
+                  "changed": 27,
+                  "sameSlot": 5,
+                  "correctPicks": 47,
+                  "lost": 10,
+                  "recovered": 12
+                },
+                "French": {
+                  "cases": 32,
+                  "originalCorrect": 9,
+                  "allCorrect": 3,
+                  "stableWrong": 2,
+                  "changed": 27,
+                  "sameSlot": 7,
+                  "correctPicks": 42,
+                  "lost": 6,
+                  "recovered": 13
+                },
+                "German": {
+                  "cases": 32,
+                  "originalCorrect": 11,
+                  "allCorrect": 5,
+                  "stableWrong": 5,
+                  "changed": 22,
+                  "sameSlot": 5,
+                  "correctPicks": 46,
+                  "lost": 6,
+                  "recovered": 10
+                },
+                "Portuguese": {
+                  "cases": 32,
+                  "originalCorrect": 11,
+                  "allCorrect": 4,
+                  "stableWrong": 0,
+                  "changed": 28,
+                  "sameSlot": 8,
+                  "correctPicks": 48,
+                  "lost": 7,
+                  "recovered": 14
+                },
+                "Chinese": {
+                  "cases": 32,
+                  "originalCorrect": 14,
+                  "allCorrect": 4,
+                  "stableWrong": 1,
+                  "changed": 27,
+                  "sameSlot": 6,
+                  "correctPicks": 50,
+                  "lost": 10,
+                  "recovered": 11
+                },
+                "Hindi": {
+                  "cases": 32,
+                  "originalCorrect": 10,
+                  "allCorrect": 3,
+                  "stableWrong": 2,
+                  "changed": 27,
+                  "sameSlot": 8,
+                  "correctPicks": 41,
+                  "lost": 7,
+                  "recovered": 14
+                },
+                "Bengali": {
+                  "cases": 32,
+                  "originalCorrect": 10,
+                  "allCorrect": 2,
+                  "stableWrong": 1,
+                  "changed": 29,
+                  "sameSlot": 5,
+                  "correctPicks": 42,
+                  "lost": 8,
+                  "recovered": 15
+                },
+                "Russian": {
+                  "cases": 32,
+                  "originalCorrect": 11,
+                  "allCorrect": 6,
+                  "stableWrong": 2,
+                  "changed": 24,
+                  "sameSlot": 6,
+                  "correctPicks": 48,
+                  "lost": 5,
+                  "recovered": 12
+                },
+                "Japanese": {
+                  "cases": 32,
+                  "originalCorrect": 10,
+                  "allCorrect": 2,
+                  "stableWrong": 1,
+                  "changed": 29,
+                  "sameSlot": 5,
+                  "correctPicks": 42,
+                  "lost": 8,
+                  "recovered": 13
+                },
+                "Korean": {
+                  "cases": 32,
+                  "originalCorrect": 11,
+                  "allCorrect": 3,
+                  "stableWrong": 1,
+                  "changed": 28,
+                  "sameSlot": 2,
+                  "correctPicks": 46,
+                  "lost": 8,
+                  "recovered": 12
+                },
+                "Indonesian": {
+                  "cases": 32,
+                  "originalCorrect": 10,
+                  "allCorrect": 1,
+                  "stableWrong": 1,
+                  "changed": 30,
+                  "sameSlot": 3,
+                  "correctPicks": 40,
+                  "lost": 9,
+                  "recovered": 12
+                },
+                "Turkish": {
+                  "cases": 32,
+                  "originalCorrect": 12,
+                  "allCorrect": 4,
+                  "stableWrong": 3,
+                  "changed": 25,
+                  "sameSlot": 4,
+                  "correctPicks": 45,
+                  "lost": 8,
+                  "recovered": 10
+                },
+                "Italian": {
+                  "cases": 32,
+                  "originalCorrect": 8,
+                  "allCorrect": 1,
+                  "stableWrong": 1,
+                  "changed": 30,
+                  "sameSlot": 2,
+                  "correctPicks": 38,
+                  "lost": 7,
+                  "recovered": 17
+                }
+              },
+              "overall": {
+                "cases": 512,
+                "originalCorrect": 171,
+                "allCorrect": 53,
+                "stableWrong": 29,
+                "changed": 430,
+                "sameSlot": 78,
+                "correctPicks": 707,
+                "lost": 118,
+                "recovered": 201
+              },
+              "replicationDifferences": 0,
+              "withoutB258": {
+                "cases": 496,
+                "originalCorrect": 163,
+                "allCorrect": 52,
+                "stableWrong": 29,
+                "changed": 415,
+                "sameSlot": 74,
+                "correctPicks": 679,
+                "lost": 111,
+                "recovered": 194
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

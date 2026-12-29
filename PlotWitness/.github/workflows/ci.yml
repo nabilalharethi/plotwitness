@@ -1,0 +1,63 @@
+name: PlotWitness checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        node: [22, 24]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm run build
+      - run: npm test
+      - run: npm run bench
+      - name: Check that the samples reproduce
+        run: |
+          npm run examples
+          node bench/run.js --json > reports/benchmark.json
+          node bench/figure.js
+          git diff --exit-code -- examples reports/benchmark.json docs/example.svg
+  altair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: python -m pip install altair==6.4.0
+      - run: python integrations/altair_demo.py
+      - run: python integrations/check_tutorial.py
+  study:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install numpy==2.3.5
+      - run: python integrations/belebele_stats.py examples/belebele
+      - run: python integrations/belebele_stats.py examples/qa --qa
+      - run: git diff --exit-code -- examples/belebele/study.json examples/qa/study.json
+      - run: python integrations/belebele_stats.py examples/world --world
+      - run: python integrations/order_stats.py examples/order
+      - run: python integrations/repeated_options.py examples/world
+      - run: git diff --exit-code -- examples/world/study.json examples/order/study.json examples/world/repeated.json

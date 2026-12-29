@@ -1,0 +1,480 @@
+{
+  "questionIDs": [
+    "B402",
+    "B780"
+  ],
+  "languages": 16,
+  "affectedItems": 32,
+  "findings": [
+    {
+      "language": "English",
+      "id": "B402",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikinews.org/wiki/German_judge_orders_life_sentence_for_nation%27s_%27first_Islamic-motivated_terror_attack%27",
+      "question_number": 1,
+      "expected": 2,
+      "keyRepeated": true
+    },
+    {
+      "language": "English",
+      "id": "B780",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikivoyage.org/wiki/Maori_culture",
+      "question_number": 2,
+      "expected": 1,
+      "keyRepeated": false
+    },
+    {
+      "language": "Swedish",
+      "id": "B402",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikinews.org/wiki/German_judge_orders_life_sentence_for_nation%27s_%27first_Islamic-motivated_terror_attack%27",
+      "question_number": 1,
+      "expected": 2,
+      "keyRepeated": true
+    },
+    {
+      "language": "Swedish",
+      "id": "B780",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikivoyage.org/wiki/Maori_culture",
+      "question_number": 2,
+      "expected": 1,
+      "keyRepeated": false
+    },
+    {
+      "language": "Arabic",
+      "id": "B402",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikinews.org/wiki/German_judge_orders_life_sentence_for_nation%27s_%27first_Islamic-motivated_terror_attack%27",
+      "question_number": 1,
+      "expected": 2,
+      "keyRepeated": true
+    },
+    {
+      "language": "Arabic",
+      "id": "B780",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikivoyage.org/wiki/Maori_culture",
+      "question_number": 2,
+      "expected": 1,
+      "keyRepeated": false
+    },
+    {
+      "language": "Spanish",
+      "id": "B402",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikinews.org/wiki/German_judge_orders_life_sentence_for_nation%27s_%27first_Islamic-motivated_terror_attack%27",
+      "question_number": 1,
+      "expected": 2,
+      "keyRepeated": true
+    },
+    {
+      "language": "Spanish",
+      "id": "B780",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikivoyage.org/wiki/Maori_culture",
+      "question_number": 2,
+      "expected": 1,
+      "keyRepeated": false
+    },
+    {
+      "language": "French",
+      "id": "B402",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikinews.org/wiki/German_judge_orders_life_sentence_for_nation%27s_%27first_Islamic-motivated_terror_attack%27",
+      "question_number": 1,
+      "expected": 2,
+      "keyRepeated": true
+    },
+    {
+      "language": "French",
+      "id": "B780",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikivoyage.org/wiki/Maori_culture",
+      "question_number": 2,
+      "expected": 1,
+      "keyRepeated": false
+    },
+    {
+      "language": "German",
+      "id": "B402",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikinews.org/wiki/German_judge_orders_life_sentence_for_nation%27s_%27first_Islamic-motivated_terror_attack%27",
+      "question_number": 1,
+      "expected": 2,
+      "keyRepeated": true
+    },
+    {
+      "language": "German",
+      "id": "B780",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikivoyage.org/wiki/Maori_culture",
+      "question_number": 2,
+      "expected": 1,
+      "keyRepeated": false
+    },
+    {
+      "language": "Portuguese",
+      "id": "B402",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikinews.org/wiki/German_judge_orders_life_sentence_for_nation%27s_%27first_Islamic-motivated_terror_attack%27",
+      "question_number": 1,
+      "expected": 2,
+      "keyRepeated": true
+    },
+    {
+      "language": "Portuguese",
+      "id": "B780",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikivoyage.org/wiki/Maori_culture",
+      "question_number": 2,
+      "expected": 1,
+      "keyRepeated": false
+    },
+    {
+      "language": "Chinese",
+      "id": "B402",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikinews.org/wiki/German_judge_orders_life_sentence_for_nation%27s_%27first_Islamic-motivated_terror_attack%27",
+      "question_number": 1,
+      "expected": 2,
+      "keyRepeated": true
+    },
+    {
+      "language": "Chinese",
+      "id": "B780",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikivoyage.org/wiki/Maori_culture",
+      "question_number": 2,
+      "expected": 1,
+      "keyRepeated": false
+    },
+    {
+      "language": "Hindi",
+      "id": "B402",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikinews.org/wiki/German_judge_orders_life_sentence_for_nation%27s_%27first_Islamic-motivated_terror_attack%27",
+      "question_number": 1,
+      "expected": 2,
+      "keyRepeated": true
+    },
+    {
+      "language": "Hindi",
+      "id": "B780",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikivoyage.org/wiki/Maori_culture",
+      "question_number": 2,
+      "expected": 1,
+      "keyRepeated": false
+    },
+    {
+      "language": "Bengali",
+      "id": "B402",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikinews.org/wiki/German_judge_orders_life_sentence_for_nation%27s_%27first_Islamic-motivated_terror_attack%27",
+      "question_number": 1,
+      "expected": 2,
+      "keyRepeated": true
+    },
+    {
+      "language": "Bengali",
+      "id": "B780",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikivoyage.org/wiki/Maori_culture",
+      "question_number": 2,
+      "expected": 1,
+      "keyRepeated": false
+    },
+    {
+      "language": "Russian",
+      "id": "B402",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikinews.org/wiki/German_judge_orders_life_sentence_for_nation%27s_%27first_Islamic-motivated_terror_attack%27",
+      "question_number": 1,
+      "expected": 2,
+      "keyRepeated": true
+    },
+    {
+      "language": "Russian",
+      "id": "B780",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikivoyage.org/wiki/Maori_culture",
+      "question_number": 2,
+      "expected": 1,
+      "keyRepeated": false
+    },
+    {
+      "language": "Japanese",
+      "id": "B402",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikinews.org/wiki/German_judge_orders_life_sentence_for_nation%27s_%27first_Islamic-motivated_terror_attack%27",
+      "question_number": 1,
+      "expected": 2,
+      "keyRepeated": true
+    },
+    {
+      "language": "Japanese",
+      "id": "B780",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikivoyage.org/wiki/Maori_culture",
+      "question_number": 2,
+      "expected": 1,
+      "keyRepeated": false
+    },
+    {
+      "language": "Korean",
+      "id": "B402",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikinews.org/wiki/German_judge_orders_life_sentence_for_nation%27s_%27first_Islamic-motivated_terror_attack%27",
+      "question_number": 1,
+      "expected": 2,
+      "keyRepeated": true
+    },
+    {
+      "language": "Korean",
+      "id": "B780",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikivoyage.org/wiki/Maori_culture",
+      "question_number": 2,
+      "expected": 1,
+      "keyRepeated": false
+    },
+    {
+      "language": "Indonesian",
+      "id": "B402",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikinews.org/wiki/German_judge_orders_life_sentence_for_nation%27s_%27first_Islamic-motivated_terror_attack%27",
+      "question_number": 1,
+      "expected": 2,
+      "keyRepeated": true
+    },
+    {
+      "language": "Indonesian",
+      "id": "B780",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikivoyage.org/wiki/Maori_culture",
+      "question_number": 2,
+      "expected": 1,
+      "keyRepeated": false
+    },
+    {
+      "language": "Turkish",
+      "id": "B402",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikinews.org/wiki/German_judge_orders_life_sentence_for_nation%27s_%27first_Islamic-motivated_terror_attack%27",
+      "question_number": 1,
+      "expected": 2,
+      "keyRepeated": true
+    },
+    {
+      "language": "Turkish",
+      "id": "B780",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikivoyage.org/wiki/Maori_culture",
+      "question_number": 2,
+      "expected": 1,
+      "keyRepeated": false
+    },
+    {
+      "language": "Italian",
+      "id": "B402",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikinews.org/wiki/German_judge_orders_life_sentence_for_nation%27s_%27first_Islamic-motivated_terror_attack%27",
+      "question_number": 1,
+      "expected": 2,
+      "keyRepeated": true
+    },
+    {
+      "language": "Italian",
+      "id": "B780",
+      "positions": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source": "https://en.wikivoyage.org/wiki/Maori_culture",
+      "question_number": 2,
+      "expected": 1,
+      "keyRepeated": false
+    }
+  ],
+  "sensitivity": {
+    "mini": {
+      "all": {
+        "correct": 3924,
+        "total": 14400
+      },
+      "excludingRepeated": {
+        "correct": 3912,
+        "total": 14368
+      }
+    },
+    "e5": {
+      "all": {
+        "correct": 4397,
+        "total": 14400
+      },
+      "excludingRepeated": {
+        "correct": 4391,
+        "total": 14368
+      }
+    }
+  }
+}

@@ -1,0 +1,4109 @@
+{
+  "version": 2,
+  "strict": false,
+  "status": "different",
+  "controls": [
+    {
+      "name": "language",
+      "initial": "All",
+      "domain": [
+        "All",
+        "Swedish",
+        "English",
+        "Arabic",
+        "Spanish",
+        "Chinese",
+        "Hindi",
+        "French",
+        "German",
+        "Portuguese",
+        "Japanese",
+        "Bengali",
+        "Russian",
+        "Korean",
+        "Italian",
+        "Indonesian",
+        "Turkish",
+        "Danish",
+        "Norwegian",
+        "Finnish",
+        "Dutch",
+        "Polish",
+        "Ukrainian",
+        "Urdu",
+        "Persian",
+        "Vietnamese",
+        "Thai",
+        "Filipino",
+        "Swahili",
+        "Tamil",
+        "Hebrew",
+        "Malay",
+        "Punjabi"
+      ]
+    },
+    {
+      "name": "task",
+      "initial": "All",
+      "domain": [
+        "All",
+        "Support",
+        "Search"
+      ]
+    }
+  ],
+  "fields": [],
+  "originalRows": 1280,
+  "total": "99",
+  "complete": true,
+  "nonempty": true,
+  "checked": 99,
+  "different": 48,
+  "first": 35,
+  "records": [
+    {
+      "values": {
+        "language": "All",
+        "task": "All"
+      },
+      "changes": {},
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Swedish",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Swedish"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "English",
+        "task": "All"
+      },
+      "changes": {
+        "language": "English"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Arabic",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Arabic"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Spanish",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Spanish"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Chinese",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Chinese"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Hindi",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Hindi"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "French",
+        "task": "All"
+      },
+      "changes": {
+        "language": "French"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 80%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 80%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "German",
+        "task": "All"
+      },
+      "changes": {
+        "language": "German"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 80%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 80%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Portuguese",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Portuguese"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Japanese",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Japanese"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Bengali",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Bengali"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 80%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 80%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Russian",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Russian"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 80%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 80%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Korean",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Korean"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Italian",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Italian"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Indonesian",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Indonesian"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Turkish",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Turkish"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Danish",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Danish"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 80%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 80%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Norwegian",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Norwegian"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 80%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 80%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Finnish",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Finnish"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Dutch",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Dutch"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Polish",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Polish"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Ukrainian",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Ukrainian"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Urdu",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Urdu"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Persian",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Persian"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Vietnamese",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Vietnamese"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Thai",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Thai"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Filipino",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Filipino"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Swahili",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Swahili"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Tamil",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Tamil"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Hebrew",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Hebrew"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Malay",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Malay"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Punjabi",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Punjabi"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "All",
+        "task": "Support"
+      },
+      "changes": {
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "All",
+        "task": "Search"
+      },
+      "changes": {
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 75%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Swedish",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Swedish",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 60%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Swedish",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Swedish",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 60%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "English",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "English",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 60%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "English",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "English",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 60%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Arabic",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Arabic",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 100%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 100%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Arabic",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Arabic",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 100%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 100%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Spanish",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Spanish",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 100%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 100%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Spanish",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Spanish",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 100%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 100%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Chinese",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Chinese",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Chinese",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Chinese",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Hindi",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Hindi",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Hindi",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Hindi",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "French",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "French",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 70%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "French",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "French",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 70%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "German",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "German",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 70%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "German",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "German",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 70%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Portuguese",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Portuguese",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Portuguese",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Portuguese",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Japanese",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Japanese",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Japanese",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Japanese",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Bengali",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Bengali",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 80%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 80%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Bengali",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Bengali",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 80%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 80%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Russian",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Russian",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 80%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 80%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Russian",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Russian",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 80%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 80%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Korean",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Korean",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 100%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 100%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Korean",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Korean",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 100%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 100%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Italian",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Italian",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 100%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 100%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Italian",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Italian",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 100%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 100%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Indonesian",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Indonesian",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 60%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Indonesian",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Indonesian",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 60%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Turkish",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Turkish",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 60%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Turkish",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Turkish",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 60%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Danish",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Danish",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 70%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Danish",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Danish",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 70%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Norwegian",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Norwegian",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 70%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Norwegian",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Norwegian",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 70%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 70%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Finnish",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Finnish",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Finnish",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Finnish",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Dutch",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Dutch",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Dutch",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Dutch",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Polish",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Polish",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Polish",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Polish",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Ukrainian",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Ukrainian",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Ukrainian",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Ukrainian",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Urdu",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Urdu",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Urdu",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Urdu",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Persian",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Persian",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Persian",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Persian",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Vietnamese",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Vietnamese",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 60%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Vietnamese",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Vietnamese",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 60%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Thai",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Thai",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 60%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Thai",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Thai",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 60%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Filipino",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Filipino",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 100%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 100%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Filipino",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Filipino",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 100%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 100%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Swahili",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Swahili",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 100%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 100%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Swahili",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Swahili",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 100%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 100%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Tamil",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Tamil",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 60%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Tamil",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Tamil",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 60%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Hebrew",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Hebrew",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 60%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Hebrew",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Hebrew",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 90%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 60%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 90%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 60%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Malay",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Malay",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 100%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 100%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Malay",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Malay",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 100%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 100%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Punjabi",
+        "task": "Support"
+      },
+      "changes": {
+        "language": "Punjabi",
+        "task": "Support"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 100%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 100%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    },
+    {
+      "values": {
+        "language": "Punjabi",
+        "task": "Search"
+      },
+      "changes": {
+        "language": "Punjabi",
+        "task": "Search"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 100%; model: Reed"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 80%; model: Cedar",
+        "Model: Reed; Pass rate: 50%; model: Reed"
+      ],
+      "diff": [
+        {
+          "label": "Model: Reed; Pass rate: 100%; model: Reed",
+          "removed": 1,
+          "added": 0
+        },
+        {
+          "label": "Model: Reed; Pass rate: 50%; model: Reed",
+          "removed": 0,
+          "added": 1
+        }
+      ]
+    }
+  ],
+  "diagnosis": {
+    "trials": [
+      {
+        "path": [
+          "transform",
+          "2",
+          "calculate"
+        ],
+        "reference": "datum.final",
+        "candidate": "datum.draft",
+        "remaining": 0
+      }
+    ],
+    "capped": false
+  },
+  "reduction": {
+    "rowIndices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      36,
+      37,
+      38,
+      56,
+      57,
+      58,
+      76,
+      77,
+      78
+    ],
+    "probes": 216,
+    "verified": true,
+    "rows": [
+      {
+        "model": "Cedar",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Cedar",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Cedar",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Cedar",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Cedar",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Cedar",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Cedar",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Cedar",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Cedar",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 0,
+        "draft": 0
+      },
+      {
+        "model": "Cedar",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 0,
+        "draft": 0
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 0
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 0
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 1,
+        "draft": 0
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Support",
+        "final": 0,
+        "draft": 0
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Search",
+        "final": 0,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Search",
+        "final": 0,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "Swedish",
+        "task": "Search",
+        "final": 0,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "English",
+        "task": "Support",
+        "final": 0,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "English",
+        "task": "Support",
+        "final": 0,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "English",
+        "task": "Support",
+        "final": 0,
+        "draft": 1
+      },
+      {
+        "model": "Reed",
+        "language": "English",
+        "task": "Search",
+        "final": 1,
+        "draft": 0
+      },
+      {
+        "model": "Reed",
+        "language": "English",
+        "task": "Search",
+        "final": 1,
+        "draft": 0
+      },
+      {
+        "model": "Reed",
+        "language": "English",
+        "task": "Search",
+        "final": 1,
+        "draft": 0
+      }
+    ]
+  },
+  "audit": {
+    "format": "scores",
+    "tests": 1280,
+    "losses": 88,
+    "gains": 88,
+    "balancedGroups": 0,
+    "groups": [
+      {
+        "language": "Arabic",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 10,
+        "passesB": 5,
+        "losses": 5,
+        "gains": 0,
+        "deltaPP": -50
+      },
+      {
+        "language": "Spanish",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 10,
+        "passesB": 5,
+        "losses": 5,
+        "gains": 0,
+        "deltaPP": -50
+      },
+      {
+        "language": "Korean",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 10,
+        "passesB": 5,
+        "losses": 5,
+        "gains": 0,
+        "deltaPP": -50
+      },
+      {
+        "language": "Italian",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 10,
+        "passesB": 5,
+        "losses": 5,
+        "gains": 0,
+        "deltaPP": -50
+      },
+      {
+        "language": "Filipino",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 10,
+        "passesB": 5,
+        "losses": 5,
+        "gains": 0,
+        "deltaPP": -50
+      },
+      {
+        "language": "Swahili",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 10,
+        "passesB": 5,
+        "losses": 5,
+        "gains": 0,
+        "deltaPP": -50
+      },
+      {
+        "language": "Malay",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 10,
+        "passesB": 5,
+        "losses": 5,
+        "gains": 0,
+        "deltaPP": -50
+      },
+      {
+        "language": "Punjabi",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 10,
+        "passesB": 5,
+        "losses": 5,
+        "gains": 0,
+        "deltaPP": -50
+      },
+      {
+        "language": "Chinese",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 9,
+        "passesB": 5,
+        "losses": 4,
+        "gains": 0,
+        "deltaPP": -40
+      },
+      {
+        "language": "Hindi",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 9,
+        "passesB": 5,
+        "losses": 4,
+        "gains": 0,
+        "deltaPP": -40
+      },
+      {
+        "language": "Finnish",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 9,
+        "passesB": 5,
+        "losses": 4,
+        "gains": 0,
+        "deltaPP": -40
+      },
+      {
+        "language": "Dutch",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 9,
+        "passesB": 5,
+        "losses": 4,
+        "gains": 0,
+        "deltaPP": -40
+      },
+      {
+        "language": "Swedish",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 9,
+        "passesB": 6,
+        "losses": 3,
+        "gains": 0,
+        "deltaPP": -30
+      },
+      {
+        "language": "English",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 9,
+        "passesB": 6,
+        "losses": 3,
+        "gains": 0,
+        "deltaPP": -30
+      },
+      {
+        "language": "Indonesian",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 9,
+        "passesB": 6,
+        "losses": 3,
+        "gains": 0,
+        "deltaPP": -30
+      },
+      {
+        "language": "Turkish",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 9,
+        "passesB": 6,
+        "losses": 3,
+        "gains": 0,
+        "deltaPP": -30
+      },
+      {
+        "language": "Vietnamese",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 9,
+        "passesB": 6,
+        "losses": 3,
+        "gains": 0,
+        "deltaPP": -30
+      },
+      {
+        "language": "Thai",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 9,
+        "passesB": 6,
+        "losses": 3,
+        "gains": 0,
+        "deltaPP": -30
+      },
+      {
+        "language": "Tamil",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 9,
+        "passesB": 6,
+        "losses": 3,
+        "gains": 0,
+        "deltaPP": -30
+      },
+      {
+        "language": "Hebrew",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 9,
+        "passesB": 6,
+        "losses": 3,
+        "gains": 0,
+        "deltaPP": -30
+      },
+      {
+        "language": "French",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 9,
+        "passesB": 7,
+        "losses": 2,
+        "gains": 0,
+        "deltaPP": -20
+      },
+      {
+        "language": "German",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 9,
+        "passesB": 7,
+        "losses": 2,
+        "gains": 0,
+        "deltaPP": -20
+      },
+      {
+        "language": "Danish",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 9,
+        "passesB": 7,
+        "losses": 2,
+        "gains": 0,
+        "deltaPP": -20
+      },
+      {
+        "language": "Norwegian",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 9,
+        "passesB": 7,
+        "losses": 2,
+        "gains": 0,
+        "deltaPP": -20
+      },
+      {
+        "language": "Swedish",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Swedish",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "English",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "English",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Arabic",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Arabic",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Spanish",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Spanish",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Chinese",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Chinese",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Hindi",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Hindi",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "French",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "French",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "German",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "German",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Portuguese",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Portuguese",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 7,
+        "passesB": 7,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Portuguese",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Portuguese",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 7,
+        "passesB": 7,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Japanese",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Japanese",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 7,
+        "passesB": 7,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Japanese",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Japanese",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 7,
+        "passesB": 7,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Bengali",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Bengali",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Bengali",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Bengali",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Russian",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Russian",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Russian",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Russian",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Korean",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Korean",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Italian",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Italian",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Indonesian",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Indonesian",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Turkish",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Turkish",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Danish",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Danish",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Norwegian",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Norwegian",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Finnish",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Finnish",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Dutch",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Dutch",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Polish",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Polish",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 6,
+        "passesB": 6,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Polish",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Polish",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 6,
+        "passesB": 6,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Ukrainian",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Ukrainian",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 6,
+        "passesB": 6,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Ukrainian",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Ukrainian",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 6,
+        "passesB": 6,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Urdu",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Urdu",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 9,
+        "passesB": 9,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Urdu",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Urdu",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 9,
+        "passesB": 9,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Persian",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Persian",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 9,
+        "passesB": 9,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Persian",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Persian",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 9,
+        "passesB": 9,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Vietnamese",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Vietnamese",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Thai",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Thai",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Filipino",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Filipino",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Swahili",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Swahili",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Tamil",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Tamil",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Hebrew",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Hebrew",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Malay",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Malay",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Punjabi",
+        "task": "Support",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Punjabi",
+        "task": "Search",
+        "model": "Cedar",
+        "n": 10,
+        "passesA": 8,
+        "passesB": 8,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "French",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 7,
+        "passesB": 9,
+        "losses": 0,
+        "gains": 2,
+        "deltaPP": 20
+      },
+      {
+        "language": "German",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 7,
+        "passesB": 9,
+        "losses": 0,
+        "gains": 2,
+        "deltaPP": 20
+      },
+      {
+        "language": "Danish",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 7,
+        "passesB": 9,
+        "losses": 0,
+        "gains": 2,
+        "deltaPP": 20
+      },
+      {
+        "language": "Norwegian",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 7,
+        "passesB": 9,
+        "losses": 0,
+        "gains": 2,
+        "deltaPP": 20
+      },
+      {
+        "language": "Swedish",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 6,
+        "passesB": 9,
+        "losses": 0,
+        "gains": 3,
+        "deltaPP": 30
+      },
+      {
+        "language": "English",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 6,
+        "passesB": 9,
+        "losses": 0,
+        "gains": 3,
+        "deltaPP": 30
+      },
+      {
+        "language": "Indonesian",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 6,
+        "passesB": 9,
+        "losses": 0,
+        "gains": 3,
+        "deltaPP": 30
+      },
+      {
+        "language": "Turkish",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 6,
+        "passesB": 9,
+        "losses": 0,
+        "gains": 3,
+        "deltaPP": 30
+      },
+      {
+        "language": "Vietnamese",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 6,
+        "passesB": 9,
+        "losses": 0,
+        "gains": 3,
+        "deltaPP": 30
+      },
+      {
+        "language": "Thai",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 6,
+        "passesB": 9,
+        "losses": 0,
+        "gains": 3,
+        "deltaPP": 30
+      },
+      {
+        "language": "Tamil",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 6,
+        "passesB": 9,
+        "losses": 0,
+        "gains": 3,
+        "deltaPP": 30
+      },
+      {
+        "language": "Hebrew",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 6,
+        "passesB": 9,
+        "losses": 0,
+        "gains": 3,
+        "deltaPP": 30
+      },
+      {
+        "language": "Chinese",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 5,
+        "passesB": 9,
+        "losses": 0,
+        "gains": 4,
+        "deltaPP": 40
+      },
+      {
+        "language": "Hindi",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 5,
+        "passesB": 9,
+        "losses": 0,
+        "gains": 4,
+        "deltaPP": 40
+      },
+      {
+        "language": "Finnish",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 5,
+        "passesB": 9,
+        "losses": 0,
+        "gains": 4,
+        "deltaPP": 40
+      },
+      {
+        "language": "Dutch",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 5,
+        "passesB": 9,
+        "losses": 0,
+        "gains": 4,
+        "deltaPP": 40
+      },
+      {
+        "language": "Arabic",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 5,
+        "passesB": 10,
+        "losses": 0,
+        "gains": 5,
+        "deltaPP": 50
+      },
+      {
+        "language": "Spanish",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 5,
+        "passesB": 10,
+        "losses": 0,
+        "gains": 5,
+        "deltaPP": 50
+      },
+      {
+        "language": "Korean",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 5,
+        "passesB": 10,
+        "losses": 0,
+        "gains": 5,
+        "deltaPP": 50
+      },
+      {
+        "language": "Italian",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 5,
+        "passesB": 10,
+        "losses": 0,
+        "gains": 5,
+        "deltaPP": 50
+      },
+      {
+        "language": "Filipino",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 5,
+        "passesB": 10,
+        "losses": 0,
+        "gains": 5,
+        "deltaPP": 50
+      },
+      {
+        "language": "Swahili",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 5,
+        "passesB": 10,
+        "losses": 0,
+        "gains": 5,
+        "deltaPP": 50
+      },
+      {
+        "language": "Malay",
+        "task": "Search",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 5,
+        "passesB": 10,
+        "losses": 0,
+        "gains": 5,
+        "deltaPP": 50
+      },
+      {
+        "language": "Punjabi",
+        "task": "Support",
+        "model": "Reed",
+        "n": 10,
+        "passesA": 5,
+        "passesB": 10,
+        "losses": 0,
+        "gains": 5,
+        "deltaPP": 50
+      }
+    ]
+  }
+}

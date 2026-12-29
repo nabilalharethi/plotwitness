@@ -1,0 +1,65 @@
+{
+  "name": "plotwitness",
+  "version": "1.0.0",
+  "description": "Test interactive charts and compare multilingual model predictions by question across runs.",
+  "type": "module",
+  "bin": {
+    "plotwitness": "./bin/plotwitness.js"
+  },
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "files": [
+    "src",
+    "bin",
+    "examples",
+    "docs",
+    "README.md",
+    "NOTICE",
+    "bench",
+    "reports",
+    "integrations",
+    "lab",
+    "scripts",
+    "site",
+    "THIRD-PARTY-NOTICES.txt",
+    "desktop",
+    "python/plotwitness/history.html",
+    "research",
+    "python/plotwitness/facts.html",
+    "CITATION.cff"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo": "node bin/plotwitness.js demo",
+    "bench": "node bench/run.js",
+    "examples": "node bench/examples.js",
+    "build": "node scripts/build-lab.js"
+  },
+  "keywords": [
+    "vega-lite",
+    "altair",
+    "regression-testing",
+    "visualization",
+    "data-quality",
+    "chart-testing",
+    "visual-regression-testing",
+    "data-visualization",
+    "python",
+    "dashboard-testing"
+  ],
+  "author": "Nabil Al-Harethi",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "d3-dsv": "3.0.2",
+    "vega": "6.4.5",
+    "vega-interpreter": "2.3.5",
+    "vega-lite": "6.5.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "jsdom": "26.1.0"
+  },
+  "private": true
+}

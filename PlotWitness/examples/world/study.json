@@ -1,0 +1,216 @@
+{
+  "reference": "MiniLM",
+  "candidate": "E5-small",
+  "passages": 488,
+  "questions": 900,
+  "replicates": 10000,
+  "languages": {
+    "English": {
+      "pairs": 900,
+      "a": 255,
+      "b": 260,
+      "losses": 113,
+      "gains": 118,
+      "delta": 0.556,
+      "ci95": [
+        -2.769,
+        3.88
+      ]
+    },
+    "Swedish": {
+      "pairs": 900,
+      "a": 249,
+      "b": 278,
+      "losses": 124,
+      "gains": 153,
+      "delta": 3.222,
+      "ci95": [
+        -0.439,
+        6.793
+      ]
+    },
+    "Arabic": {
+      "pairs": 900,
+      "a": 245,
+      "b": 260,
+      "losses": 123,
+      "gains": 138,
+      "delta": 1.667,
+      "ci95": [
+        -1.78,
+        5.257
+      ]
+    },
+    "Spanish": {
+      "pairs": 900,
+      "a": 229,
+      "b": 282,
+      "losses": 87,
+      "gains": 140,
+      "delta": 5.889,
+      "ci95": [
+        2.655,
+        9.163
+      ]
+    },
+    "French": {
+      "pairs": 900,
+      "a": 242,
+      "b": 281,
+      "losses": 98,
+      "gains": 137,
+      "delta": 4.333,
+      "ci95": [
+        0.906,
+        7.659
+      ]
+    },
+    "German": {
+      "pairs": 900,
+      "a": 246,
+      "b": 286,
+      "losses": 98,
+      "gains": 138,
+      "delta": 4.444,
+      "ci95": [
+        1.218,
+        7.675
+      ]
+    },
+    "Portuguese": {
+      "pairs": 900,
+      "a": 237,
+      "b": 278,
+      "losses": 111,
+      "gains": 152,
+      "delta": 4.556,
+      "ci95": [
+        0.893,
+        8.26
+      ]
+    },
+    "Chinese": {
+      "pairs": 900,
+      "a": 246,
+      "b": 260,
+      "losses": 107,
+      "gains": 121,
+      "delta": 1.556,
+      "ci95": [
+        -1.657,
+        4.72
+      ]
+    },
+    "Hindi": {
+      "pairs": 900,
+      "a": 243,
+      "b": 280,
+      "losses": 111,
+      "gains": 148,
+      "delta": 4.111,
+      "ci95": [
+        0.557,
+        7.65
+      ]
+    },
+    "Bengali": {
+      "pairs": 900,
+      "a": 238,
+      "b": 254,
+      "losses": 160,
+      "gains": 176,
+      "delta": 1.778,
+      "ci95": [
+        -2.308,
+        5.896
+      ]
+    },
+    "Russian": {
+      "pairs": 900,
+      "a": 251,
+      "b": 290,
+      "losses": 110,
+      "gains": 149,
+      "delta": 4.333,
+      "ci95": [
+        0.9,
+        7.762
+      ]
+    },
+    "Japanese": {
+      "pairs": 900,
+      "a": 267,
+      "b": 304,
+      "losses": 117,
+      "gains": 154,
+      "delta": 4.111,
+      "ci95": [
+        0.553,
+        7.667
+      ]
+    },
+    "Korean": {
+      "pairs": 900,
+      "a": 252,
+      "b": 277,
+      "losses": 117,
+      "gains": 142,
+      "delta": 2.778,
+      "ci95": [
+        -0.777,
+        6.187
+      ]
+    },
+    "Indonesian": {
+      "pairs": 900,
+      "a": 244,
+      "b": 258,
+      "losses": 110,
+      "gains": 124,
+      "delta": 1.556,
+      "ci95": [
+        -1.804,
+        4.878
+      ]
+    },
+    "Turkish": {
+      "pairs": 900,
+      "a": 250,
+      "b": 270,
+      "losses": 106,
+      "gains": 126,
+      "delta": 2.222,
+      "ci95": [
+        -1.002,
+        5.408
+      ]
+    },
+    "Italian": {
+      "pairs": 900,
+      "a": 230,
+      "b": 279,
+      "losses": 99,
+      "gains": 148,
+      "delta": 5.444,
+      "ci95": [
+        2.227,
+        8.691
+      ]
+    }
+  },
+  "overall": {
+    "pairs": 14400,
+    "a": 3924,
+    "b": 4397,
+    "losses": 1791,
+    "gains": 2264,
+    "delta": 3.285,
+    "ci95": [
+      1.709,
+      4.931
+    ]
+  },
+  "opposite": 431,
+  "englishGainOtherLoss": 71,
+  "bothWrongDifferent": 3554
+}

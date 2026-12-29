@@ -1,0 +1,624 @@
+/* Parallel trials and answer order. Keep the matrix LTR for stable ID and column positions. */
+#questions.worldStudy {
+  --sheet: clamp(400px, 35vw, 510px);
+}
+.worldStudy #qList table {
+  min-width: 413px;
+}
+.worldStudy #qList th:first-child {
+  width: 53px;
+  position: sticky;
+  left: 0;
+  z-index: 2;
+}
+.worldStudy #qList thead th:first-child {
+  z-index: 3;
+}
+.worldStudy #qList thead th:not(:first-child) {
+  padding: 0;
+}
+.worldStudy #qList thead button {
+  display: block;
+  color: inherit;
+  width: 100%;
+  font-size: 10.5px;
+  letter-spacing: 0;
+  font-weight: 650;
+  min-height: 33px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+}
+.worldStudy #qList th.chosenColumn {
+  color: #fff;
+  background: #2c6290;
+}
+.worldStudy #qList th.chosenColumn button:hover {
+  background: #275272;
+}
+.worldStudy #qRows th {
+  font-size: 12px;
+}
+.worldStudy #qRows button {
+  font-size: 14px;
+  height: 29px;
+  min-height: 29px;
+}
+.worldStudy #qRows .steady button,
+.worldStudy #qRows .miss button {
+  font-weight: 500;
+  font-size: 12px;
+  color: #99a7b3;
+}
+.worldStudy #qRows .steady button {
+  color: #607d99;
+}
+.worldStudy #qRows .miss button:hover,
+.worldStudy #qRows .steady button:hover {
+  color: #235783;
+}
+.worldStudy #qRows button[tabindex='0'] {
+  color: white;
+  background: #2b689d;
+}
+.worldStudy #qRows .fall,
+.worldStudy #qRows .rise {
+  font-weight: 700;
+}
+.worldStudy #qRows td {
+  border-color: #e4ebf0;
+}
+.worldStudy #qRows .currentItem td {
+  box-shadow:
+    inset 0 1px #467fa7,
+    inset 0 -1px #467fa7;
+}
+#qPager {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  border-top: 1px solid #d6e0ea;
+  color: #426280;
+  min-height: 36px;
+  font-size: 12px;
+}
+#qPager button:not(:disabled),
+#orderNav button {
+  color: #28659a;
+}
+#qPager button,
+#orderNav button {
+  padding: 4px 8px;
+  display: inline-flex;
+  align-items: center;
+}
+.worldStudy .studyTitle {
+  flex-wrap: wrap;
+}
+.worldStudy .studyTitle > div:first-child {
+  flex: 1;
+}
+#worldBar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+#worldBar label {
+  color: #526f86;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+#worldBar #qLocale,
+#orderLanguage {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1b5782;
+  background-color: #f5f9fc;
+  padding-block: 6px;
+  max-width: 180px;
+}
+#qExpand {
+  color: #226297;
+  border: 1px solid #c6d1de;
+  padding: 6px 10px;
+  min-height: 31px;
+  font-size: 13px;
+}
+#qExpand[aria-expanded='true'] {
+  background: #e8f3fe;
+}
+.worldStudy #qHelp {
+  align-self: center;
+}
+#studyTable .focusLanguage {
+  background: #f2f8fe;
+}
+.worldStudy #qDetail .dupNote,
+.dupNote {
+  padding: 9px 11px;
+  background: #fff6dd;
+  color: #7f4e20;
+  font-size: 13px;
+  border-inline-start: 3px solid #cc8e37;
+}
+#runLimits {
+  font-size: 12px;
+  line-height: 1.3;
+  color: #546a82;
+}
+#orderPanel {
+  display: grid;
+  grid-template-columns: clamp(315px, 27vw, 400px) minmax(0, 1fr);
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  font-variant-numeric: tabular-nums;
+  background: #e9eef3;
+}
+#orderIndex {
+  background: white;
+  border-inline-end: 1px solid #cbd9e4;
+  min-height: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+#orderList {
+  overflow: auto;
+  scrollbar-width: thin;
+  flex: 1;
+  min-height: 0;
+}
+#orderList .ordLegend {
+  margin: 0;
+  padding: 0 16px 10px;
+  color: #506981;
+  font-size: 12px;
+}
+#orderList table,
+.ordTable {
+  width: 100%;
+  font-size: 13px;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+#orderList thead th,
+.ordTable thead th {
+  padding: 8px 9px;
+  background: #edf3f8;
+  color: #465e77;
+  font-size: 12px;
+  text-align: end;
+  font-weight: 600;
+  border-bottom: 1px solid #cfdbe6;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+#orderList thead th {
+  white-space: nowrap;
+  min-width: 88px;
+}
+#orderList thead th:first-child,
+#orderList tbody th,
+.ordTable th:first-child,
+.ordTable thead th:nth-child(2) {
+  text-align: start;
+}
+#orderList tr {
+  cursor: pointer;
+}
+#orderList tr.chosen th,
+#orderList tbody tr:hover th {
+  background: #e4f0fb;
+}
+#orderList tr.chosen th {
+  box-shadow: inset 3px 0 #29699c;
+}
+#orderList th button {
+  font-size: 13px;
+  padding: 6px 11px;
+  min-height: 31px;
+  width: 100%;
+  justify-content: start;
+  text-align: start;
+  color: #335d7e;
+  font-weight: 500;
+}
+#orderList th button[aria-pressed='true'] {
+  color: #14517f;
+  font-weight: 700;
+}
+#orderList tbody th,
+#orderList tbody td,
+.ordTable td,
+.ordTable tbody th {
+  border-bottom: 1px solid #dce5ed;
+}
+#orderList tbody td {
+  padding: 7px 10px 7px 7px;
+  background: linear-gradient(
+      to right,
+      #cddff0 var(--extent),
+      #f6f9fc var(--extent)
+    )
+    center left / calc(100% - 5px) 57% no-repeat;
+  text-align: end;
+  border-inline-start: 1px solid #e1e9f1;
+  color: #274459;
+}
+#orderList td:last-child {
+  background-image: linear-gradient(
+    to right,
+    #b5e3d8 var(--extent),
+    #f6f9fc var(--extent)
+  );
+}
+#orderList tr.chosen td {
+  box-shadow:
+    inset 0 1px #427fad,
+    inset 0 -1px #427fad;
+  font-weight: 650;
+}
+.orderDownloads {
+  border-top: 1px solid #d3dee9;
+  padding: 9px 10px;
+  display: flex;
+  gap: 7px;
+  justify-content: center;
+}
+.orderDownloads button {
+  font-size: 13px;
+  color: #155f98;
+  padding: 6px 12px;
+  border: 1px solid #cbd8e4;
+}
+#orderPanel .studyTitle {
+  margin-bottom: 5px;
+  flex-wrap: wrap;
+}
+.ordMethod {
+  color: #506a82;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 12px 0 14px;
+}
+.ordTable tbody td {
+  text-align: end;
+  padding: 7px 9px;
+  white-space: nowrap;
+}
+.ordTable tbody th,
+.ordTable tbody td:nth-of-type(1) {
+  text-align: start;
+  padding-inline-start: 10px;
+}
+.ordTable tr:nth-child(n + 3) {
+  background: #f6f9fc;
+}
+.ordTable .ordAccent {
+  font-weight: 650;
+  color: #275e89;
+}
+.ordTable thead th {
+  border-top: 1px solid #85a5c1;
+}
+.ordTable tbody th {
+  color: #375777;
+}
+#orderNav {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  padding-top: 16px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+#orderNav select {
+  font-size: 13px;
+  max-width: 45%;
+}
+#orderQuestion {
+  color: #18598b;
+  font-weight: 650;
+}
+#orderCount {
+  color: #53718c;
+  font-size: 12px;
+}
+#orderNav button {
+  border: 1px solid #c9d6e1;
+  min-height: 30px;
+}
+#orderNav button:disabled {
+  opacity: 0.55;
+}
+#orderContent h3 {
+  margin: 14px 0 10px;
+  color: #21374e;
+  font-size: 16px;
+  line-height: 1.45;
+}
+.layoutStrip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+.layoutStrip button {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  background: #f8fafc;
+  color: #445e7c;
+  border: 1px solid #c8d6e2;
+  padding: 6px 9px;
+  gap: 2px;
+  box-shadow: none;
+}
+.layoutStrip button[aria-pressed='true'] {
+  background: #eaf4fd;
+  border-color: #1a68a1;
+  box-shadow: inset 0 0 0 1px #1a68a1;
+}
+.layoutStrip button b {
+  font-size: 12px;
+  border-inline-end: 1px solid #c1d3e2;
+  padding-inline-end: 9px;
+  margin-inline-end: 1px;
+  color: #285d8a;
+}
+.layoutStrip button span {
+  display: inline-block;
+  min-width: 20px;
+  padding: 3px 2px;
+  border-radius: 2px;
+}
+.layoutStrip .correct {
+  background: #caeade;
+  color: #125a4a;
+  font-weight: 660;
+}
+.ordCaptions {
+  display: flex;
+  gap: 9px 20px;
+  align-items: center;
+  color: #47637d;
+  font-size: 12.5px;
+  flex-wrap: wrap;
+  margin: 11px 0;
+}
+.ordCaptions .currentTrace {
+  color: #125888;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: bold;
+}
+#orderContent .optionTable td:first-child,
+#orderContent .optionTable td:nth-child(2) {
+  width: 34px;
+  text-align: center;
+  padding-inline: 5px;
+}
+#orderContent .optionTable td:nth-child(3) {
+  width: auto;
+  text-align: start;
+}
+#orderContent .optionTable th:nth-child(3) {
+  text-align: start;
+}
+#orderContent .optionTable td:nth-last-child(-n + 2) {
+  width: 84px;
+  text-align: end;
+}
+#orderContent details {
+  border-block: 1px solid #d9e3ed;
+  padding: 10px 0;
+}
+#orderContent summary {
+  color: #215886;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}
+#orderContent p {
+  line-height: 1.55;
+}
+#orderContent small {
+  overflow-wrap: anywhere;
+  color: #526b82;
+}
+#orderContent {
+  overflow-x: auto;
+  min-width: 0;
+  scrollbar-width: thin;
+}
+#orderContent .orderChoices {
+  min-width: 490px;
+}
+#orderFiles[hidden],
+#orderPanel[hidden],
+#qPager[hidden],
+#worldBar[hidden],
+#orderEvidence[hidden] {
+  display: none !important;
+}
+@container (max-width:720px) {
+  #worldBar label span {
+    display: none;
+  }
+  .layoutStrip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .worldStudy .studyTitle > div:first-child {
+    flex-basis: 100%;
+  }
+}
+@media (max-width: 860px) {
+  #orderPanel {
+    display: flex;
+    flex-direction: column;
+  }
+  #orderList {
+    max-height: 166px;
+    flex: auto;
+  }
+  #orderIndex {
+    border-bottom: 1px solid #cbd7e0;
+  }
+  #orderPanel .outputPaper {
+    padding: 13px 10px;
+  }
+  .worldStudy #qList table {
+    min-width: 405px;
+  }
+  #worldBar #qLocale {
+    max-width: 154px;
+  }
+  #orderPanel .studyTitle h1 {
+    font-size: 19px;
+  }
+  #orderFiles {
+    padding-block: 5px;
+  }
+  #orderList .ordLegend {
+    padding-bottom: 5px;
+  }
+  .worldStudy .studyTitle {
+    gap: 9px;
+  }
+}
+@media print {
+  #orderPanel:not([hidden]) {
+    display: block !important;
+  }
+  #orderIndex,
+  #orderNav,
+  #orderFiles,
+  .worldStudy #qPager,
+  #qExpand {
+    display: none !important;
+  }
+  .layoutStrip button {
+    print-color-adjust: exact;
+  }
+}
+.studyActions {
+  display: flex;
+  align-items: start;
+  gap: 12px 26px;
+  flex-wrap: wrap;
+}
+.studyActions details[open] {
+  flex-basis: 100%;
+}
+#gradeTools {
+  margin: 0 0 12px;
+  color: #365675;
+  font-size: 13px;
+}
+#gradeTools summary {
+  color: #1f649c;
+  cursor: pointer;
+  font-weight: 600;
+  padding-block: 4px;
+}
+.gradeBody {
+  padding: 9px 14px 13px;
+  background: #f4f8fc;
+  border-block: 1px solid #d5e0ec;
+  margin-top: 8px;
+}
+.gradeBody p {
+  margin: 0 0 8px;
+  line-height: 1.55;
+}
+.gradeButtons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+.gradeButtons button {
+  padding: 7px 11px;
+  color: #205d8b;
+  font-size: 13px;
+}
+#gradeOpen {
+  background: #275d8c;
+  color: white;
+}
+#gradeOpen:hover {
+  background: #194879;
+}
+.gradeNote {
+  color: #365778;
+  font-size: 13px;
+}
+#orderContent .optionTable td:nth-child(3) {
+  white-space: normal;
+}
+#pairCsv #runLimits {
+  flex-grow: 1;
+  text-align: end;
+}
+#pairCsv #pairNames:empty {
+  display: none;
+}
+#pairCsv .samplesRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  align-items: center;
+  width: 100%;
+}
+@media (max-width: 760px) {
+  #pairCsv #runLimits {
+    text-align: start;
+  }
+}
+#orderContent .optionTable td:nth-child(2) {
+  width: 44px;
+  white-space: nowrap;
+}
+#orderContent .ordCaptions span {
+  unicode-bidi: isolate;
+}
+#orderContent .orderChoices tr.gold td {
+  border-block-color: #d6e8e1;
+}
+#orderPanel .orderChoices td:last-child,
+#orderPanel .orderChoices td:nth-last-child(2) {
+  padding-inline: 7px;
+  min-width: 76px;
+}
+#orderContent .optionTable td:nth-child(3) {
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+.orderPicks {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.orderPicks select {
+  font-size: 13px;
+  max-width: 210px;
+}
+#pairedNote {
+  color: #496177;
+  font-size: 12px;
+  line-height: 1.42;
+  margin: 6px 0;
+}
+#pHeading {
+  white-space: nowrap;
+}
+#studyTable td:nth-child(8) {
+  font-variant-numeric: tabular-nums;
+  color: #285071;
+}

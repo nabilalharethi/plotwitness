@@ -1,0 +1,6 @@
+{"id":"F01","language":"English","text":"The library opens on Tuesday and Thursday.\n\nOn which day is it open?","choices":["Monday","Tuesday","Friday","Sunday"],"expected":2}
+{"id":"F01","language":"Swedish","text":"Biblioteket är öppet på tisdagar och torsdagar.\n\nVilken dag är det öppet?","choices":["Måndag","Tisdag","Fredag","Söndag"],"expected":2}
+{"id":"F01","language":"Arabic","text":"تفتح المكتبة يومي الثلاثاء والخميس.\n\nفي أي يوم تفتح المكتبة؟","choices":["الاثنين","الثلاثاء","الجمعة","الأحد"],"expected":2}
+{"id":"F02","language":"English","text":"Mira puts a red pen in a green bag.\n\nWhat colour is the pen?","choices":["Blue","Green","Black","Red"],"expected":4}
+{"id":"F02","language":"Swedish","text":"Mira lägger en röd penna i en grön väska.\n\nVilken färg har pennan?","choices":["Blå","Grön","Svart","Röd"],"expected":4}
+{"id":"F02","language":"Arabic","text":"وضعت ميرا قلمًا أحمر في حقيبة خضراء.\n\nما لون القلم؟","choices":["أزرق","أخضر","أسود","أحمر"],"expected":4}

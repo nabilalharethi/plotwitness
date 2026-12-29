@@ -1,0 +1,102 @@
+{
+  "format": "answers",
+  "tests": 2700,
+  "losses": 360,
+  "gains": 409,
+  "balancedGroups": 0,
+  "groups": [
+    {
+      "language": "English",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 255,
+      "passesB": 260,
+      "losses": 113,
+      "gains": 118,
+      "deltaPP": 0.5555555555555556
+    },
+    {
+      "language": "Arabic",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 245,
+      "passesB": 260,
+      "losses": 123,
+      "gains": 138,
+      "deltaPP": 1.6666666666666667
+    },
+    {
+      "language": "Swedish",
+      "task": "Evaluation",
+      "model": "A / B",
+      "n": 900,
+      "passesA": 249,
+      "passesB": 278,
+      "losses": 124,
+      "gains": 153,
+      "deltaPP": 3.2222222222222223
+    }
+  ],
+  "study": {
+    "reference": "MiniLM",
+    "candidate": "E5-small",
+    "passages": 488,
+    "questions": 900,
+    "replicates": 10000,
+    "languages": {
+      "English": {
+        "pairs": 900,
+        "a": 255,
+        "b": 260,
+        "losses": 113,
+        "gains": 118,
+        "delta": 0.556,
+        "ci95": [
+          -2.769,
+          3.88
+        ]
+      },
+      "Swedish": {
+        "pairs": 900,
+        "a": 249,
+        "b": 278,
+        "losses": 124,
+        "gains": 153,
+        "delta": 3.222,
+        "ci95": [
+          -0.439,
+          6.793
+        ]
+      },
+      "Arabic": {
+        "pairs": 900,
+        "a": 245,
+        "b": 260,
+        "losses": 123,
+        "gains": 138,
+        "delta": 1.667,
+        "ci95": [
+          -1.78,
+          5.257
+        ]
+      }
+    },
+    "overall": {
+      "pairs": 2700,
+      "a": 749,
+      "b": 798,
+      "losses": 360,
+      "gains": 409,
+      "delta": 1.815,
+      "ci95": [
+        -0.438,
+        4.083
+      ]
+    },
+    "opposite": 78,
+    "englishGainOtherLoss": 24,
+    "bothWrongDifferent": 644
+  }
+}

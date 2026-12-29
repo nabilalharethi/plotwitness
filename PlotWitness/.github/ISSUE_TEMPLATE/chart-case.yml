@@ -1,0 +1,45 @@
+name: Report a chart comparison
+description: Help reproduce a missed change, an unexpected warning or an unsupported chart.
+title: "[Chart case] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use synthetic or public data only. Do not upload workplace exports, user records or sensitive reports.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What happened?
+      options:
+        - A change was missed
+        - An equivalent chart was flagged
+        - An interaction was unsupported
+        - A real regression was caught
+        - A replay failed
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: PlotWitness version and environment
+      placeholder: "0.7.0, Python adapter with Altair 6.4, strict mode"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Which controls did you set and what did you expect?
+      description: Explain how you calculated the expected values.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What did PlotWitness report?
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Optional public or synthetic reproduction
+      description: Paste tiny, shareable Vega-Lite examples or link to a public sample.

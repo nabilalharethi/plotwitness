@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="584" viewBox="0 0 1200 584" role="img"><title>PlotWitness model comparison</title><desc>Both versions agree in the opening view. For Swedish support tasks Reed changes from 90 to 60 percent. Cedar stays at 80 percent.</desc>
+<rect x="0" y="0" width="1200" height="584" rx="24" fill="#f1f1f6"/>
+<rect x="0" y="0" width="1200" height="149" rx="23" fill="#1c213a"/>
+<rect x="0" y="115" width="1200" height="34" rx="0" fill="#1c213a"/>
+<rect x="42" y="34" width="6" height="16" rx="1" fill="white"/>
+<rect x="53" y="26" width="6" height="24" rx="1" fill="white"/>
+<rect x="64" y="40" width="6" height="10" rx="1" fill="white"/>
+<rect x="64" y="24" width="9" height="9" rx="4.5" fill="#fe9266"/>
+<text x="86" y="48" font-family="Inter, Arial, sans-serif" font-size="25" fill="#ffffff" font-weight="700" text-anchor="start">PlotWitness</text>
+<text x="1156" y="47" font-family="Inter, Arial, sans-serif" font-size="16" fill="#c6c7f5" font-weight="600" text-anchor="end">MODEL PASS RATES    /    SYNTHETIC EXAMPLE</text>
+<text x="42" y="111" font-family="Inter, Arial, sans-serif" font-size="46" fill="white" font-weight="700" text-anchor="start">Two filters flip the winner.</text>
+<text x="1156" y="105" font-family="Inter, Arial, sans-serif" font-size="23" fill="#ffd3c2" font-weight="600" text-anchor="end">48 of 99 views differ</text>
+<rect x="28" y="175" width="564" height="325" rx="18" fill="white"/>
+<text x="52" y="218" font-family="Inter, Arial, sans-serif" font-size="25" fill="#1c213a" font-weight="700" text-anchor="start">All languages  /  All tasks</text>
+<rect x="458" y="192" width="109" height="35" rx="9" fill="#e0f6f1"/>
+<text x="512" y="216" font-family="Inter, Arial, sans-serif" font-size="18" fill="#087d74" font-weight="700" text-anchor="middle">Agree</text>
+<text x="232" y="266" font-family="Inter, Arial, sans-serif" font-size="19" fill="#6253cd" font-weight="700" text-anchor="middle">Cedar</text>
+<text x="454" y="266" font-family="Inter, Arial, sans-serif" font-size="19" fill="#087d74" font-weight="700" text-anchor="middle">Reed</text>
+<text x="49" y="315" font-family="Inter, Arial, sans-serif" font-size="17" fill="#59617a" font-weight="600" text-anchor="start">Reference</text>
+<rect x="150" y="297" width="145" height="22" rx="5" fill="#eeeff5"/>
+<rect x="150" y="297" width="116" height="22" rx="5" fill="#6253cd"/>
+<text x="306" y="315" font-family="Inter, Arial, sans-serif" font-size="19" fill="#1c213a" font-weight="700" text-anchor="start">80%</text>
+<rect x="371" y="297" width="145" height="22" rx="5" fill="#eeeff5"/>
+<rect x="371" y="297" width="108.75" height="22" rx="5" fill="#087d74"/>
+<text x="527" y="315" font-family="Inter, Arial, sans-serif" font-size="19" fill="#1c213a" font-weight="700" text-anchor="start">75%</text>
+<text x="49" y="389" font-family="Inter, Arial, sans-serif" font-size="17" fill="#59617a" font-weight="600" text-anchor="start">Candidate</text>
+<rect x="150" y="371" width="145" height="22" rx="5" fill="#eeeff5"/>
+<rect x="150" y="371" width="116" height="22" rx="5" fill="#6253cd"/>
+<text x="306" y="389" font-family="Inter, Arial, sans-serif" font-size="19" fill="#1c213a" font-weight="700" text-anchor="start">80%</text>
+<rect x="371" y="371" width="145" height="22" rx="5" fill="#eeeff5"/>
+<rect x="371" y="371" width="108.75" height="22" rx="5" fill="#087d74"/>
+<text x="527" y="389" font-family="Inter, Arial, sans-serif" font-size="19" fill="#1c213a" font-weight="700" text-anchor="start">75%</text>
+<rect x="52" y="424" width="516" height="1" rx="0" fill="#e1e2ea"/>
+<text x="52" y="467" font-family="Inter, Arial, sans-serif" font-size="20" fill="#087d74" font-weight="600" text-anchor="start">Cedar leads in both versions.</text>
+<rect x="608" y="175" width="564" height="325" rx="18" fill="white"/>
+<text x="632" y="218" font-family="Inter, Arial, sans-serif" font-size="25" fill="#1c213a" font-weight="700" text-anchor="start">Swedish  /  Support</text>
+<rect x="1038" y="192" width="109" height="35" rx="9" fill="#ffede6"/>
+<text x="1092" y="216" font-family="Inter, Arial, sans-serif" font-size="18" fill="#b73e1a" font-weight="700" text-anchor="middle">Different</text>
+<text x="812" y="266" font-family="Inter, Arial, sans-serif" font-size="19" fill="#6253cd" font-weight="700" text-anchor="middle">Cedar</text>
+<text x="1034" y="266" font-family="Inter, Arial, sans-serif" font-size="19" fill="#087d74" font-weight="700" text-anchor="middle">Reed</text>
+<text x="629" y="315" font-family="Inter, Arial, sans-serif" font-size="17" fill="#59617a" font-weight="600" text-anchor="start">Reference</text>
+<rect x="730" y="297" width="145" height="22" rx="5" fill="#eeeff5"/>
+<rect x="730" y="297" width="116" height="22" rx="5" fill="#6253cd"/>
+<text x="886" y="315" font-family="Inter, Arial, sans-serif" font-size="19" fill="#1c213a" font-weight="700" text-anchor="start">80%</text>
+<rect x="951" y="297" width="145" height="22" rx="5" fill="#eeeff5"/>
+<rect x="951" y="297" width="130.5" height="22" rx="5" fill="#087d74"/>
+<text x="1107" y="315" font-family="Inter, Arial, sans-serif" font-size="19" fill="#1c213a" font-weight="700" text-anchor="start">90%</text>
+<text x="629" y="389" font-family="Inter, Arial, sans-serif" font-size="17" fill="#59617a" font-weight="600" text-anchor="start">Candidate</text>
+<rect x="730" y="371" width="145" height="22" rx="5" fill="#eeeff5"/>
+<rect x="730" y="371" width="116" height="22" rx="5" fill="#6253cd"/>
+<text x="886" y="389" font-family="Inter, Arial, sans-serif" font-size="19" fill="#1c213a" font-weight="700" text-anchor="start">80%</text>
+<rect x="951" y="371" width="145" height="22" rx="5" fill="#eeeff5"/>
+<rect x="951" y="371" width="87" height="22" rx="5" fill="#087d74"/>
+<text x="1107" y="389" font-family="Inter, Arial, sans-serif" font-size="19" fill="#1c213a" font-weight="700" text-anchor="start">60%</text>
+<rect x="632" y="424" width="516" height="1" rx="0" fill="#e1e2ea"/>
+<text x="632" y="467" font-family="Inter, Arial, sans-serif" font-size="20" fill="#b73e1a" font-weight="600" text-anchor="start">The lead shifts from Reed to Cedar.</text>
+<text x="43" y="552" font-family="Inter, Arial, sans-serif" font-size="19" fill="#59617a" font-weight="500" text-anchor="start">Replay data</text>
+<text x="181" y="552" font-family="Inter, Arial, sans-serif" font-size="20" fill="#1c213a" font-weight="700" text-anchor="start">1,280 rows → 29 rows</text>
+<text x="1155" y="552" font-family="Inter, Arial, sans-serif" font-size="18" fill="#59617a" font-weight="500" text-anchor="end">99 views agree after restoring the final score field.</text>
+</svg>

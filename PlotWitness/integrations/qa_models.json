@@ -1,0 +1,20 @@
+{
+  "mt0-small": {
+    "repository": "bigscience/mt0-small",
+    "revision": "8116a34237e19160ec003147e758f065876d95f0",
+    "files": {
+      "model.safetensors": "9e3d320de3e92f254a1d03b0a5771ac960e3e151f9ee00bfbb3d0deb9da42daa",
+      "tokenizer.json": "93c3578052e1605d8332eb961bc08d72e246071974e4cc54aa6991826b802aa5",
+      "config.json": "1739237f2d091ee2970e28bcebbb410db3559b3e27b1fa5e41dc542481fea7de"
+    }
+  },
+  "mt0-base": {
+    "repository": "bigscience/mt0-base",
+    "revision": "0c500042c1f80b6b6ec208cf73d9ee43f1dac245",
+    "files": {
+      "model.safetensors": "03b9382ef482b135b5bda122e512cdb804df8b6a51c942338953002ab2a13d3d",
+      "tokenizer.json": "93c3578052e1605d8332eb961bc08d72e246071974e4cc54aa6991826b802aa5",
+      "config.json": "887af283269b89f3f6bd2072e24da21f1c7224ba97596c4fbf30a3362ab30066"
+    }
+  }
+}

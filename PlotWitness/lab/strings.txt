@@ -1,0 +1,359 @@
+keys|file|view|compare|help|open|save|share|print|close|hide|minimize|maximize|restore|locale
+keys|opening|first|prev|next|explorer|examples|evals|penguins|axis|precision|custom|report
+keys|combos|same|different|unknown|summary|checked|rows|plots|values|replay|reference|candidate|marks
+keys|diagnosis|property|remaining|edit|allAgree|incomplete|empty|restored|unfixed|strict|labels|fields|local
+keys|language|task|All|Swedish|English|Support|Search|island|sex|female|male|final|draft|pass|birds
+keys|openHint|browse|fill|clear|run|cancel|working|invalid|large|timeout|worker|copied|saved|credits|loadFail
+keys|aboutText|limits|privacy|flip|matched|both|reverse|rounded|agree|differentNote|editHint|private|startHere
+en|File|View|Compare|Help|Open pair…|Save report|Copy view link|Print|Close|Hide|Minimize|Maximize|Restore|Language
+en|Opening view|First difference|Previous difference|Next difference|Explorer|Examples|Model rankings|Penguin counts|Reversed axis|Hidden rounding|My charts|Report
+en|Filter combinations|Agree|Different|Untested|Summary|Checked|Rows|Charts|Values|Replay data|Reference|Candidate|Marks
+en|Tested changes|Property|Differences left|Try this change|All checked views agree.|Incomplete coverage|No marks|This edit restores agreement across all checked views.|No tested edit restored full agreement.|Strict numeric checks|Labels|Fields|Local
+en|Language|Task|All|Swedish|English|Support|Search|Island|Sex|Female|Male|Final scores|Draft scores|Pass rate|Birds
+en|Choose or paste two trusted Vega-Lite JSON charts with the same rows and controls.|Browse…|Load example|Clear|Compare|Cancel|Comparing…|Enter two valid JSON charts.|Maximum 1 MB per file and 5,000 rows.|Time limit reached. Try smaller charts.|Open the file in a desktop browser or use the CLI.|Link copied.|Report prepared. Check the contents before sharing.|Third-party notices|Cannot read the file.
+en|Start with the opening view. Select the first difference to find the filters that changed the result.|Strict mode checks labels, direct numeric positions and continuous scale direction. Other visual changes can be missed.|Charts stay on your device. A report can contain sensitive data.|Reed changes from {a}% to {b}%. Cedar stays at 80%. The winner changes.|Both versions put Cedar first.|The reference requires both filters. The candidate accepts either.|Higher values point in opposite directions.|Rounding hides a change of 0.12 in each reading.|The compared values agree.|The compared values differ.|The edit is ready to test on a copy.|Local files|Open
+sv|Arkiv|Visa|Jämför|Hjälp|Öppna par…|Spara rapport|Kopiera länk till vyn|Skriv ut|Stäng|Dölj|Minimera|Maximera|Återställ|Språk
+sv|Startvy|Första skillnaden|Föregående skillnad|Nästa skillnad|Utforskare|Exempel|Modellrankning|Antal pingviner|Omvänd axel|Dold avrundning|Mina diagram|Rapport
+sv|Filterkombinationer|Lika|Olika|Ej testad|Sammanfattning|Kontrollerade|Rader|Diagram|Värden|Testdata|Referens|Ny version|Markeringar
+sv|Testade ändringar|Egenskap|Återstående skillnader|Prova ändringen|Alla kontrollerade vyer stämmer överens.|Ofullständig kontroll|Inga markeringar|Med den här ändringen stämmer alla kontrollerade vyer överens.|Ingen testad ändring fick alla vyer att stämma överens.|Strikt talkontroll|Etiketter|Fält|Lokalt
+sv|Språk|Uppgift|Alla|Svenska|Engelska|Support|Sökning|Ö|Kön|Hona|Hane|Slutpoäng|Preliminära poäng|Andel godkända|Fåglar
+sv|Välj eller klistra in två betrodda Vega-Lite-diagram i JSON-format med samma rader och reglage.|Bläddra…|Läs in exempel|Rensa|Jämför|Avbryt|Jämför…|Ange två giltiga diagram i JSON-format.|Högst 1 MB per fil och 5 000 rader.|Tidsgränsen har nåtts. Prova mindre diagram.|Öppna filen i en webbläsare på datorn eller använd kommandoraden.|Länken har kopierats.|Rapporten är klar. Granska innehållet innan du delar den.|Licenser från tredje part|Filen kunde inte läsas.
+sv|Börja i startvyn. Välj den första skillnaden för att se vilka filter som ändrade resultatet.|Strikt läge jämför etiketter, numeriska positioner och riktningen på kontinuerliga skalor. Andra visuella ändringar kan missas.|Diagrammen stannar på din enhet. Rapporten kan innehålla känsliga uppgifter.|Reed går från {a} % till {b} %. Cedar ligger kvar på 80 %. Vinnaren ändras.|Cedar leder i båda versionerna.|Referensen kräver båda filtren. I den nya versionen räcker det med ett.|Högre värden visas i motsatta riktningar.|Avrundningen döljer en ändring på 0,12 i varje mätvärde.|De jämförda värdena stämmer överens.|De jämförda värdena skiljer sig åt.|Ändringen kan nu testas på en kopia.|Lokala filer|Öppna
+ar|ملف|عرض|مقارنة|مساعدة|فتح مخططين…|حفظ التقرير|نسخ رابط العرض|طباعة|إغلاق|إخفاء|تصغير|تكبير|استعادة|اللغة
+ar|العرض الأولي|أول اختلاف|الاختلاف السابق|الاختلاف التالي|المستكشف|أمثلة|ترتيب النماذج|أعداد البطاريق|محور معكوس|تقريب مخفي|مخططاتي|التقرير
+ar|تركيبات المرشحات|متطابق|مختلف|لم يُختبر|الملخص|العروض المفحوصة|الصفوف|المخططات|القيم|بيانات إعادة الاختبار|المرجع|النسخة الجديدة|العلامات
+ar|التغييرات المختبرة|الخاصية|الاختلافات المتبقية|تجربة التغيير|تتطابق كل العروض المفحوصة.|الفحص غير مكتمل|لا توجد علامات|يعيد هذا التغيير التطابق في كل العروض المفحوصة.|لم يحقق أي تغيير مختبر تطابقًا كاملًا.|تدقيق رقمي صارم|التسميات|الحقول|محلي
+ar|اللغة|المهمة|الكل|السويدية|الإنجليزية|الدعم|البحث|الجزيرة|الجنس|أنثى|ذكر|النتائج النهائية|النتائج الأولية|نسبة النجاح|الطيور
+ar|اختر أو الصق مخططين موثوقين بتنسيق Vega-Lite JSON لهما الصفوف وعناصر التحكم نفسها.|استعراض…|تحميل مثال|مسح|مقارنة|إلغاء|جارٍ إجراء المقارنة…|أدخل مخططين صالحين بتنسيق JSON.|الحد الأقصى لكل ملف ١ ميغابايت و٥٬٠٠٠ صف.|انتهت المهلة. جرّب مخططات أصغر.|افتح الملف في متصفح على الكمبيوتر أو استخدم سطر الأوامر.|تم نسخ الرابط.|التقرير جاهز. راجع محتواه قبل مشاركته.|تراخيص الجهات الخارجية|تعذّرت قراءة الملف.
+ar|ابدأ بالعرض الأولي. اختر أول اختلاف لمعرفة المرشحات التي غيّرت النتيجة.|يفحص الوضع الصارم التسميات والمواضع الرقمية المباشرة واتجاه المقاييس المتصلة. قد لا يرصد تغييرات مرئية أخرى.|تبقى المخططات على جهازك. قد يحتوي التقرير على بيانات حساسة.|تتغير نتيجة Reed من {a}٪ إلى {b}٪، وتبقى نتيجة Cedar عند ٨٠٪. يتغير الفائز.|يتصدّر Cedar في النسختين.|يتطلب المرجع تحقق الشرطين معًا، بينما تكتفي النسخة الجديدة بأحدهما.|تظهر القيم الأعلى في اتجاهين متعاكسين.|يخفي التقريب تغييرًا قدره ٠٫١٢ في كل قراءة.|القيم المقارَنة متطابقة.|القيم المقارَنة مختلفة.|التغيير جاهز للاختبار على نسخة.|ملفات محلية|فتح
+es|Archivo|Ver|Comparar|Ayuda|Abrir par…|Guardar informe|Copiar enlace de la vista|Imprimir|Cerrar|Ocultar|Minimizar|Maximizar|Restaurar|Idioma
+es|Vista inicial|Primera diferencia|Diferencia anterior|Siguiente diferencia|Explorador|Ejemplos|Clasificación de modelos|Recuento de pingüinos|Eje invertido|Redondeo oculto|Mis gráficos|Informe
+es|Combinaciones de filtros|Coinciden|Difieren|Sin probar|Resumen|Vistas revisadas|Filas|Gráficos|Valores|Datos de reproducción|Referencia|Versión nueva|Marcas
+es|Cambios probados|Propiedad|Diferencias restantes|Probar cambio|Todas las vistas revisadas coinciden.|Revisión incompleta|Sin marcas|Con este cambio coinciden todas las vistas revisadas.|Ningún cambio probado logró la coincidencia total.|Verificación numérica estricta|Etiquetas|Campos|Local
+es|Idioma|Tarea|Todos|Sueco|Inglés|Soporte|Búsqueda|Isla|Sexo|Hembra|Macho|Notas finales|Notas provisionales|Tasa de éxito|Aves
+es|Elige o pega dos gráficos Vega-Lite JSON de confianza con las mismas filas y controles.|Examinar…|Cargar ejemplo|Borrar|Comparar|Cancelar|Comparando…|Introduce dos gráficos JSON válidos.|Máximo de 1 MB por archivo y 5000 filas.|Se agotó el tiempo. Prueba con gráficos más pequeños.|Abre el archivo en un navegador de escritorio o usa la línea de comandos.|Enlace copiado.|Informe listo. Revisa su contenido antes de compartirlo.|Licencias de terceros|No se pudo leer el archivo.
+es|Empieza en la vista inicial. Selecciona la primera diferencia para ver qué filtros cambiaron el resultado.|El modo estricto comprueba etiquetas, posiciones numéricas directas y la dirección de las escalas continuas. Puede omitir otros cambios visuales.|Los gráficos se quedan en tu dispositivo. El informe puede incluir datos confidenciales.|Reed pasa del {a} % al {b} %. Cedar se mantiene en el 80 %. Cambia el ganador.|Cedar encabeza ambas versiones.|La referencia exige ambos filtros. La versión nueva acepta cualquiera de los dos.|Los valores más altos apuntan en direcciones opuestas.|El redondeo oculta un cambio de 0,12 en cada lectura.|Los valores comparados coinciden.|Los valores comparados difieren.|El cambio está listo para probarse en una copia.|Archivos locales|Abrir
+fr|Fichier|Affichage|Comparer|Aide|Ouvrir une paire…|Enregistrer le rapport|Copier le lien de la vue|Imprimer|Fermer|Masquer|Réduire|Agrandir|Restaurer|Langue
+fr|Vue initiale|Premier écart|Écart précédent|Écart suivant|Explorateur|Exemples|Classement des modèles|Nombre de manchots|Axe inversé|Arrondi masqué|Mes graphiques|Rapport
+fr|Combinaisons de filtres|Identique|Différent|Non testé|Résumé|Vues vérifiées|Lignes|Graphiques|Valeurs|Données de test|Référence|Nouvelle version|Marques
+fr|Modifications testées|Propriété|Écarts restants|Essayer la modification|Toutes les vues vérifiées concordent.|Vérification partielle|Aucune marque|Cette modification rétablit la concordance sur toutes les vues vérifiées.|Aucune modification testée ne résout tous les écarts.|Contrôle numérique strict|Libellés|Champs|Local
+fr|Langue|Tâche|Tout|Suédois|Anglais|Assistance|Recherche|Île|Sexe|Femelle|Mâle|Notes finales|Notes provisoires|Taux de réussite|Oiseaux
+fr|Choisissez ou collez deux graphiques Vega-Lite JSON fiables avec les mêmes lignes et commandes.|Parcourir…|Charger un exemple|Effacer|Comparer|Annuler|Comparaison…|Saisissez deux graphiques JSON valides.|1 Mo par fichier et 5 000 lignes maximum.|Délai dépassé. Essayez des graphiques plus petits.|Ouvrez le fichier dans un navigateur sur ordinateur ou utilisez la ligne de commande.|Lien copié.|Rapport prêt. Vérifiez le contenu avant de le partager.|Licences tierces|Lecture du fichier impossible.
+fr|Commencez par la vue initiale. Sélectionnez le premier écart pour identifier les filtres qui ont changé le résultat.|Le mode strict vérifie les libellés, les positions numériques directes et le sens des échelles continues. D’autres changements visuels peuvent passer inaperçus.|Les graphiques restent sur votre appareil. Le rapport peut contenir des données sensibles.|Reed passe de {a} % à {b} %. Cedar reste à 80 %. Le gagnant change.|Cedar arrive en tête dans les deux versions.|La référence impose les deux filtres. Un seul suffit dans la nouvelle version.|Les valeurs supérieures vont dans des sens opposés.|L’arrondi masque un écart de 0,12 pour chaque mesure.|Les valeurs comparées concordent.|Les valeurs comparées diffèrent.|La modification est prête à être testée sur une copie.|Fichiers locaux|Ouvrir
+de|Datei|Ansicht|Vergleichen|Hilfe|Paar öffnen…|Bericht speichern|Ansichtslink kopieren|Drucken|Schließen|Ausblenden|Minimieren|Maximieren|Wiederherstellen|Sprache
+de|Startansicht|Erster Unterschied|Voriger Unterschied|Nächster Unterschied|Explorer|Beispiele|Modellrangfolge|Pinguinzählung|Umgekehrte Achse|Verdeckte Rundung|Meine Diagramme|Bericht
+de|Filterkombinationen|Gleich|Abweichend|Ungeprüft|Übersicht|Geprüfte Ansichten|Zeilen|Diagramme|Werte|Testdaten|Referenz|Neue Version|Markierungen
+de|Geprüfte Änderungen|Eigenschaft|Restliche Abweichungen|Änderung testen|Alle geprüften Ansichten stimmen überein.|Prüfung unvollständig|Keine Markierungen|Mit dieser Änderung stimmen alle geprüften Ansichten überein.|Keine getestete Änderung behob alle Unterschiede.|Strenge Zahlenprüfung|Beschriftungen|Felder|Lokal
+de|Sprache|Aufgabe|Alle|Schwedisch|Englisch|Support|Suche|Insel|Geschlecht|Weiblich|Männlich|Endwerte|Vorläufige Werte|Erfolgsquote|Vögel
+de|Zwei vertrauenswürdige Vega-Lite-Diagramme im JSON-Format mit identischen Zeilen und Steuerelementen auswählen oder einfügen.|Durchsuchen…|Beispiel laden|Leeren|Vergleichen|Abbrechen|Vergleich läuft…|Zwei gültige JSON-Diagramme eingeben.|Maximal 1 MB pro Datei und 5.000 Zeilen.|Zeitlimit erreicht. Kleinere Diagramme versuchen.|Datei in einem Desktopbrowser öffnen oder die Befehlszeile verwenden.|Link kopiert.|Bericht erstellt. Inhalt vor der Weitergabe prüfen.|Drittlizenzen|Datei kann nicht gelesen werden.
+de|Mit der Startansicht beginnen. Der erste Unterschied zeigt, welche Filter das Ergebnis verändern.|Der strenge Modus prüft Beschriftungen, direkte numerische Positionen und die Richtung stetiger Skalen. Andere visuelle Änderungen können unentdeckt bleiben.|Diagramme bleiben auf Ihrem Gerät. Der Bericht kann vertrauliche Daten enthalten.|Reed wechselt von {a} % auf {b} %. Cedar bleibt bei 80 %. Die Führung wechselt.|Cedar liegt in beiden Versionen vorn.|Die Referenz erfordert beide Filter. Für die neue Version genügt einer.|Höhere Werte zeigen in entgegengesetzte Richtungen.|Die Rundung verdeckt eine Änderung um 0,12 pro Messwert.|Die verglichenen Werte stimmen überein.|Die verglichenen Werte weichen ab.|Die Änderung kann an einer Kopie getestet werden.|Lokale Dateien|Öffnen
+pt|Arquivo|Exibir|Comparar|Ajuda|Abrir par…|Salvar relatório|Copiar link da visualização|Imprimir|Fechar|Ocultar|Minimizar|Maximizar|Restaurar|Idioma
+pt|Vista inicial|Primeira diferença|Diferença anterior|Próxima diferença|Explorador|Exemplos|Classificação de modelos|Contagem de pinguins|Eixo invertido|Arredondamento oculto|Meus gráficos|Relatório
+pt|Combinações de filtros|Iguais|Diferentes|Sem teste|Resumo|Verificadas|Linhas|Gráficos|Valores|Dados de teste|Referência|Nova versão|Marcas
+pt|Alterações testadas|Propriedade|Diferenças restantes|Testar alteração|Todas as vistas verificadas coincidem.|Verificação incompleta|Sem marcas|Essa alteração elimina as diferenças em todas as vistas verificadas.|Nenhuma alteração testada resolveu todas as diferenças.|Verificação numérica rigorosa|Rótulos|Campos|Local
+pt|Idioma|Tarefa|Todos|Sueco|Inglês|Suporte|Busca|Ilha|Sexo|Fêmea|Macho|Notas finais|Notas preliminares|Taxa de sucesso|Aves
+pt|Escolha ou cole dois gráficos Vega-Lite JSON confiáveis com as mesmas linhas e controles.|Procurar…|Carregar exemplo|Limpar|Comparar|Cancelar|Comparando…|Insira dois gráficos JSON válidos.|Máximo de 1 MB por arquivo e 5.000 linhas.|Tempo esgotado. Tente gráficos menores.|Abra o arquivo no navegador do computador ou use a linha de comando.|Link copiado.|Relatório pronto. Confira o conteúdo antes de compartilhar.|Licenças de terceiros|Não foi possível ler o arquivo.
+pt|Comece pela vista inicial. Selecione a primeira diferença para identificar os filtros que mudaram o resultado.|O modo rigoroso verifica rótulos, posições numéricas diretas e o sentido das escalas contínuas. Outras mudanças visuais podem passar despercebidas.|Os gráficos ficam no dispositivo. O relatório pode conter dados confidenciais.|Reed passa de {a}% para {b}%. Cedar permanece em 80%. O vencedor muda.|Cedar lidera nas duas versões.|A referência exige os dois filtros. A nova versão aceita qualquer um.|Os valores maiores apontam em sentidos opostos.|O arredondamento esconde uma mudança de 0,12 em cada leitura.|Os valores comparados coincidem.|Os valores comparados são diferentes.|A alteração está pronta para ser testada em uma cópia.|Arquivos locais|Abrir
+zh|文件|视图|比较|帮助|打开两个图表…|保存报告|复制视图链接|打印|关闭|隐藏|最小化|最大化|还原|界面语言
+zh|初始视图|首个差异|上一个差异|下一个差异|资源管理器|示例|模型排名|企鹅数量|反向坐标轴|隐藏的舍入差异|我的图表|报告
+zh|筛选条件组合|一致|不同|未测试|摘要|已检查|行数|图表|数值|复现数据|参考版本|候选版本|标记
+zh|已测试的修改|属性|剩余差异|试用此修改|所有已检查的视图均一致。|检查不完整|没有标记|此修改使所有已检查的视图恢复一致。|已测试的修改均未消除所有差异。|严格数值检查|标签|字段|本地
+zh|语言|任务|全部|瑞典语|英语|支持|搜索|岛屿|性别|雌性|雄性|最终得分|初步得分|通过率|鸟类数量
+zh|选择或粘贴两个来源可信的 Vega-Lite JSON 图表。两个图表的数据行和控件必须相同。|浏览…|载入示例|清空|比较|取消|正在比较…|请输入两个有效的 JSON 图表。|每个文件最多 1 MB，最多 5,000 行。|比较超时。请尝试较小的图表。|请用桌面浏览器打开文件或使用命令行。|链接已复制。|报告已生成。分享前请检查内容。|第三方许可声明|无法读取文件。
+zh|从初始视图开始。选择首个差异，找出改变结果的筛选条件。|严格模式检查标签、直接绑定的数值位置以及连续比例尺的方向。其他视觉变化可能被遗漏。|图表保存在您的设备上。报告可能包含敏感数据。|Reed 从 {a}% 变为 {b}%，Cedar 保持在 80%，领先者发生了变化。|两个版本中都是 Cedar 领先。|参考版本要求同时满足两个条件，候选版本只需满足其中一个。|数值增大的方向相反。|舍入掩盖了每个读数 0.12 的变化。|比较的值一致。|比较的值不同。|修改已就绪，可以在副本上测试。|本地文件|打开
+ja|ファイル|表示|比較|ヘルプ|ペアを開く…|レポートを保存|表示のリンクをコピー|印刷|閉じる|非表示|最小化|最大化|元に戻す|表示言語
+ja|初期表示|最初の差異|前の差異|次の差異|エクスプローラー|サンプル|モデル順位|ペンギンの数|軸の反転|丸めで隠れた差|マイチャート|レポート
+ja|フィルターの組み合わせ|一致|不一致|未確認|概要|確認済み|行数|グラフ|値|再現用データ|基準版|候補版|マーク数
+ja|検証した変更|プロパティ|残りの差異|変更を試す|確認したすべての表示が一致しました。|一部のみ確認|マークなし|この変更で確認済みのすべての表示が一致します。|すべての差異を解消できる変更はありませんでした。|厳密な数値チェック|ラベル|フィールド|ローカル
+ja|言語|タスク|すべて|スウェーデン語|英語|サポート|検索|島|性別|メス|オス|最終スコア|暫定スコア|合格率|羽数
+ja|同じ行とコントロールを持つ信頼できる Vega-Lite JSON グラフを 2 つ選択または貼り付けてください。|参照…|例を読み込む|クリア|比較|キャンセル|比較中…|有効な JSON グラフを 2 つ入力してください。|各ファイルは最大 1 MB、5,000 行です。|時間切れです。小さいグラフをお試しください。|パソコンのブラウザーで開くか、コマンドラインを使用してください。|リンクをコピーしました。|レポートを作成しました。共有前に内容を確認してください。|サードパーティーのライセンス|ファイルを読み込めません。
+ja|初期表示から始め、最初の差異を選んで結果を変えたフィルターを確認します。|厳密モードではラベル、直接指定された数値位置、連続スケールの方向を確認します。他の視覚的な変更を見落とす場合があります。|グラフは端末内で処理されます。レポートに機密情報が含まれる場合があります。|Reed は {a}% から {b}% に変わり、Cedar は 80% のままです。首位が入れ替わります。|両方のバージョンで Cedar が首位です。|基準版は両方の条件を必要とし、候補版はどちらか一方で一致します。|値が大きくなる方向が逆です。|丸めによって各測定値の 0.12 の差が隠れています。|比較した値は一致します。|比較した値が異なります。|コピーで変更をテストできます。|ローカルファイル|開く
+ko|파일|보기|비교|도움말|차트 쌍 열기…|보고서 저장|보기 링크 복사|인쇄|닫기|숨기기|최소화|최대화|복원|표시 언어
+ko|처음 보기|첫 번째 차이|이전 차이|다음 차이|탐색기|예제|모델 순위|펭귄 수|뒤집힌 축|반올림으로 가려진 차이|내 차트|보고서
+ko|필터 조합|일치|불일치|미확인|요약|확인한 보기|행 수|차트|값|재현 데이터|기준 버전|비교 버전|마크 수
+ko|테스트한 변경 사항|속성|남은 차이|변경 시도|확인한 모든 보기가 일치합니다.|일부만 확인됨|마크 없음|이 변경으로 확인한 모든 보기가 일치합니다.|테스트한 변경으로 모든 차이를 해결하지 못했습니다.|엄격한 수치 검사|레이블|필드|로컬
+ko|언어|작업|전체|스웨덴어|영어|지원|검색|섬|성별|암컷|수컷|최종 점수|임시 점수|통과율|개체 수
+ko|데이터 행과 컨트롤이 같은 신뢰할 수 있는 Vega-Lite JSON 차트 두 개를 선택하거나 붙여 넣으세요.|찾아보기…|예제 불러오기|지우기|비교|취소|비교 중…|올바른 JSON 차트 두 개를 입력하세요.|파일당 최대 1 MB, 5,000행입니다.|시간이 초과되었습니다. 더 작은 차트를 사용하세요.|컴퓨터 브라우저에서 파일을 열거나 명령줄을 사용하세요.|링크를 복사했습니다.|보고서가 준비되었습니다. 공유하기 전에 내용을 확인하세요.|타사 라이선스|파일을 읽을 수 없습니다.
+ko|처음 보기에서 시작해 첫 번째 차이를 선택하면 결과를 바꾼 필터를 찾을 수 있습니다.|엄격 모드에서는 레이블, 직접 연결된 수치 위치와 연속 척도의 방향을 검사합니다. 다른 시각적 변화는 놓칠 수 있습니다.|차트는 기기에 저장됩니다. 보고서에는 민감한 데이터가 포함될 수 있습니다.|Reed는 {a}%에서 {b}%로 바뀌고 Cedar는 80%를 유지합니다. 1위가 달라집니다.|두 버전 모두 Cedar가 앞섭니다.|기준 버전은 두 조건을 모두 충족해야 하지만 비교 버전은 하나만 충족하면 됩니다.|값이 증가하는 방향이 서로 반대입니다.|반올림으로 각 측정값의 0.12 차이가 가려집니다.|비교한 값이 같습니다.|비교한 값이 다릅니다.|복사본에서 변경을 테스트할 수 있습니다.|로컬 파일|열기
+ru|Файл|Вид|Сравнение|Справка|Открыть пару…|Сохранить отчёт|Копировать ссылку на вид|Печать|Закрыть|Скрыть|Свернуть|Развернуть|Восстановить|Язык
+ru|Начальный вид|Первое отличие|Предыдущее отличие|Следующее отличие|Проводник|Примеры|Рейтинг моделей|Подсчёт пингвинов|Обратная ось|Скрытое округление|Мои диаграммы|Отчёт
+ru|Сочетания фильтров|Совпадает|Различается|Не проверено|Сводка|Проверено|Строки|Графики|Значения|Данные повтора|Эталон|Новая версия|Метки
+ru|Проверенные изменения|Свойство|Осталось отличий|Проверить изменение|Все проверенные виды совпадают.|Проверка неполная|Нет меток|После этого изменения все проверенные виды совпадают.|Ни одно из проверенных изменений не устранило все отличия.|Строгая проверка чисел|Подписи|Поля|Локально
+ru|Язык|Задача|Все|Шведский|Английский|Поддержка|Поиск|Остров|Пол|Самка|Самец|Итоговые оценки|Черновые оценки|Доля успехов|Птицы
+ru|Выберите или вставьте две диаграммы Vega-Lite JSON из надёжного источника с одинаковыми строками и элементами управления.|Обзор…|Загрузить пример|Очистить|Сравнить|Отмена|Сравнение…|Укажите две корректные диаграммы JSON.|Максимум 1 МБ на файл и 5 000 строк.|Время истекло. Попробуйте диаграммы поменьше.|Откройте файл в браузере на компьютере или используйте командную строку.|Ссылка скопирована.|Отчёт готов. Проверьте содержимое перед отправкой.|Сторонние лицензии|Не удалось прочитать файл.
+ru|Начните с исходного вида. Выберите первое отличие, чтобы увидеть фильтры, изменившие результат.|Строгий режим проверяет подписи, напрямую заданные числовые позиции и направление непрерывных шкал. Другие визуальные изменения могут остаться незамеченными.|Диаграммы остаются на вашем устройстве. В отчёте могут быть конфиденциальные данные.|Показатель Reed меняется с {a}% до {b}%. У Cedar остаётся 80%. Лидер меняется.|В обеих версиях лидирует Cedar.|Эталон требует соблюдения обоих условий. Новой версии достаточно одного.|Значения растут в противоположных направлениях.|Округление скрывает изменение каждого показания на 0,12.|Сравниваемые значения совпадают.|Сравниваемые значения различаются.|Изменение можно проверить на копии.|Локальные файлы|Открыть
+id|Berkas|Tampilan|Bandingkan|Bantuan|Buka pasangan…|Simpan laporan|Salin tautan tampilan|Cetak|Tutup|Sembunyikan|Minimalkan|Maksimalkan|Pulihkan|Bahasa
+id|Tampilan awal|Perbedaan pertama|Perbedaan sebelumnya|Perbedaan berikutnya|Penjelajah|Contoh|Peringkat model|Jumlah penguin|Sumbu terbalik|Pembulatan tersembunyi|Grafik saya|Laporan
+id|Kombinasi filter|Sama|Berbeda|Belum diuji|Ringkasan|Diperiksa|Baris|Grafik|Nilai|Data uji ulang|Acuan|Versi baru|Tanda
+id|Perubahan yang diuji|Properti|Sisa perbedaan|Coba perubahan|Semua tampilan yang diperiksa sama.|Pemeriksaan belum lengkap|Tanpa tanda|Perubahan ini menyamakan semua tampilan yang diperiksa.|Tidak ada perubahan yang menghilangkan semua perbedaan.|Pemeriksaan angka ketat|Label|Kolom|Lokal
+id|Bahasa|Tugas|Semua|Swedia|Inggris|Dukungan|Pencarian|Pulau|Jenis kelamin|Betina|Jantan|Skor akhir|Skor sementara|Tingkat kelulusan|Burung
+id|Pilih atau tempel dua grafik Vega-Lite JSON tepercaya dengan baris dan kontrol yang sama.|Telusuri…|Muat contoh|Bersihkan|Bandingkan|Batal|Membandingkan…|Masukkan dua grafik JSON yang valid.|Maksimum 1 MB per berkas dan 5.000 baris.|Waktu habis. Coba grafik yang lebih kecil.|Buka berkas di peramban desktop atau gunakan baris perintah.|Tautan disalin.|Laporan siap. Periksa isinya sebelum dibagikan.|Lisensi pihak ketiga|Berkas tidak dapat dibaca.
+id|Mulai dari tampilan awal. Pilih perbedaan pertama untuk menemukan filter yang mengubah hasil.|Mode ketat memeriksa label, posisi numerik langsung dan arah skala kontinu. Perubahan visual lain mungkin terlewat.|Grafik tetap di perangkat Anda. Laporan dapat memuat data sensitif.|Skor Reed berubah dari {a}% menjadi {b}%. Cedar tetap 80%. Pemenangnya berubah.|Cedar unggul pada kedua versi.|Acuan membutuhkan kedua filter. Versi baru menerima salah satunya.|Nilai yang lebih tinggi mengarah ke arah yang berlawanan.|Pembulatan menyembunyikan perubahan 0,12 pada setiap pengukuran.|Nilai yang dibandingkan sama.|Nilai yang dibandingkan berbeda.|Perubahan siap diuji pada salinan.|Berkas lokal|Buka
+hi|फ़ाइल|दृश्य|तुलना|सहायता|दो चार्ट खोलें…|रिपोर्ट सहेजें|दृश्य का लिंक कॉपी करें|प्रिंट करें|बंद करें|छिपाएँ|छोटा करें|बड़ा करें|बहाल करें|भाषा
+hi|आरंभिक दृश्य|पहला अंतर|पिछला अंतर|अगला अंतर|एक्सप्लोरर|उदाहरण|मॉडल की रैंकिंग|पेंगुइन की संख्या|उलटा अक्ष|छिपा हुआ पूर्णांकन|मेरे चार्ट|रिपोर्ट
+hi|फ़िल्टर के संयोजन|समान|अलग|जाँच बाकी|सारांश|जाँचे गए दृश्य|पंक्तियाँ|चार्ट|मान|पुनः जाँच का डेटा|संदर्भ|नया संस्करण|चिह्न
+hi|जाँचे गए बदलाव|गुण|शेष अंतर|बदलाव आज़माएँ|सभी जाँचे गए दृश्य समान हैं।|जाँच अधूरी है|कोई चिह्न नहीं|इस बदलाव से सभी जाँचे गए दृश्य समान हो जाते हैं।|किसी भी बदलाव से सभी अंतर दूर नहीं हुए।|संख्याओं की सख्त जाँच|लेबल|फ़ील्ड|स्थानीय
+hi|भाषा|कार्य|सभी|स्वीडिश|अंग्रेज़ी|सहायता|खोज|द्वीप|लिंग|मादा|नर|अंतिम अंक|प्रारंभिक अंक|सफलता दर|पक्षी
+hi|समान पंक्तियों और नियंत्रणों वाले दो भरोसेमंद Vega-Lite JSON चार्ट चुनें या पेस्ट करें।|ब्राउज़ करें…|उदाहरण लोड करें|साफ़ करें|तुलना करें|रद्द करें|तुलना जारी है…|दो मान्य JSON चार्ट दर्ज करें।|प्रति फ़ाइल अधिकतम 1 MB और 5,000 पंक्तियाँ।|समय समाप्त हो गया। छोटे चार्ट आज़माएँ।|फ़ाइल को डेस्कटॉप ब्राउज़र में खोलें या कमांड लाइन का उपयोग करें।|लिंक कॉपी हो गया।|रिपोर्ट तैयार है। साझा करने से पहले इसकी जाँच करें।|तृतीय पक्ष लाइसेंस|फ़ाइल पढ़ी नहीं जा सकी।
+hi|आरंभिक दृश्य से शुरू करें। परिणाम बदलने वाले फ़िल्टर खोजने के लिए पहला अंतर चुनें।|सख्त मोड लेबल, सीधे जुड़े संख्यात्मक स्थान और सतत पैमाने की दिशा जाँचता है। अन्य दृश्य बदलाव छूट सकते हैं।|चार्ट आपके डिवाइस पर रहते हैं। रिपोर्ट में संवेदनशील डेटा हो सकता है।|Reed का स्कोर {a}% से {b}% हो जाता है। Cedar का स्कोर 80% रहता है। विजेता बदल जाता है।|दोनों संस्करणों में Cedar आगे है।|संदर्भ में दोनों शर्तें ज़रूरी हैं। नए संस्करण में एक भी काफ़ी है।|बड़े मान विपरीत दिशाओं में दिखते हैं।|पूर्णांकन से हर माप में 0.12 का बदलाव छिप जाता है।|तुलना किए गए मान समान हैं।|तुलना किए गए मान अलग हैं।|बदलाव को एक प्रति पर जाँच सकते हैं।|स्थानीय फ़ाइलें|खोलें
+bn|ফাইল|দৃশ্য|তুলনা|সহায়তা|দুটি চার্ট খুলুন…|প্রতিবেদন সংরক্ষণ|দৃশ্যের লিংক কপি করুন|প্রিন্ট|বন্ধ করুন|লুকান|ছোট করুন|বড় করুন|আগের আকারে ফেরান|ভাষা
+bn|প্রথম দৃশ্য|প্রথম পার্থক্য|আগের পার্থক্য|পরের পার্থক্য|এক্সপ্লোরার|উদাহরণ|মডেলের ক্রম|পেঙ্গুইনের সংখ্যা|উল্টো অক্ষ|পূর্ণসংখ্যায় আড়াল হওয়া পার্থক্য|আমার চার্ট|প্রতিবেদন
+bn|ফিল্টারের সমন্বয়|একই|ভিন্ন|পরীক্ষা হয়নি|সারাংশ|পরীক্ষিত দৃশ্য|সারি|চার্ট|মান|পুনঃপরীক্ষার তথ্য|মূল সংস্করণ|নতুন সংস্করণ|চিহ্ন
+bn|পরীক্ষিত পরিবর্তন|বৈশিষ্ট্য|বাকি পার্থক্য|পরিবর্তনটি পরীক্ষা করুন|পরীক্ষিত সব দৃশ্য মিলে গেছে।|পরীক্ষা অসম্পূর্ণ|কোনো চিহ্ন নেই|এই পরিবর্তনে পরীক্ষিত সব দৃশ্য মিলে যায়।|কোনো পরিবর্তনেই সব পার্থক্য দূর হয়নি।|সংখ্যার কঠোর পরীক্ষা|লেবেল|ক্ষেত্র|স্থানীয়
+bn|ভাষা|কাজ|সব|সুইডিশ|ইংরেজি|সহায়তা|অনুসন্ধান|দ্বীপ|লিঙ্গ|স্ত্রী|পুরুষ|চূড়ান্ত স্কোর|খসড়া স্কোর|সাফল্যের হার|পাখি
+bn|একই সারি ও নিয়ন্ত্রণসহ দুটি বিশ্বস্ত Vega-Lite JSON চার্ট বেছে নিন বা পেস্ট করুন।|বেছে নিন…|উদাহরণ লোড করুন|মুছুন|তুলনা করুন|বাতিল|তুলনা চলছে…|দুটি সঠিক JSON চার্ট দিন।|প্রতি ফাইলে সর্বোচ্চ ১ এমবি ও ৫,০০০ সারি।|সময় শেষ। ছোট চার্ট দিয়ে চেষ্টা করুন।|ডেস্কটপ ব্রাউজারে ফাইলটি খুলুন বা কমান্ড লাইন ব্যবহার করুন।|লিংক কপি হয়েছে।|প্রতিবেদন প্রস্তুত। শেয়ার করার আগে বিষয়বস্তু যাচাই করুন।|তৃতীয় পক্ষের লাইসেন্স|ফাইল পড়া যায়নি।
+bn|প্রথম দৃশ্য থেকে শুরু করুন। কোন ফিল্টারে ফল বদলেছে তা জানতে প্রথম পার্থক্য বেছে নিন।|কঠোর মোডে লেবেল, সরাসরি যুক্ত সংখ্যাগত অবস্থান ও অবিচ্ছিন্ন স্কেলের দিক পরীক্ষা করা হয়। অন্য দৃশ্যমান পরিবর্তন বাদ পড়তে পারে।|চার্ট আপনার ডিভাইসেই থাকে। প্রতিবেদনে সংবেদনশীল তথ্য থাকতে পারে।|Reed-এর স্কোর {a}% থেকে {b}% হয়। Cedar-এর স্কোর ৮০% থাকে। বিজয়ী বদলে যায়।|দুই সংস্করণেই Cedar এগিয়ে।|মূল সংস্করণে দুটি শর্তই দরকার। নতুনটিতে একটি হলেই চলে।|বড় মান দুটি বিপরীত দিকে দেখানো হয়েছে।|পূর্ণসংখ্যায় দেখানোর ফলে প্রতিটি মাপে ০.১২ পরিবর্তন আড়াল হয়েছে।|তুলনা করা মানগুলো একই।|তুলনা করা মানগুলো ভিন্ন।|একটি কপিতে পরিবর্তনটি পরীক্ষা করা যাবে।|স্থানীয় ফাইল|খুলুন
+tr|Dosya|Görünüm|Karşılaştır|Yardım|İki grafik aç…|Raporu kaydet|Görünüm bağlantısını kopyala|Yazdır|Kapat|Gizle|Simge durumuna küçült|Ekranı kapla|Geri yükle|Dil
+tr|İlk görünüm|İlk fark|Önceki fark|Sonraki fark|Gezgin|Örnekler|Model sıralaması|Penguen sayısı|Ters eksen|Gizli yuvarlama|Grafiklerim|Rapor
+tr|Filtre birleşimleri|Aynı|Farklı|Denenmedi|Özet|Kontrol edilen|Satırlar|Grafikler|Değerler|Yeniden test verileri|Referans|Yeni sürüm|İşaretler
+tr|Denenen değişiklikler|Özellik|Kalan farklar|Değişikliği dene|Kontrol edilen tüm görünümler aynı.|Eksik kontrol|İşaret yok|Bu değişiklikle kontrol edilen tüm görünümler eşleşiyor.|Denenen değişikliklerin hiçbiri tüm farkları gidermedi.|Sıkı sayısal kontrol|Etiketler|Alanlar|Yerel
+tr|Dil|Görev|Tümü|İsveççe|İngilizce|Destek|Arama|Ada|Cinsiyet|Dişi|Erkek|Kesin puanlar|Taslak puanlar|Başarı oranı|Kuşlar
+tr|Aynı satır ve denetimleri içeren iki güvenilir Vega-Lite JSON grafiği seçin veya yapıştırın.|Gözat…|Örnek yükle|Temizle|Karşılaştır|İptal|Karşılaştırılıyor…|İki geçerli JSON grafiği girin.|Dosya başına en fazla 1 MB ve 5.000 satır.|Süre doldu. Daha küçük grafikler deneyin.|Dosyayı masaüstü tarayıcısında açın veya komut satırını kullanın.|Bağlantı kopyalandı.|Rapor hazır. Paylaşmadan önce içeriği kontrol edin.|Üçüncü taraf lisansları|Dosya okunamadı.
+tr|İlk görünümden başlayın. Sonucu değiştiren filtreleri bulmak için ilk farkı seçin.|Sıkı mod etiketleri, doğrudan bağlı sayısal konumları ve sürekli ölçeklerin yönünü denetler. Diğer görsel değişiklikler gözden kaçabilir.|Grafikler cihazınızda kalır. Rapor hassas veriler içerebilir.|Reed puanı %{a} iken %{b} oluyor. Cedar %80 düzeyinde kalıyor. Kazanan değişiyor.|Her iki sürümde de Cedar önde.|Referans iki filtreyi de gerektiriyor. Yeni sürüm için biri yeterli.|Yüksek değerler zıt yönlerde gösteriliyor.|Yuvarlama her ölçümdeki 0,12 farkı gizliyor.|Karşılaştırılan değerler aynı.|Karşılaştırılan değerler farklı.|Değişiklik bir kopyada denenebilir.|Yerel dosyalar|Aç
+it|File|Visualizza|Confronta|Aiuto|Apri coppia…|Salva rapporto|Copia link alla vista|Stampa|Chiudi|Nascondi|Riduci a icona|Ingrandisci|Ripristina|Lingua
+it|Vista iniziale|Prima differenza|Differenza precedente|Differenza successiva|Esplora|Esempi|Classifica modelli|Conteggio pinguini|Asse invertito|Arrotondamento nascosto|I miei grafici|Rapporto
+it|Combinazioni di filtri|Uguali|Diversi|Non verificato|Riepilogo|Verificati|Righe|Grafici|Valori|Dati di prova|Riferimento|Nuova versione|Indicatori
+it|Modifiche verificate|Proprietà|Differenze residue|Prova modifica|Tutte le viste verificate coincidono.|Verifica parziale|Nessun indicatore|Con questa modifica tutte le viste verificate coincidono.|Nessuna modifica provata ha risolto tutte le differenze.|Controllo numerico rigoroso|Etichette|Campi|Locale
+it|Lingua|Attività|Tutti|Svedese|Inglese|Assistenza|Ricerca|Isola|Sesso|Femmina|Maschio|Punteggi finali|Punteggi provvisori|Tasso di successo|Uccelli
+it|Scegli o incolla due grafici Vega-Lite JSON attendibili con le stesse righe e gli stessi controlli.|Sfoglia…|Carica esempio|Cancella|Confronta|Annulla|Confronto in corso…|Inserisci due grafici JSON validi.|Massimo 1 MB per file e 5.000 righe.|Tempo scaduto. Prova grafici più piccoli.|Apri il file in un browser desktop o usa la riga di comando.|Link copiato.|Rapporto pronto. Verifica il contenuto prima di condividerlo.|Licenze di terze parti|Impossibile leggere il file.
+it|Inizia dalla vista iniziale. Scegli la prima differenza per trovare i filtri che hanno cambiato il risultato.|La modalità rigorosa verifica etichette, posizioni numeriche dirette e direzione delle scale continue. Altre modifiche visive possono sfuggire.|I grafici restano sul dispositivo. Il rapporto può contenere dati sensibili.|Reed passa dal {a}% al {b}%. Cedar rimane all’80%. Cambia il vincitore.|Cedar è in testa in entrambe le versioni.|Il riferimento richiede entrambi i filtri. Alla nuova versione ne basta uno.|I valori maggiori puntano in direzioni opposte.|L’arrotondamento nasconde una variazione di 0,12 in ogni misura.|I valori confrontati coincidono.|I valori confrontati sono diversi.|La modifica è pronta per la prova su una copia.|File locali|Apri
+keys|model|species|birdsAxis|reading|North|South|West|uiLocale|chartPair|validated|budget|synthetic
+en|Model|Species|Penguins|Reading|North|South|West|Interface language|Chart pair|Single-deletion check passed|Budget reached|Synthetic data
+sv|Modell|Art|Pingviner|Mätvärde|Norr|Söder|Väster|Gränssnittsspråk|Diagrampar|Kontroll av enskilda rader klar|Gränsen nådd|Syntetiska data
+ar|النموذج|النوع|البطاريق|القراءة|الشمال|الجنوب|الغرب|لغة الواجهة|زوج المخططات|نجح اختبار حذف صف واحد|تم بلوغ الحد|بيانات اصطناعية
+es|Modelo|Especie|Pingüinos|Lectura|Norte|Sur|Oeste|Idioma de la interfaz|Par de gráficos|Prueba de eliminación individual superada|Límite alcanzado|Datos sintéticos
+fr|Modèle|Espèce|Manchots|Mesure|Nord|Sud|Ouest|Langue de l’interface|Paire de graphiques|Test de suppression individuelle réussi|Limite atteinte|Données synthétiques
+de|Modell|Art|Pinguine|Messwert|Nord|Süd|West|Oberflächensprache|Diagrammpaar|Einzelne Zeilen geprüft|Grenze erreicht|Synthetische Daten
+pt|Modelo|Espécie|Pinguins|Leitura|Norte|Sul|Oeste|Idioma da interface|Par de gráficos|Teste de remoção individual concluído|Limite atingido|Dados sintéticos
+zh|模型|物种|企鹅|读数|北|南|西|界面语言|图表对|已通过逐行删除检查|已达到上限|合成数据
+ja|モデル|種|ペンギン|測定値|北|南|西|表示言語|グラフのペア|1 行ずつ削除する検証に合格|上限に到達|合成データ
+ko|모델|종|펭귄|측정값|북쪽|남쪽|서쪽|표시 언어|차트 쌍|단일 행 삭제 검사 통과|한도 도달|합성 데이터
+ru|Модель|Вид|Пингвины|Показание|Север|Юг|Запад|Язык интерфейса|Пара диаграмм|Проверка удаления одной строки пройдена|Достигнут предел|Искусственные данные
+id|Model|Spesies|Penguin|Pembacaan|Utara|Selatan|Barat|Bahasa antarmuka|Pasangan grafik|Uji penghapusan satu baris berhasil|Batas tercapai|Data sintetis
+hi|मॉडल|प्रजाति|पेंगुइन|माप|उत्तर|दक्षिण|पश्चिम|इंटरफ़ेस की भाषा|चार्ट की जोड़ी|एकल पंक्ति हटाने की जाँच सफल|सीमा पूरी हुई|कृत्रिम डेटा
+bn|মডেল|প্রজাতি|পেঙ্গুইন|পরিমাপ|উত্তর|দক্ষিণ|পশ্চিম|ইন্টারফেসের ভাষা|চার্টের জোড়া|একটি সারি বাদ দেওয়ার পরীক্ষা সফল|সীমা পূর্ণ|কৃত্রিম তথ্য
+tr|Model|Tür|Penguenler|Ölçüm|Kuzey|Güney|Batı|Arayüz dili|Grafik çifti|Tek satır silme kontrolü başarılı|Sınıra ulaşıldı|Sentetik veriler
+it|Modello|Specie|Pinguini|Lettura|Nord|Sud|Ovest|Lingua dell’interfaccia|Coppia di grafici|Test di rimozione singola superato|Limite raggiunto|Dati sintetici
+
+keys|cannotCompare
+en|These charts could not be compared. Check the data, controls and chart types.
+sv|Diagrammen kunde inte jämföras. Kontrollera data, filter och diagramtyper.
+ar|تعذّرت مقارنة المخططين. تحقّق من البيانات وعناصر التحكم ونوع كل مخطط.
+es|No se pudieron comparar los gráficos. Revisa los datos, los controles y los tipos de gráfico.
+fr|Comparaison impossible. Vérifiez les données, les contrôles et les types de graphiques.
+de|Vergleich nicht möglich. Prüfen Sie Daten, Steuerelemente und Diagrammtypen.
+pt|Não foi possível comparar os gráficos. Verifique os dados, os controles e os tipos de gráfico.
+zh|无法比较这两个图表。请检查数据、控件和图表类型。
+ja|グラフを比較できませんでした。データ、コントロール、グラフの種類を確認してください。
+ko|차트를 비교할 수 없습니다. 데이터, 컨트롤 및 차트 유형을 확인하세요.
+ru|Не удалось сравнить диаграммы. Проверьте данные, элементы управления и типы диаграмм.
+id|Grafik tidak dapat dibandingkan. Periksa data, kontrol, dan jenis grafik.
+hi|चार्ट की तुलना नहीं हो सकी। डेटा, नियंत्रण और चार्ट के प्रकार जाँचें।
+bn|চার্ট দুটির তুলনা করা যায়নি। ডেটা, নিয়ন্ত্রণ ও চার্টের ধরন পরীক্ষা করুন।
+tr|Grafikler karşılaştırılamadı. Verileri, denetimleri ve grafik türlerini kontrol edin.
+it|Impossibile confrontare i grafici. Controlla i dati, i controlli e i tipi di grafico.
+
+keys|drop
+en|You can also drop one JSON file into each pane.
+sv|Du kan också dra och släppa en JSON-fil i varje ruta.
+ar|يمكنك أيضًا سحب ملف JSON واحد وإفلاته في كل جزء.
+es|También puedes soltar un archivo JSON en cada panel.
+fr|Vous pouvez aussi déposer un fichier JSON dans chaque volet.
+de|Sie können auch je eine JSON-Datei in die beiden Bereiche ziehen.
+pt|Você também pode arrastar um arquivo JSON para cada painel.
+zh|也可以将一个 JSON 文件拖放到每个窗格中。
+ja|各ペインに JSON ファイルを 1 つずつドロップすることもできます。
+ko|각 창에 JSON 파일을 하나씩 끌어다 놓아도 됩니다.
+ru|Можно также перетащить по одному файлу JSON в каждую область.
+id|Anda juga dapat menyeret satu file JSON ke setiap panel.
+hi|आप हर पैनल में एक JSON फ़ाइल खींचकर भी छोड़ सकते हैं।
+bn|আপনি প্রতিটি প্যানেলে একটি করে JSON ফাইল টেনে এনেও ছেড়ে দিতে পারেন।
+tr|Her bölmeye bir JSON dosyası da sürükleyip bırakabilirsiniz.
+it|Puoi anche trascinare un file JSON in ciascun riquadro.
+keys|csv|sampleCsv|readyCsv
+en|Import scores from CSV…|Save sample CSV|Both charts are ready. Select Compare to check every language and task.
+sv|Importera resultat från CSV…|Spara CSV-exempel|Båda diagrammen är klara. Välj Jämför för att kontrollera alla språk och uppgifter.
+ar|استيراد النتائج من ملف CSV…|حفظ مثال CSV|المخططان جاهزان. اختر مقارنة للتحقق من كل لغة ومهمة.
+es|Importar resultados CSV…|Guardar CSV de ejemplo|Los dos gráficos están listos. Selecciona Comparar para comprobar todos los idiomas y tareas.
+fr|Importer les résultats CSV…|Enregistrer le CSV exemple|Les graphiques sont prêts. Sélectionnez Comparer pour vérifier chaque langue et chaque tâche.
+de|Ergebnisse aus CSV importieren…|Beispiel-CSV speichern|Beide Diagramme sind bereit. Wählen Sie Vergleichen, um alle Sprachen und Aufgaben zu prüfen.
+pt|Importar resultados CSV…|Salvar CSV de exemplo|Os gráficos estão prontos. Selecione Comparar para verificar todos os idiomas e tarefas.
+zh|导入 CSV 评分…|保存 CSV 示例|图表已就绪。选择比较以检查每种语言和任务。
+ja|CSV からスコアを読み込む…|サンプル CSV を保存|グラフの準備ができました。比較を選んですべての言語とタスクを確認してください。
+ko|CSV 점수 가져오기…|예제 CSV 저장|두 차트가 준비되었습니다. 비교를 선택하여 모든 언어와 작업을 확인하세요.
+ru|Импорт оценок из CSV…|Сохранить пример CSV|Диаграммы готовы. Нажмите «Сравнить», чтобы проверить все языки и задачи.
+id|Impor skor dari CSV…|Simpan contoh CSV|Kedua grafik siap. Pilih Bandingkan untuk memeriksa semua bahasa dan tugas.
+hi|CSV से स्कोर आयात करें…|नमूना CSV सहेजें|दोनों चार्ट तैयार हैं। सभी भाषाओं और कार्यों की जाँच के लिए तुलना करें चुनें।
+bn|CSV থেকে স্কোর আনুন…|নমুনা CSV সংরক্ষণ করুন|দুটি চার্টই প্রস্তুত। সব ভাষা ও কাজ পরীক্ষা করতে তুলনা করুন বেছে নিন।
+tr|Puanları CSV’den aktar…|Örnek CSV’yi kaydet|İki grafik de hazır. Tüm dil ve görevleri kontrol etmek için Karşılaştır’ı seçin.
+it|Importa punteggi CSV…|Salva CSV di esempio|I grafici sono pronti. Seleziona Confronta per verificare ogni lingua e attività.
+keys|answers|audit|losses|gains|balanced|largestDrop|largestGain|sortBy|delta|goChart|expected|before|after|answersCsv|noResults|matchRule|masked|changesOnly|summaryOnly|Classification
+en|Answer changes|Language audit|Pass → fail|Fail → pass|Offsetting changes|Largest drop|Largest gain|Sort by|Change (pp)|Open chart|Expected|Before|After|Save answers CSV|No matching groups.|Answers use exact, case-sensitive matching after trimming outer whitespace and applying Unicode NFC.|Equal rates hide changed outcomes.|Changed trials · local only|This report contains group totals only.|Classification
+sv|Ändrade svar|Språkgranskning|Godkänd → underkänd|Underkänd → godkänd|Utjämnade ändringar|Störst minskning|Störst ökning|Sortera efter|Ändring (procentenheter)|Öppna diagram|Förväntat|Före|Efter|Spara svar som CSV|Inga matchande grupper.|Svar jämförs exakt med hänsyn till skiftläge efter trimning och Unicode-normalisering (NFC).|Lika andelar döljer ändrade utfall.|Ändrade testfall · endast lokalt|Rapporten innehåller endast gruppsummor.|Klassificering
+ar|تغيّر الإجابات|مراجعة اللغات|نجاح ← إخفاق|إخفاق ← نجاح|تغييرات متعادلة|أكبر انخفاض|أكبر ارتفاع|ترتيب حسب|التغير (نقطة مئوية)|فتح المخطط|المتوقع|قبل|بعد|حفظ الإجابات بصيغة CSV|لا توجد مجموعات مطابقة.|تُقارن الإجابات بدقة مع مراعاة حالة الأحرف بعد حذف الفراغات الطرفية وتطبيق Unicode NFC.|تساوي النسب يخفي تغيّر النتائج الفردية.|الحالات المتغيرة · محلية فقط|يحتوي التقرير على إجماليات المجموعات فقط.|التصنيف
+es|Cambios de respuesta|Revisión por idioma|Acierto → fallo|Fallo → acierto|Cambios compensados|Mayor caída|Mayor aumento|Ordenar por|Cambio (pp)|Abrir gráfico|Esperado|Antes|Después|Guardar respuestas CSV|No hay grupos coincidentes.|Se comparan las respuestas exactamente, respetando mayúsculas y minúsculas, tras quitar espacios externos y aplicar Unicode NFC.|Las tasas iguales ocultan cambios individuales.|Casos modificados · solo local|El informe solo contiene totales por grupo.|Clasificación
+fr|Changements de réponse|Analyse par langue|Réussite → échec|Échec → réussite|Changements compensés|Plus forte baisse|Plus forte hausse|Trier par|Écart (points)|Ouvrir le graphique|Attendu|Avant|Après|Enregistrer les réponses CSV|Aucun groupe correspondant.|Comparaison exacte sensible à la casse après retrait des espaces aux extrémités et normalisation Unicode NFC.|Des taux égaux masquent des résultats différents.|Cas modifiés · en local|Ce rapport ne contient que les totaux par groupe.|Classification
+de|Geänderte Antworten|Sprachprüfung|Richtig → falsch|Falsch → richtig|Ausgeglichene Änderungen|Größter Rückgang|Größter Anstieg|Sortieren nach|Änderung (Prozentpunkte)|Diagramm öffnen|Erwartet|Vorher|Nachher|Antworten als CSV speichern|Keine passenden Gruppen.|Exakter Vergleich mit Groß- und Kleinschreibung nach Entfernen äußerer Leerzeichen und Unicode-NFC-Normalisierung.|Gleiche Quoten verdecken geänderte Ergebnisse.|Geänderte Fälle · nur lokal|Dieser Bericht enthält nur Gruppensummen.|Klassifikation
+pt|Mudanças de resposta|Análise por idioma|Acerto → erro|Erro → acerto|Mudanças compensadas|Maior queda|Maior aumento|Ordenar por|Variação (pp)|Abrir gráfico|Esperado|Antes|Depois|Salvar respostas CSV|Nenhum grupo encontrado.|A comparação é exata e diferencia maiúsculas de minúsculas após remover espaços nas extremidades e aplicar Unicode NFC.|Taxas iguais ocultam mudanças individuais.|Casos alterados · apenas local|O relatório contém apenas totais por grupo.|Classificação
+zh|答案变化|语言分析|正确 → 错误|错误 → 正确|相互抵消|降幅最大|增幅最大|排序依据|变化（百分点）|打开图表|预期|之前|之后|保存答案 CSV|无匹配组。|移除首尾空白并应用 Unicode NFC 后，按区分大小写的方式精确匹配。|相同的比率掩盖了单项结果的变化。|变化的样本 · 仅本地|此报告仅包含各组汇总。|分类
+ja|回答の変化|言語別分析|正解 → 不正解|不正解 → 正解|相殺された変化|減少幅が大きい順|増加幅が大きい順|並べ替え|変化（ポイント）|グラフを開く|正解|変更前|変更後|回答 CSV を保存|該当するグループがありません。|前後の空白を除き Unicode NFC で正規化した後、大文字と小文字を区別して完全一致で判定します。|同じ正解率でも個別の結果が変化しています。|変化した項目 · ローカルのみ|レポートにはグループの集計のみが含まれます。|分類
+ko|답변 변경|언어별 분석|정답 → 오답|오답 → 정답|상쇄된 변경|최대 하락|최대 상승|정렬 기준|변화(%p)|차트 열기|기대값|이전|이후|답변 CSV 저장|일치하는 그룹이 없습니다.|양끝 공백을 제거하고 Unicode NFC를 적용한 뒤 대소문자를 구분하여 정확히 비교합니다.|비율은 같지만 개별 결과가 바뀌었습니다.|변경된 사례 · 로컬 전용|보고서에는 그룹별 합계만 포함됩니다.|분류
+ru|Изменения ответов|Анализ по языкам|Верно → неверно|Неверно → верно|Взаимная компенсация|Наибольший спад|Наибольший рост|Сортировка|Разница (п. п.)|Открыть график|Ожидалось|До|После|Сохранить ответы CSV|Нет подходящих групп.|Точное сравнение с учётом регистра после удаления пробелов по краям и нормализации Unicode NFC.|Равные доли скрывают изменения отдельных результатов.|Изменённые примеры · локально|В отчёте только итоги по группам.|Классификация
+id|Perubahan jawaban|Analisis bahasa|Benar → salah|Salah → benar|Perubahan saling meniadakan|Penurunan terbesar|Kenaikan terbesar|Urutkan menurut|Selisih (poin persentase)|Buka grafik|Harapan|Sebelum|Sesudah|Simpan jawaban CSV|Tidak ada grup yang cocok.|Pencocokan persis dan peka huruf besar-kecil setelah spasi luar dihapus dan Unicode NFC diterapkan.|Persentase sama menyembunyikan perubahan hasil.|Kasus berubah · hanya lokal|Laporan ini hanya memuat total per grup.|Klasifikasi
+hi|बदले उत्तर|भाषा विश्लेषण|सही → गलत|गलत → सही|संतुलित बदलाव|सबसे बड़ी गिरावट|सबसे बड़ी बढ़त|क्रम|बदलाव (प्रतिशत अंक)|चार्ट खोलें|अपेक्षित|पहले|बाद में|उत्तर CSV सहेजें|कोई मेल खाता समूह नहीं।|बाहरी खाली स्थान हटाकर और Unicode NFC लागू करके बड़े और छोटे अक्षरों सहित सटीक मिलान किया जाता है।|समान दरें अलग-अलग परिणामों में बदलाव छिपाती हैं।|बदले मामले · केवल स्थानीय|रिपोर्ट में केवल समूहों के कुल आँकड़े हैं।|वर्गीकरण
+bn|উত্তরের পরিবর্তন|ভাষা বিশ্লেষণ|সঠিক → ভুল|ভুল → সঠিক|সমান বিপরীত পরিবর্তন|সবচেয়ে বেশি কমেছে|সবচেয়ে বেশি বেড়েছে|সাজানোর ক্রম|পরিবর্তন (শতাংশ পয়েন্ট)|চার্ট খুলুন|প্রত্যাশিত|আগে|পরে|উত্তর CSV সংরক্ষণ|মিল আছে এমন কোনো দল নেই।|দুই প্রান্তের ফাঁকা স্থান বাদ দিয়ে Unicode NFC প্রয়োগের পর বড় ও ছোট হাতের অক্ষরসহ হুবহু মিল দেখা হয়।|একই হারের আড়ালে পৃথক ফল বদলেছে।|পরিবর্তিত নমুনা · শুধু স্থানীয়|প্রতিবেদনে শুধু দলভিত্তিক মোট হিসাব আছে।|শ্রেণিবিন্যাস
+tr|Değişen yanıtlar|Dil analizi|Doğru → yanlış|Yanlış → doğru|Dengelenen değişimler|En büyük düşüş|En büyük artış|Sıralama|Değişim (yüzde puan)|Grafiği aç|Beklenen|Önce|Sonra|Yanıtları CSV kaydet|Eşleşen grup yok.|Baş ve sondaki boşluklar kaldırılıp Unicode NFC uygulandıktan sonra büyük/küçük harfe duyarlı tam eşleşme aranır.|Eşit oranlar tekil sonuçlardaki değişimleri gizliyor.|Değişen örnekler · yalnızca yerel|Bu rapor yalnızca grup toplamlarını içerir.|Sınıflandırma
+it|Risposte modificate|Analisi per lingua|Corretto → errato|Errato → corretto|Variazioni compensate|Calo maggiore|Aumento maggiore|Ordina per|Variazione (pp)|Apri grafico|Atteso|Prima|Dopo|Salva risposte CSV|Nessun gruppo corrispondente.|Confronto esatto con distinzione tra maiuscole e minuscole dopo aver eliminato gli spazi esterni e applicato Unicode NFC.|Tassi uguali nascondono variazioni nei singoli risultati.|Casi modificati · solo in locale|Il rapporto contiene solo i totali per gruppo.|Classificazione
+keys|stateLabel
+en|Outcome
+sv|Utfall
+ar|النتيجة
+es|Resultado
+fr|Résultat
+de|Ergebnis
+pt|Resultado
+zh|结果
+ja|結果
+ko|결과
+ru|Результат
+id|Hasil
+hi|परिणाम
+bn|ফলাফল
+tr|Sonuç
+it|Esito
+keys|belebele|qItems|qMethod|qCI|qMixed|qEnglish|qBoth|qChoices|qPick|qCosine|qPassage|qSame|qPair|qMatch|qExplain
+en|Belebele|Questions|Answer ranking · 4 choices|95% CI (pp)|Opposite changes|English gain, Swedish or Arabic loss|Different wrong answers|Answer choices|Model pick|Cosine similarity|Passage|Same outcome|Two CSV runs|Match IDs|Each encoder compares the passage with the question plus each option. The highest similarity wins. Chance accuracy is 25%. Scores are not probabilities. The intervals use 10,000 paired resamples of 488 passages, keeping languages together. They describe the change in percentage points. All intervals include zero.
+sv|Belebele|Frågor|Rangordning · 4 alternativ|95 % KI (pe)|Motsatta förändringar|Vinst på engelska, förlust på svenska eller arabiska|Olika felaktiga svar|Svarsalternativ|Modellens val|Cosinuslikhet|Textavsnitt|Samma utfall|Två CSV-filer|Matcha ID|Varje modell jämför texten med frågan och varje svarsalternativ. Högst likhet vinner. Slumpen ger 25 % rätt i snitt. Värdena är inga sannolikheter. Intervallen bygger på 10 000 parade omdragningar av 488 texter med språken samlade. Alla intervall för förändringen i procentenheter omfattar noll.
+ar|Belebele|الأسئلة|ترتيب الإجابات · ٤ خيارات|فاصل ٩٥٪ بالنقاط|تغيّرات متعاكسة|تحسن بالإنجليزية وتراجع بالسويدية أو العربية|إجابات خاطئة مختلفة|خيارات الإجابة|اختيار النموذج|تشابه جيب التمام|النص|النتيجة نفسها|ملفا CSV|مطابقة المعرّفات|يقارن كل نموذج النص بالسؤال مع كل خيار ويختار الأعلى تشابهاً. دقة التخمين العشوائي ٢٥٪. الدرجات لا تمثل احتمالات. حسبنا فواصل التغير بالنقاط المئوية بإعادة سحب عينات مقترنة من ٤٨٨ نصاً ١٠٬٠٠٠ مرة مع إبقاء اللغات معاً. كل الفواصل تشمل الصفر.
+es|Belebele|Preguntas|Clasificación de 4 opciones|IC 95 % (pp)|Cambios opuestos|Mejora en inglés y pérdida en sueco o árabe|Errores distintos|Opciones|Selección del modelo|Similitud coseno|Pasaje|Mismo resultado|Dos archivos CSV|Vincular ID|Cada modelo compara el pasaje con la pregunta y cada opción. Gana la mayor similitud. El azar da un 25 %. Los valores no son probabilidades. Los intervalos del cambio en puntos porcentuales usan 10 000 remuestreos pareados de 488 pasajes con los idiomas juntos. Todos incluyen cero.
+fr|Belebele|Questions|Classement de 4 réponses|IC 95 % (pts)|Évolutions opposées|Gain en anglais, perte en suédois ou arabe|Erreurs différentes|Réponses|Choix du modèle|Similarité cosinus|Extrait|Même résultat|Deux fichiers CSV|Associer les ID|Chaque modèle compare le texte à la question avec chaque réponse. La plus forte similarité gagne. Le hasard donne 25 %. Ces scores ne sont pas des probabilités. Les intervalles en points de pourcentage reposent sur 10 000 rééchantillonnages appariés de 488 extraits toutes langues confondues. Tous incluent zéro.
+de|Belebele|Fragen|Rangfolge · 4 Optionen|95 % KI (PP)|Gegenläufige Änderungen|Gewinn auf Englisch, Verlust auf Schwedisch oder Arabisch|Verschiedene falsche Antworten|Antworten|Modellwahl|Kosinusähnlichkeit|Abschnitt|Gleiches Ergebnis|Zwei CSV-Dateien|IDs abgleichen|Beide Modelle vergleichen den Abschnitt mit der Frage und jeder Option. Die höchste Ähnlichkeit gewinnt. Zufall ergibt 25 %. Die Werte sind keine Wahrscheinlichkeiten. Die Intervalle in Prozentpunkten basieren auf 10.000 gepaarten Stichproben aus 488 Abschnitten mit allen Sprachen. Alle enthalten null.
+pt|Belebele|Perguntas|Classificação de 4 opções|IC 95% (pp)|Mudanças opostas|Ganho em inglês, perda em sueco ou árabe|Erros diferentes|Respostas|Escolha do modelo|Similaridade de cosseno|Trecho|Mesmo resultado|Dois ficheiros CSV|Associar IDs|Cada modelo compara o trecho com a pergunta e cada opção. Vence a maior similaridade. O acaso dá 25%. Os valores não são probabilidades. Os intervalos em pontos percentuais usam 10.000 reamostragens pareadas de 488 trechos, agrupando os idiomas. Todos incluem zero.
+zh|Belebele|问题|答案排序 · 4 个选项|95% 区间（百分点）|相反变化|英语改善，瑞典语或阿拉伯语退步|不同的错误答案|选项|模型选择|余弦相似度|段落|结果相同|两个 CSV 文件|匹配 ID|每个模型将段落与问题及每个选项的组合比较，选择相似度最高的一项。随机选择的准确率为 25%。分数并非概率。将各语言放在一起，对 488 个段落进行 10,000 次配对重抽样，得到变化的区间（百分点）。所有区间均包含零。
+hi|Belebele|प्रश्न|उत्तर क्रम · 4 विकल्प|95% अंतराल (अंक)|विपरीत बदलाव|अंग्रेज़ी में लाभ, स्वीडिश या अरबी में हानि|अलग गलत उत्तर|उत्तर विकल्प|मॉडल की पसंद|कोसाइन समानता|अनुच्छेद|समान परिणाम|दो CSV फ़ाइलें|आईडी मिलाएँ|प्रत्येक मॉडल प्रश्न और हर विकल्प की तुलना अनुच्छेद से करता है। सबसे अधिक समानता वाला विकल्प चुना जाता है। अनुमान से 25% सही होने की उम्मीद है। अंक संभावनाएँ नहीं हैं। भाषाओं को साथ रखते हुए 488 अनुच्छेदों से 10,000 युग्मित पुनर्नमूने लिए गए। प्रतिशत अंक में सभी अंतरालों में शून्य शामिल है।
+bn|Belebele|প্রশ্ন|উত্তরের ক্রম · ৪টি বিকল্প|৯৫% ব্যবধান|বিপরীত পরিবর্তন|ইংরেজিতে লাভ, সুইডিশ বা আরবিতে ক্ষতি|ভিন্ন ভুল উত্তর|বিকল্প|মডেলের পছন্দ|কোসাইন সাদৃশ্য|অনুচ্ছেদ|একই ফলাফল|দুটি CSV ফাইল|আইডি মেলান|প্রতিটি মডেল প্রশ্ন ও প্রতিটি বিকল্পের সঙ্গে অনুচ্ছেদ তুলনা করে সর্বাধিক মিল বেছে নেয়। আন্দাজে ২৫% সঠিক হতে পারে। স্কোর সম্ভাবনা নয়। ভাষাগুলো একসঙ্গে রেখে ৪৮৮টি অনুচ্ছেদ থেকে ১০,০০০ বার জোড়া নমুনা নেওয়া হয়েছে। শতাংশ পয়েন্টে সব ব্যবধানে শূন্য আছে।
+ru|Belebele|Вопросы|Ранжирование · 4 варианта|95% ДИ (п. п.)|Противоположные сдвиги|Выигрыш в английском, потеря в шведском или арабском|Разные ошибки|Варианты ответа|Выбор модели|Косинусная близость|Отрывок|Одинаковый исход|Два файла CSV|Сопоставить ID|Модель сравнивает отрывок с вопросом и каждым вариантом. Выбирается наибольшее сходство. Случайный выбор даёт 25%. Оценки не являются вероятностями. Интервалы в процентных пунктах получены по 10 000 парных выборок из 488 отрывков с сохранением языковых групп. Все включают ноль.
+ja|Belebele|質問|回答順位 · 4択|95% 信頼区間（pt）|逆方向の変化|英語で改善、スウェーデン語またはアラビア語で悪化|異なる誤答|選択肢|モデルの選択|コサイン類似度|本文|同じ結果|2つのCSV|IDで照合|本文と質問に各選択肢を加えた文を比較し、最も類似した回答を選びます。無作為の場合の正解率は25%です。スコアは確率ではありません。言語をまとめて488の文章から10,000回のペア再標本化を行いました。変化の区間はすべてゼロを含みます。
+ko|Belebele|질문|정답 순위 · 4개 선택지|95% 신뢰구간 (%p)|반대 방향 변화|영어 개선, 스웨덴어 또는 아랍어 하락|서로 다른 오답|선택지|모델 선택|코사인 유사도|본문|같은 결과|CSV 파일 2개|ID 연결|각 모델은 본문과 질문에 각 선택지를 붙인 문장을 비교해 유사도가 가장 높은 답을 고릅니다. 무작위 정답률은 25%입니다. 점수는 확률이 아닙니다. 언어를 묶어 488개 본문에서 10,000회 쌍체 재표집했습니다. 모든 변화 구간에 0이 포함됩니다.
+id|Belebele|Pertanyaan|Peringkat · 4 pilihan|IK 95% (poin)|Perubahan berlawanan|Inggris membaik, Swedia atau Arab menurun|Jawaban salah berbeda|Pilihan jawaban|Pilihan model|Kemiripan kosinus|Teks|Hasil sama|Dua berkas CSV|Cocokkan ID|Model membandingkan teks dengan pertanyaan beserta setiap pilihan. Kemiripan tertinggi menang. Peluang acak 25%. Skor bukan probabilitas. Interval perubahan dalam poin persentase memakai 10.000 sampel ulang berpasangan dari 488 teks dengan bahasa tetap bersama. Semua interval mencakup nol.
+tr|Belebele|Sorular|Sıralama · 4 seçenek|%95 GA (puan)|Zıt değişimler|İngilizcede kazanım, İsveççe veya Arapçada kayıp|Farklı yanlış yanıtlar|Seçenekler|Modelin seçimi|Kosinüs benzerliği|Parça|Aynı sonuç|İki CSV dosyası|Kimlikleri eşleştir|Model her seçeneği soruyla birleştirip metinle karşılaştırır ve en yüksek benzerliği seçer. Rastgele doğruluk %25’tir. Puanlar olasılık değildir. Diller birlikte tutularak 488 parçadan 10.000 eşli yeniden örneklem alındı. Yüzde puan cinsinden tüm aralıklar sıfırı içerir.
+it|Belebele|Domande|Classifica · 4 opzioni|IC 95% (pp)|Variazioni opposte|Migliora in inglese, peggiora in svedese o arabo|Errori diversi|Opzioni di risposta|Scelta del modello|Similarità coseno|Brano|Stesso esito|Due file CSV|Abbina ID|Ogni modello confronta il brano con la domanda e ogni opzione. Vince la somiglianza maggiore. La scelta casuale dà il 25%. I valori non sono probabilità. Gli intervalli in punti percentuali usano 10.000 ricampionamenti appaiati di 488 brani con le lingue unite. Tutti includono zero.
+keys|qa|qaTitle|qaType|qaScore|qaPositions|qaExplain
+en|Belebele · mT0|Model comparison|Multiple-choice reading|Option logits|Answer positions|mT0 scores the letters A–D after reading the passage, question and options. The highest logit wins. These scores are not probabilities. The intervals use 10,000 paired resamples of 488 passages, keeping languages together.
+sv|Belebele · mT0|Modelljämförelse|Läsförståelse med flervalsfrågor|Logitvärden|Svarens positioner|mT0 ger bokstäverna A–D poäng utifrån text, fråga och alternativ. Högst logitvärde vinner. Värdena är inga sannolikheter. Intervallen bygger på 10 000 parade omdragningar av 488 texter med språken samlade.
+ar|Belebele · mT0|مقارنة النماذج|فهم المقروء والاختيار من متعدد|درجات الخيارات|مواضع الإجابات|يقرأ النموذج النص والسؤال والخيارات ويختار أعلى درجة للحروف من A إلى D. الدرجات لا تمثل احتمالات. حسبنا الفواصل بسحب عينات مقترنة من ٤٨٨ نصاً ١٠٬٠٠٠ مرة مع إبقاء اللغات معاً.
+es|Belebele · mT0|Comparación de modelos|Comprensión de opción múltiple|Logits|Posiciones de respuesta|mT0 elige la letra A–D con mayor logit según el texto, la pregunta y las opciones. Los valores no son probabilidades. Los intervalos usan 10 000 remuestreos pareados de 488 pasajes con los idiomas juntos.
+fr|Belebele · mT0|Comparaison des modèles|Compréhension à choix multiple|Logits|Position des réponses|mT0 choisit la lettre A–D au logit le plus élevé après lecture du texte et des options. Ces valeurs ne sont pas des probabilités. Les intervalles reposent sur 10 000 rééchantillonnages appariés de 488 extraits toutes langues confondues.
+de|Belebele · mT0|Modellvergleich|Leseverständnis mit Auswahlfragen|Logits|Antwortpositionen|mT0 wählt den Buchstaben A–D mit dem höchsten Logit. Die Werte sind keine Wahrscheinlichkeiten. Die Intervalle beruhen auf 10.000 gepaarten Stichproben aus 488 Texten mit allen Sprachen.
+pt|Belebele · mT0|Comparação de modelos|Leitura de múltipla escolha|Logits|Posições de resposta|mT0 escolhe a letra A–D com maior logit após ler o texto e as opções. Os valores não são probabilidades. Os intervalos usam 10.000 reamostragens pareadas de 488 textos, agrupando os idiomas.
+zh|Belebele · mT0|模型比较|阅读理解选择题|选项得分|答案位置|mT0 阅读段落、问题与选项后，选择 A–D 中得分最高的字母。分数并非概率。将各语言放在一起，对 488 个段落进行 10,000 次配对重抽样计算区间。
+hi|Belebele · mT0|मॉडल की तुलना|बहुविकल्पीय पठन|विकल्प स्कोर|उत्तर की स्थिति|mT0 अनुच्छेद पढ़कर A–D में से सबसे अधिक स्कोर वाला विकल्प चुनता है। स्कोर संभावना नहीं हैं। भाषाओं को साथ रखकर 488 अनुच्छेदों से 10,000 युग्मित पुनर्नमूने लिए गए।
+bn|Belebele · mT0|মডেল তুলনা|বহুনির্বাচনী পাঠ|বিকল্পের স্কোর|উত্তরের অবস্থান|mT0 অনুচ্ছেদ পড়ে A–D থেকে সর্বোচ্চ স্কোর বেছে নেয়। স্কোর সম্ভাবনা নয়। ভাষাগুলো একসঙ্গে রেখে ৪৮৮টি অনুচ্ছেদ থেকে ১০,০০০ বার জোড়া নমুনা নেওয়া হয়েছে।
+ru|Belebele · mT0|Сравнение моделей|Чтение с выбором ответа|Логиты|Позиции ответов|mT0 выбирает букву A–D с наибольшим логитом. Эти значения не являются вероятностями. Интервалы получены по 10 000 парных выборок из 488 отрывков с сохранением языковых групп.
+ja|Belebele · mT0|モデルの比較|選択式読解|ロジット|回答の位置|mT0 は本文と設問を読み、A–D のうちロジットが最大の文字を選びます。値は確率ではありません。言語をまとめて488の文章から10,000回のペア再標本化を行いました。
+ko|Belebele · mT0|모델 비교|객관식 독해|로짓|정답 위치|mT0은 지문과 문제를 읽고 A–D 중 로짓이 가장 높은 글자를 선택합니다. 점수는 확률이 아닙니다. 언어를 묶어 488개 지문에서 10,000회 쌍체 재표집했습니다.
+id|Belebele · mT0|Perbandingan model|Bacaan pilihan ganda|Logit|Posisi jawaban|mT0 memilih huruf A–D dengan logit tertinggi setelah membaca teks dan pilihan. Nilai bukan probabilitas. Interval memakai 10.000 sampel ulang berpasangan dari 488 teks dengan bahasa tetap bersama.
+tr|Belebele · mT0|Model karşılaştırması|Çoktan seçmeli okuma|Logitler|Yanıt konumları|mT0 metni ve seçenekleri okuyup A–D arasından en yüksek logiti seçer. Değerler olasılık değildir. Diller birlikte tutularak 488 parçadan 10.000 eşli yeniden örneklem alındı.
+it|Belebele · mT0|Confronto tra modelli|Lettura a scelta multipla|Logit|Posizioni delle risposte|mT0 legge il testo e sceglie la lettera A–D con il logit maggiore. I punteggi non sono probabilità. Gli intervalli usano 10.000 ricampionamenti appaiati di 488 brani con le lingue unite.
+keys|qaOverlap
+en|mT0 training data and Belebele both use FLORES-200. Some passages may have been seen during training. Exact overlap is unknown.
+sv|Både träningsdata för mT0 och Belebele använder FLORES-200. Vissa texter kan ha ingått i träningen. Den exakta överlappningen är okänd.
+ar|تستخدم بيانات تدريب mT0 واختبار Belebele نصوصًا من FLORES-200. ربما اطّلع النموذج على بعض المقاطع أثناء التدريب. لا نعرف مقدار التداخل بدقة.
+es|Los datos de entrenamiento de mT0 y Belebele usan FLORES-200. Es posible que algunos pasajes se hayan visto durante el entrenamiento. Se desconoce la coincidencia exacta.
+fr|Les données d’entraînement de mT0 et Belebele utilisent FLORES-200. Certains passages ont pu être vus pendant l’entraînement. Le recoupement exact est inconnu.
+de|Die Trainingsdaten von mT0 und Belebele verwenden FLORES-200. Einige Texte könnten bereits im Training enthalten gewesen sein. Die genaue Überschneidung ist unbekannt.
+pt|Os dados de treino do mT0 e o Belebele usam o FLORES-200. Alguns textos podem ter sido vistos durante o treino. A sobreposição exata é desconhecida.
+zh|mT0 的训练数据和 Belebele 都使用 FLORES-200。模型在训练时可能见过部分段落。具体重叠情况未知。
+hi|mT0 के प्रशिक्षण डेटा और Belebele दोनों में FLORES-200 का इस्तेमाल होता है। संभव है कि मॉडल ने प्रशिक्षण में कुछ अंश देखे हों। सटीक जानकारी उपलब्ध नहीं है।
+bn|mT0-এর প্রশিক্ষণ ডেটা ও Belebele উভয়েই FLORES-200 ব্যবহার করে। প্রশিক্ষণের সময় মডেলটি কিছু অনুচ্ছেদ দেখে থাকতে পারে। ঠিক কতটা মিল আছে তা জানা নেই।
+ru|Обучающие данные mT0 и Belebele используют FLORES-200. Часть отрывков могла встречаться при обучении. Точное совпадение неизвестно.
+ja|mT0 の学習データと Belebele はどちらも FLORES-200 を使用しています。学習時に一部の文章を見た可能性があります。正確な重複範囲は不明です。
+ko|mT0 학습 데이터와 Belebele은 모두 FLORES-200을 사용합니다. 일부 지문은 학습 중에 접했을 수 있습니다. 정확한 중복 범위는 알 수 없습니다.
+id|Data pelatihan mT0 dan Belebele sama-sama memakai FLORES-200. Sebagian teks mungkin sudah dilihat saat pelatihan. Tingkat tumpang tindihnya belum diketahui.
+tr|mT0 eğitim verileri ve Belebele, FLORES-200 kullanır. Model bazı metinleri eğitim sırasında görmüş olabilir. Örtüşmenin boyutu bilinmiyor.
+it|I dati di addestramento di mT0 e Belebele usano FLORES-200. Alcuni brani potrebbero essere già stati visti durante l’addestramento. L’esatta sovrapposizione è ignota.
+keys|world|worldEnglish|focusOnly|duplicates|dupNote|ord|ordSample|ordMethod|ordChange|ordSlot|ordRobust|ordFirst|ordLayout
+en|Belebele · 16 languages|English gain, loss elsewhere|Selected|Repeated options|Options 2 and 4 have identical text. Scoring follows the published position key.|Answer order|{n} questions × 16 languages × 4 layouts|Rotate the choices. Each number stays with its answer text. A change means a model chose different answers across layouts. The filter matches either model. This is a separate sample.|Changed answer|Same letter × 4|Correct × 4|Correct first|Layout
+sv|Belebele · 16 språk|Vinst på engelska, förlust på annat språk|Valda|Upprepade alternativ|Alternativ 2 och 4 har samma text. Poängen följer positionen i det publicerade facit.|Svarsordning|{n} frågor × 16 språk × 4 ordningar|Rotera alternativen. Varje nummer följer sin svarstext. En ändring betyder att modellen valde olika svar när ordningen ändrades. Filtret gäller minst en av modellerna. Detta är ett separat urval.|Ändrat svar|Samma bokstav × 4|Rätt × 4|Rätt först|Ordning
+ar|Belebele · 16 لغة|تحسن بالإنجليزية وتراجع بلغة أخرى|المحدد|خيارات مكررة|للخيارين 2 و4 النص نفسه. يتبع التصحيح موضع الإجابة في المفتاح المنشور.|ترتيب الإجابات|{n} سؤالًا × 16 لغة × 4 ترتيبات|غيّر ترتيب الخيارات. يبقى كل رقم مرتبطًا بنص إجابته. التغيير يعني أن النموذج اختار إجابات مختلفة عند تغيير الترتيب. يشمل المرشّح أيًا من النموذجين. هذه عينة مستقلة.|تغيّر الجواب|الحرف نفسه × 4|صحيح × 4|صحيح أولًا|الترتيب
+es|Belebele · 16 idiomas|Mejora en inglés y pérdida en otro idioma|Selección|Opciones repetidas|Las opciones 2 y 4 son idénticas. La puntuación sigue la posición de la clave publicada.|Orden de respuestas|{n} preguntas × 16 idiomas × 4 órdenes|Cambia el orden. Cada número sigue al mismo texto. Hay un cambio si el modelo elige respuestas distintas entre órdenes. El filtro incluye cualquiera de los modelos. Es una muestra aparte.|Cambió la respuesta|Misma letra × 4|Acierto × 4|Acierto inicial|Orden
+fr|Belebele · 16 langues|Gain en anglais, perte ailleurs|Sélection|Choix répétés|Les choix 2 et 4 ont le même texte. Le score suit la position du corrigé publié.|Ordre des réponses|{n} questions × 16 langues × 4 ordres|Faites tourner les choix. Chaque numéro suit sa réponse. Un changement signifie que le modèle choisit des réponses différentes selon l’ordre. Le filtre retient l’un ou l’autre modèle. Échantillon distinct.|Réponse modifiée|Même lettre × 4|Juste × 4|Juste au départ|Ordre
+de|Belebele · 16 Sprachen|Gewinn im Englischen, Verlust in anderer Sprache|Auswahl|Doppelte Optionen|Option 2 und 4 sind wortgleich. Die Auswertung folgt der veröffentlichten Lösungsposition.|Antwortreihenfolge|{n} Fragen × 16 Sprachen × 4 Anordnungen|Verschieben Sie die Optionen. Die Nummer bleibt beim Antworttext. Ein Wechsel bedeutet unterschiedliche Antworten je nach Reihenfolge. Der Filter gilt für mindestens ein Modell. Separate Stichprobe.|Antwortwechsel|Gleicher Buchstabe × 4|Richtig × 4|Anfangs richtig|Anordnung
+pt|Belebele · 16 idiomas|Ganho em inglês e perda noutro idioma|Seleção|Opções repetidas|As opções 2 e 4 são idênticas. A pontuação segue a posição da resposta publicada.|Ordem das respostas|{n} perguntas × 16 idiomas × 4 ordens|Altere a ordem das opções. Cada número acompanha o texto da resposta. Uma mudança indica respostas diferentes conforme a ordem. O filtro inclui qualquer dos modelos. Esta é uma amostra separada.|Resposta alterada|Mesma letra × 4|Acerto × 4|Acerto inicial|Ordem
+zh|Belebele · 16 种语言|英语改善，其他语言退步|所选语言|重复选项|选项 2 和 4 的文字相同。按公布的答案位置评分。|选项顺序|{n} 道题 × 16 种语言 × 4 种顺序|轮换选项。每个数字始终代表同一段答案文字。答案变化表示模型在不同顺序下选择了不同答案。任一模型符合条件即可通过筛选。此处使用单独的样本。|答案变化|相同字母 × 4|答对 × 4|首次答对|顺序
+hi|Belebele · 16 भाषाएँ|अंग्रेज़ी में सुधार, दूसरी भाषा में गिरावट|चयनित|दोहराए गए विकल्प|विकल्प 2 और 4 का पाठ समान है। अंक प्रकाशित उत्तर की स्थिति के अनुसार मिलते हैं।|विकल्प क्रम|{n} प्रश्न × 16 भाषाएँ × 4 क्रम|विकल्प घुमाएँ। हर अंक उसी उत्तर के साथ रहता है। क्रम के अनुसार अलग उत्तर चुनने पर बदलाव दर्ज होता है। फ़िल्टर किसी भी मॉडल पर लागू होता है। यह अलग नमूना है।|बदला उत्तर|वही अक्षर × 4|सही × 4|पहली बार सही|क्रम
+bn|Belebele · ১৬টি ভাষা|ইংরেজিতে উন্নতি, অন্য ভাষায় অবনতি|নির্বাচিত|পুনরাবৃত্ত বিকল্প|২ ও ৪ নম্বর বিকল্পের লেখা একই। প্রকাশিত উত্তরসূচির অবস্থান অনুযায়ী নম্বর দেওয়া হয়।|উত্তরের ক্রম|{n}টি প্রশ্ন × ১৬টি ভাষা × ৪টি ক্রম|বিকল্পের ক্রম ঘোরান। প্রতিটি সংখ্যা একই উত্তরের সঙ্গে থাকে। ক্রমভেদে ভিন্ন উত্তর বাছলে পরিবর্তন ধরা হয়। যেকোনো মডেল মিললেই ফিল্টারে দেখা যাবে। এটি আলাদা নমুনা।|উত্তর বদল|একই অক্ষর × ৪|সঠিক × ৪|প্রথমে সঠিক|ক্রম
+ru|Belebele · 16 языков|Улучшение на английском, потеря в другом языке|Выбранные|Повторяющиеся варианты|Текст вариантов 2 и 4 совпадает. Балл зависит от позиции в опубликованном ключе.|Порядок ответов|{n} вопроса × 16 языков × 4 порядка|Сдвигайте варианты. Номер следует за текстом ответа. Если при смене порядка модель выбирает другой ответ, это считается изменением. Для фильтра достаточно одной модели. Это отдельная выборка.|Смена ответа|Одна буква × 4|Верно × 4|Верно сначала|Порядок
+ja|Belebele · 16 言語|英語で改善、他言語で低下|選択中|重複した選択肢|選択肢 2 と 4 は同じ文章です。公表された正解位置で採点します。|選択肢の順序|{n} 問 × 16 言語 × 4 通り|選択肢を順に移動します。番号は回答文に固定されます。順番によって選択した回答が異なる場合は変更とします。どちらかのモデルが該当すれば表示します。別の標本です。|回答変更|同じ文字 × 4|正解 × 4|初回正解|順序
+ko|Belebele · 16개 언어|영어 개선, 다른 언어 하락|선택 언어|중복 선택지|선택지 2와 4의 내용이 같습니다. 공개된 정답 위치를 기준으로 채점합니다.|선택지 순서|{n}개 문항 × 16개 언어 × 4개 순서|선택지를 순환합니다. 숫자는 같은 답변을 따라갑니다. 순서에 따라 모델이 다른 답을 선택하면 변경으로 셉니다. 한 모델만 해당해도 필터에 표시됩니다. 별도 표본입니다.|답변 변경|같은 문자 × 4|정답 × 4|처음 정답|순서
+id|Belebele · 16 bahasa|Bahasa Inggris membaik, bahasa lain menurun|Terpilih|Pilihan berulang|Teks pilihan 2 dan 4 sama. Penilaian mengikuti posisi pada kunci resmi.|Urutan jawaban|{n} soal × 16 bahasa × 4 urutan|Putar pilihan. Nomor selalu mengikuti teks jawabannya. Perubahan berarti model memilih jawaban berbeda saat urutan berubah. Filter mencakup salah satu model. Sampel ini terpisah.|Jawaban berubah|Huruf sama × 4|Benar × 4|Awalnya benar|Urutan
+tr|Belebele · 16 dil|İngilizcede artış, başka dilde düşüş|Seçilenler|Yinelenen seçenekler|2 ve 4 numaralı seçenekler aynı metni içerir. Puanlama yayımlanan cevap anahtarındaki konuma göre yapılır.|Yanıt sırası|{n} soru × 16 dil × 4 sıralama|Seçenekleri döndürün. Her sayı aynı yanıt metnini izler. Değişiklik, modelin sıralamaya göre farklı yanıtlar seçmesi demektir. Filtre iki modelden biri için eşleşir. Bu ayrı bir örneklemdir.|Yanıt değişti|Aynı harf × 4|Doğru × 4|İlkinde doğru|Sıralama
+it|Belebele · 16 lingue|Migliora in inglese, peggiora in un’altra lingua|Selezione|Opzioni ripetute|Le opzioni 2 e 4 hanno lo stesso testo. Il punteggio segue la posizione indicata nella chiave ufficiale.|Ordine risposte|{n} domande × 16 lingue × 4 ordini|Ruota le opzioni. Ogni numero segue il testo della risposta. Una variazione indica risposte diverse al cambiare dell’ordine. Il filtro considera almeno un modello. Il campione è separato.|Risposta cambiata|Stessa lettera × 4|Corretta × 4|Corretta all’inizio|Ordine
+keys|checkCsv|gradeHint|yourRun
+en|Check predictions|Enter A–D or 1–4 in the CSV. Blank predictions are skipped. Compare the filled rows with E5-small.|Your run
+sv|Kontrollera svar|Fyll i A–D eller 1–4 i CSV-filen. Tomma svar hoppas över. Jämför ifyllda rader med E5-small.|Din körning
+ar|تحقق من الإجابات|اكتب A–D أو 1–4 في ملف CSV. تُستبعد الإجابات الفارغة. قارن الصفوف المكتملة مع E5-small.|نتائجك
+es|Comprobar respuestas|Escribe A–D o 1–4 en el CSV. Se omiten las respuestas vacías. Compara las filas completas con E5-small.|Tus resultados
+fr|Vérifier les réponses|Saisissez A–D ou 1–4 dans le CSV. Les réponses vides sont ignorées. Comparez les lignes remplies avec E5-small.|Vos résultats
+de|Antworten prüfen|Tragen Sie A–D oder 1–4 in die CSV-Datei ein. Leere Antworten werden übersprungen. Vergleichen Sie die ausgefüllten Zeilen mit E5-small.|Ihr Lauf
+pt|Verificar respostas|Preencha o CSV com A–D ou 1–4. As respostas em branco são ignoradas. Compare as linhas preenchidas com E5-small.|O seu teste
+zh|检查预测|在 CSV 中填写 A–D 或 1–4。跳过空白预测，仅将已填写的行与 E5-small 比较。|你的结果
+hi|उत्तर जाँचें|CSV में A–D या 1–4 भरें। खाली उत्तर छोड़ दिए जाते हैं। भरी हुई पंक्तियों की तुलना E5-small से करें।|आपके परिणाम
+bn|উত্তর যাচাই|CSV-তে A–D বা 1–4 লিখুন। ফাঁকা উত্তর বাদ যায়। পূরণ করা সারিগুলো E5-small-এর সঙ্গে তুলনা করুন।|আপনার ফল
+ru|Проверить ответы|Введите A–D или 1–4 в CSV. Пустые ответы пропускаются. Сравните заполненные строки с E5-small.|Ваши результаты
+ja|予測を確認|CSV に A–D または 1–4 を入力します。空欄は除き、記入済みの行を E5-small と比較します。|自分の結果
+ko|예측 확인|CSV에 A–D 또는 1–4를 입력하세요. 빈 답변은 제외하고 입력한 행을 E5-small과 비교합니다.|내 결과
+id|Periksa prediksi|Isi CSV dengan A–D atau 1–4. Jawaban kosong dilewati. Bandingkan baris yang terisi dengan E5-small.|Hasil Anda
+tr|Tahminleri denetle|CSV dosyasına A–D veya 1–4 girin. Boş yanıtlar atlanır. Dolu satırları E5-small ile karşılaştırın.|Sonuçlarınız
+it|Controlla risposte|Inserisci A–D o 1–4 nel CSV. Le risposte vuote vengono ignorate. Confronta le righe compilate con E5-small.|I tuoi risultati
+keys|waveLabel|wave1|wave2|pairedNote
+en|Sample|Pilot|Replication|Paired test by passage. Holm adjustment across 16 languages. The overall p-value is unadjusted.
+sv|Urval|Pilotstudie|Upprepning|Parat test per text. Holmjustering för 16 språk. Det totala p-värdet är ojusterat.
+ar|العينة|الدراسة الأولية|إعادة التجربة|اختبار مقترن حسب المقطع مع تصحيح هولم عبر 16 لغة. قيمة p الإجمالية غير معدّلة.
+es|Muestra|Piloto|Réplica|Prueba pareada por pasaje. Ajuste de Holm para 16 idiomas. El valor p global no se ajusta.
+fr|Échantillon|Pilote|Réplication|Test apparié par passage. Correction de Holm sur 16 langues. La valeur p globale est brute.
+de|Stichprobe|Pilotstudie|Replikation|Gepaarter Test nach Textabschnitt. Holm-Korrektur für 16 Sprachen. Der Gesamt-p-Wert ist unkorrigiert.
+pt|Amostra|Piloto|Replicação|Teste pareado por trecho. Correção de Holm para 16 idiomas. O valor p geral não foi ajustado.
+zh|样本|初步实验|重复实验|按篇章配对检验。对 16 种语言采用 Holm 校正。总体 p 值未经校正。
+hi|नमूना|प्रारंभिक अध्ययन|पुनरावृत्ति|गद्यांश के अनुसार युग्मित परीक्षण। 16 भाषाओं के लिए होल्म समायोजन। कुल p मान असमायोजित है।
+bn|নমুনা|প্রাথমিক গবেষণা|পুনরাবৃত্তি|অনুচ্ছেদভিত্তিক জোড়া পরীক্ষা। ১৬টি ভাষার জন্য হোল্ম সংশোধন। সামগ্রিক p মান অসংশোধিত।
+ru|Выборка|Пилотное исследование|Повторное исследование|Парный тест по отрывкам. Поправка Холма для 16 языков. Общее значение p без поправки.
+ja|標本|予備実験|追試|文章ごとの対応のある検定。16 言語に Holm 補正を適用。全体の p 値は未補正です。
+ko|표본|예비 실험|반복 실험|지문별 대응 검정. 16개 언어에 Holm 보정을 적용합니다. 전체 p값은 보정하지 않습니다.
+id|Sampel|Uji awal|Replikasi|Uji berpasangan per bacaan. Koreksi Holm untuk 16 bahasa. Nilai p keseluruhan tanpa koreksi.
+tr|Örneklem|Pilot çalışma|Tekrar|Metne göre eşleştirilmiş test. 16 dil için Holm düzeltmesi. Genel p değeri düzeltilmemiştir.
+it|Campione|Pilota|Replica|Test appaiato per brano. Correzione di Holm su 16 lingue. Il valore p complessivo non è corretto per confronti multipli.
+keys|runHistory
+en|Run history
+sv|Körhistorik
+ar|سجل التشغيل
+es|Historial
+fr|Historique
+de|Verlauf
+pt|Histórico
+zh|运行历史
+hi|रन इतिहास
+bn|রান ইতিহাস
+ru|История запусков
+ja|実行履歴
+ko|실행 기록
+id|Riwayat
+tr|Çalıştırma geçmişi
+it|Cronologia
+keys|facts
+en|Evidence
+sv|Källstöd
+ar|الأدلة
+es|Evidencia
+fr|Sources
+de|Belege
+pt|Evidências
+zh|证据
+hi|साक्ष्य
+bn|প্রমাণ
+ru|Источники
+ja|根拠
+ko|근거
+id|Bukti
+tr|Kanıt
+it|Fonti

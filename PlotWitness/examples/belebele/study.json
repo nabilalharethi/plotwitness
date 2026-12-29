@@ -1,0 +1,60 @@
+{
+  "reference": "MiniLM",
+  "candidate": "E5-small",
+  "passages": 488,
+  "questions": 900,
+  "replicates": 10000,
+  "languages": {
+    "English": {
+      "pairs": 900,
+      "a": 255,
+      "b": 260,
+      "losses": 113,
+      "gains": 118,
+      "delta": 0.556,
+      "ci95": [
+        -2.769,
+        3.88
+      ]
+    },
+    "Swedish": {
+      "pairs": 900,
+      "a": 249,
+      "b": 278,
+      "losses": 124,
+      "gains": 153,
+      "delta": 3.222,
+      "ci95": [
+        -0.439,
+        6.793
+      ]
+    },
+    "Arabic": {
+      "pairs": 900,
+      "a": 245,
+      "b": 260,
+      "losses": 123,
+      "gains": 138,
+      "delta": 1.667,
+      "ci95": [
+        -1.78,
+        5.257
+      ]
+    }
+  },
+  "overall": {
+    "pairs": 2700,
+    "a": 749,
+    "b": 798,
+    "losses": 360,
+    "gains": 409,
+    "delta": 1.815,
+    "ci95": [
+      -0.438,
+      4.083
+    ]
+  },
+  "opposite": 78,
+  "englishGainOtherLoss": 24,
+  "bothWrongDifferent": 644
+}

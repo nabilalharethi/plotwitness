@@ -1,0 +1,55 @@
+{
+  "index": 35,
+  "values": {
+    "language": "Swedish",
+    "task": "Support"
+  },
+  "changes": {
+    "language": "Swedish",
+    "task": "Support"
+  },
+  "expected": {
+    "left": [
+      "Model: Cedar; Pass rate: 80%; model: Cedar",
+      "Model: Reed; Pass rate: 90%; model: Reed"
+    ],
+    "right": [
+      "Model: Cedar; Pass rate: 80%; model: Cedar",
+      "Model: Reed; Pass rate: 60%; model: Reed"
+    ]
+  },
+  "fields": [],
+  "strict": false,
+  "originalRows": 1280,
+  "originalRowIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    36,
+    37,
+    38,
+    56,
+    57,
+    58,
+    76,
+    77,
+    78
+  ]
+}

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to test interactive Altair charts in Python · PlotWitness</title>
+<meta name="description" content="Test two Altair charts with dropdown filters in Python. Export Vega-Lite JSON, compare all four views and reproduce an AND versus OR error.">
+
+<style>
+:root{font:16px/1.55 Tahoma,Arial,sans-serif;background:#007e7b;color:#161616}
+body{max-width:850px;margin:20px auto;background:#d4d0c8;padding:5px;box-shadow:inset 2px 2px white,inset -2px -2px #383838}
+main{background:white;padding:clamp(12px,4vw,36px);margin:5px 2px 2px;border:2px inset #eee}
+nav{display:flex;justify-content:space-between;background:linear-gradient(to right,#0a246a,#36759e);padding:4px 10px}
+nav a{color:white;text-decoration:none}
+nav a:hover{text-decoration:underline}
+h1,h2{color:#082d73;line-height:1.2}
+h1{font-size:clamp(24px,4vw,31px);margin:0 0 15px}
+h2{font-size:20px;margin-top:30px;border-bottom:1px solid #bbb;padding-bottom:5px}
+a{color:#00349c;font-weight:bold}
+pre{background:#f7f7f7;color:#152959;overflow:auto;padding:14px;border:2px inset #ddd;font:14px/1.5 Consolas,monospace}
+td,th{padding:5px;text-align:left;border:1px solid #bbb}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{background:#d4d0c8}
+.note{padding:10px 12px;background:#ffffdf;border:1px solid #78785c}
+@media(max-width:860px){body{margin:0}}
+@media print{body,main{background:white;border:0;box-shadow:none;padding:0}nav{display:none}pre{white-space:pre-wrap}}
+</style></head>
+<body><nav><a href="index.html">← PlotWitness</a></nav>
+<main><h1>How to test interactive Altair charts in Python</h1>
+<p>Imagine reviewing a change to a sales chart. You open both versions and the totals agree. You check Sweden, then clear that filter and check online orders. Both totals still agree. Do they also agree on online orders from Sweden?</p>
+<p><a href="index.html#evals/sv/support">Try this pattern in a model evaluation dashboard →</a></p>
+<h2>1. Create a pair of interactive charts</h2>
+<p>Run the following with Altair 6.4 in a Python environment. The candidate contains a deliberate change. It uses OR when both controls are selected.</p>
+<pre><code id="python">import altair as alt
+
+orders = alt.Data(values=[
+    {"region": "SE", "kind": "web", "value": 20},
+    {"region": "SE", "kind": "store", "value": 15},
+    {"region": "NO", "kind": "web", "value": 10},
+])
+market = alt.param(name="market", value="All",
+    bind=alt.binding_select(options=["All", "SE"]))
+channel = alt.param(name="channel", value="All",
+    bind=alt.binding_select(options=["All", "web"]))
+chart = (alt.Chart(orders).mark_bar()
+    .encode(x="region:N", y="sum(value):Q")
+    .add_params(market, channel))
+
+region_ok = (market == "All") | (alt.datum.region == market)
+kind_ok = (channel == "All") | (alt.datum.kind == channel)
+one_open = (market == "All") | (channel == "All")
+before = chart.transform_filter(region_ok &amp; kind_ok)
+after = chart.transform_filter(alt.expr.if_(
+    one_open, region_ok &amp; kind_ok, region_ok | kind_ok
+))
+
+before.save("before.json")
+after.save("after.json")</code></pre>
+<h2>2. Check the expected totals independently</h2>
+<p>Sum the visible orders by hand. PlotWitness compares chart marks, so this independent calculation is how you decide which chart answers the intended question.</p>
+<table><thead><tr><th>Market</th><th>Channel</th><th>Before</th><th>After</th></tr></thead><tbody>
+<tr><td>All</td><td>All</td><td>45</td><td>45</td></tr>
+<tr><td>SE</td><td>All</td><td>35</td><td>35</td></tr>
+<tr><td>All</td><td>web</td><td>30</td><td>30</td></tr>
+<tr><td>SE</td><td>web</td><td>20</td><td>45</td></tr></tbody></table>
+<p class="note">Only one order is both Swedish and online. All three are Swedish or online. That changes the total from 20 to 45.</p>
+<h2>3. Reproduce the difference</h2>
+<p><a href="index.html#own">Open the local comparison tool</a> and drop one JSON file into each pane. Select <strong>Compare</strong>. You should see one disagreement across four views. Choose <strong>Opening view</strong> and <strong>First difference</strong> to switch between them.</p>
+<h2>4. Keep a regression test in Python</h2>
+<p>In the source directory, run <code>npm ci --ignore-scripts</code> with Node 22.12 or later. Run the next snippet in the same Python session as the example. The first check confirms that the intended bug was reproduced. The second verifies an equivalent rewrite.</p>
+<pre><code id="assertions">from integrations.altair_check import compare_charts, assert_same
+
+r = compare_charts(before, after, strict=True, reduce_rows=False)
+assert r["different"] == 1 and r["checked"] == 4
+assert r["records"][r["first"]]["values"] == {
+    "market": "SE", "channel": "web"
+}
+
+fixed = chart.transform_filter(region_ok).transform_filter(kind_ok)
+assert_same(before, fixed, strict=True, reduce_rows=False)</code></pre>
+<p>PlotWitness compares marks in supported unit charts with finite scalar controls. Keep a separate visual check for overlapping labels, color meaning and browser interactions.</p>
+<p><a href="index.html#own">Compare your charts →</a></p></main></body></html>

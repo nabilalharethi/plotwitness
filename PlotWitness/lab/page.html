@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline';img-src data:;worker-src blob:;frame-src 'self';connect-src 'none';base-uri 'none';form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>PlotWitness · Model evaluation and chart testing</title>
+<meta name="description" content="Compare two multilingual prediction files by ID and explore 14,400 paired Belebele items in 16 languages. Test Vega-Lite and Altair charts offline.">
+<meta property="og:title" content="PlotWitness · Model evaluation and chart testing">
+<meta property="og:description" content="Compare models on 900 parallel questions in 16 languages. Compare your own predictions or interactive charts offline.">
+<meta property="og:type" content="website">
+<!--SOCIAL-->
+<style>/*THEME*/</style>
+</head>
+<body>
+<!--ICONS-->
+<noscript>Enable JavaScript to run PlotWitness.</noscript>
+<button hidden id="restore" class="raised"><i data-icon="app"></i>PlotWitness</button>
+<main id="window" class="frame">
+<header class="titlebar" id="caption">
+<div class="identity"><i data-icon="app"></i><strong dir="ltr">PlotWitness</strong><strong id="projectName"></strong></div>
+<nav class="menubar">
+<div id="menuItems"></div>
+<label id="localeLabel"><i data-icon="world"></i><span data-l="uiLocale"></span><select id="lang" dir="ltr" aria-label="Language"></select></label>
+</nav>
+<div class="windowControls" hidden><button id="min" data-tip="minimize"></button><button id="max" data-tip="maximize"></button><button id="closeWindow" data-tip="close"></button></div>
+</header>
+<div class="toolbar" role="toolbar">
+<label class="datasetSelect" data-lab><i data-icon="table"></i><select id="datasets" data-tip="examples"></select></label>
+<span class="divider" data-lab></span>
+<button id="own" data-lab data-tip="open"><i data-icon="open"></i><span data-l="open"></span></button>
+<button id="scores" data-lab data-tip="csv"><i data-icon="add"></i><span>CSV</span></button>
+<button id="facts" data-lab data-tip="facts"><i data-icon="tree"></i><span data-l="facts"></span></button>
+<button id="runHistory" data-lab data-tip="runHistory"><i data-icon="order"></i><span data-l="runHistory"></span></button>
+<button id="export" data-lab data-tip="save"><i data-icon="disk"></i><span data-l="save"></span></button>
+<button id="share" data-lab data-tip="share"><i data-icon="link"></i></button>
+<button id="print" data-tip="print"><i data-icon="printer"></i></button>
+<span class="divider navAct"></span>
+<button class="navAct" id="start" data-tip="opening"><i data-icon="home"></i><span data-l="opening"></span></button>
+<button class="navAct" id="failure" data-tip="first"><i data-icon="warn"></i><span data-l="first"></span></button>
+<button class="navAct" id="prev" data-tip="prev"><i data-icon="prev"></i></button>
+<button class="navAct" id="next" data-tip="next"><i data-icon="next"></i><span data-l="next"></span></button>
+<div class="flexSpace"></div>
+<button id="find" data-tip="explorer"><i data-icon="tree"></i><span data-l="explorer"></span></button>
+<button id="help" data-tip="help"><i data-icon="help"></i></button>
+</div>
+<section class="mainGrid" id="panes">
+<aside id="explorer">
+<div class="paneTitle"><i data-icon="tree"></i><strong data-l="explorer"></strong><button class="raised cross" id="hide" data-tip="hide"></button></div>
+<div class="inset tree" id="tree"></div>
+<fieldset id="matrixBox">
+<legend data-l="combos"></legend>
+<div id="matrix"></div>
+<div class="legend"><span><i data-icon="yes"></i><span data-l="same"></span></span><span><i data-icon="no"></i><span data-l="different"></span></span><span id="offsetLegend" hidden data-tip="masked"><i data-icon="warn"></i><span data-l="balanced"></span></span></div>
+</fieldset>
+<fieldset class="summary"><legend data-l="summary"></legend>
+<dl><dt data-l="checked"></dt><dd id="coverage"></dd><dt data-l="different"></dt><dd id="differences"></dd><dt data-l="rows"></dt><dd id="totalRows"></dd></dl>
+<div class="inset" id="meter" aria-hidden="true"></div>
+<div id="warning"></div>
+</fieldset>
+</aside>
+<div id="sash" role="separator" aria-orientation="vertical" aria-valuemin="215" aria-valuemax="440" tabindex="0" data-tip="explorer"></div>
+<section class="work">
+<div class="picks"><label><span data-l="view"></span> <select id="chooser"></select></label><div id="menus"></div></div>
+<div id="tabs" role="tablist">
+<button role="tab" id="questionTab" data-panel="questions" hidden><i data-icon="world"></i><span data-l="qItems"></span></button>
+<button role="tab" id="orderTab" data-panel="orderPanel" hidden><i data-icon="order"></i><span data-l="ord"></span></button>
+<button role="tab" data-panel="graph"><i data-icon="chart"></i><span data-l="plots"></span></button>
+<button role="tab" id="auditTab" data-panel="audit" hidden><i data-icon="table"></i><span data-l="audit"></span><b id="lossBadge"></b></button>
+<button role="tab" data-panel="values"><i data-icon="table"></i><span data-l="values"></span></button>
+<button role="tab" data-panel="source" data-lab><i data-icon="doc"></i>JSON</button>
+<button role="tab" data-panel="subset" id="rowTab" hidden><i data-icon="table"></i><span data-l="replay"></span></button>
+</div>
+<div id="viewer" class="raised">
+<div class="viewhead"><strong id="active"></strong><span class="state"><i id="verdictIcon"></i><strong id="state"></strong></span></div>
+<section id="questions" role="tabpanel" hidden>
+<section class="sheetPanel">
+<div class="sheetTitle"><strong data-l="qItems"></strong><b id="qCount" role="status"></b></div>
+<div class="studyTools">
+<select id="qMode" aria-label="Filter" data-tip="view"><option data-l="qMixed" value="mixed"></option><option data-l="qEnglish" value="english"></option><option data-l="losses" value="loss"></option><option data-l="gains" value="gain"></option><option data-l="qBoth" value="wrong"></option><option data-l="All" value="all"></option></select>
+<div class="searchLine"><label><i data-icon="search"></i><input type="search" dir="auto" id="qSearch" data-tip="Search" placeholder="B001"></label><button id="qClear" data-l="clear"></button></div>
+</div>
+<div id="qList" dir="ltr"><table dir="ltr"><thead><tr><th>ID</th><th>EN</th><th>SV</th><th>AR</th></tr></thead><tbody id="qRows"></tbody></table></div>
+<div id="qPager" hidden><button id="qPgPrev" data-tip="prev"><i data-icon="prev"></i></button><span id="qRange" dir="ltr"></span><button id="qPgNext" data-tip="next"><i data-icon="next"></i></button></div>
+<div class="studyFoot"><span><b class="fall">−</b> <span data-l="losses"></span></span><span><b class="rise">+</b> <span data-l="gains"></span></span><span><b>✓ / ×</b> <span data-l="qSame"></span></span></div>
+</section>
+<div id="sheetSash" role="separator" aria-orientation="vertical" aria-valuemin="255" aria-valuemax="540" tabindex="0" data-tip="qItems"></div>
+<div class="outputScroll">
+<div class="outputPaper">
+<header class="studyTitle"><div><h1 data-l="qaTitle"></h1><p><span id="qType"></span><span class="dot">·</span><span dir="ltr" id="studySize"></span></p></div>
+<div class="worldBar" id="worldBar" hidden><label><span data-l="language"></span> <select id="qLocale"></select></label><button id="qExpand" type="button" aria-expanded="false"></button></div>
+<button id="qHelp" data-tip="help"><i data-icon="help"></i></button></header>
+<div class="studyGrid" tabindex="0"><table id="studyTable">
+<thead><tr><th data-l="language"></th><th id="studyA"></th><th id="studyB"></th><th data-l="delta"></th><th data-l="qCI"></th><th data-l="losses"></th><th data-l="gains"></th><th id="pHeading" hidden dir="ltr">p <sub>Holm</sub></th></tr></thead><tbody id="studyBody"></tbody>
+</table></div>
+<p id="pairedNote" data-l="pairedNote" hidden></p>
+<p class="resultNote" id="studyNote"></p>
+<div class="studyActions">
+<details id="positions"><summary data-l="qaPositions"></summary>
+<div id="positionBody"></div></details>
+<details id="gradeTools" data-lab hidden><summary data-l="checkCsv"></summary>
+<div class="gradeBody"><p data-l="gradeHint"></p><code dir="ltr">id,language,prediction</code>
+<div class="gradeButtons"><button id="templateCsv" class="raised"></button><button id="gradeOpen" class="raised" data-l="checkCsv"></button>
+<input id="gradeInput" type="file" accept=".csv,text/csv" hidden></div></div></details>
+</div>
+<div id="qInspector">
+<div id="qNav"><b dir="ltr" id="qID"></b><span id="qLang"></span><div class="flexSpace"></div><button data-tip="prev" id="qBack"><i data-icon="prev"></i></button><button data-tip="next" id="qNext"><i data-icon="next"></i></button></div>
+<div id="qDetail"></div>
+</div>
+</div></div>
+</section>
+<section id="orderPanel" role="tabpanel" hidden>
+<aside id="orderIndex"><div class="sheetTitle"><strong data-l="language"></strong><b>16</b></div>
+<div id="orderList" tabindex="0"></div>
+<div class="orderDownloads" id="orderFiles"><button id="ordA">↓ mT0-small</button><button id="ordB">↓ mT0-base</button></div>
+</aside>
+<div class="outputScroll"><div class="outputPaper">
+<header class="studyTitle"><div><h1 data-l="ord"></h1><p>Belebele · <span id="waveSize"></span></p></div>
+<div class="orderPicks"><select id="orderWave" data-tip="waveLabel"><option data-l="All" value="all"></option><option data-l="wave1" value="pilot"></option><option data-l="wave2" value="replication"></option></select>
+<label><select id="orderLanguage" data-tip="language"></select></label></div></header>
+<p class="ordMethod" data-l="ordMethod"></p>
+<div class="studyGrid" id="orderSummary"></div>
+<div id="orderEvidence">
+<div id="orderNav"><select id="orderFilter" data-tip="view"><option data-l="All" value="all"></option><option data-l="ordChange" value="change"></option><option data-l="ordSlot" value="slot"></option><option data-l="ordRobust" value="robust"></option></select>
+<select id="orderQuestion" dir="ltr" data-tip="qItems"></select><span id="orderCount"></span><div class="flexSpace"></div>
+<button id="ordBack" data-tip="prev"><i data-icon="prev"></i></button><button id="ordNext" data-tip="next"><i data-icon="next"></i></button></div>
+<div id="orderContent"></div></div>
+<p class="ordMethod" data-l="qaOverlap"></p>
+</div></div>
+</section>
+<div id="graph" role="tabpanel">
+<div class="pair">
+<article><div class="file"><i data-icon="chart"></i><b>A</b><strong data-l="reference"></strong><span class="filename" dir="auto" id="refName"></span></div>
+<div class="paper inset"><img id="imageA" alt="A"><div class="metric" id="metricA"></div></div>
+</article>
+<article><div class="file"><i data-icon="chart"></i><b>B</b><strong data-l="candidate"></strong><span class="filename" dir="auto" id="nextName"></span></div>
+<div class="paper inset"><img id="imageB" alt="B"><div class="metric" id="metricB"></div></div>
+</article>
+</div></div>
+<div id="audit" role="tabpanel" hidden>
+<div class="file"><i data-icon="table"></i><strong data-l="audit"></strong><span id="auditCount" role="status"></span></div>
+<div class="auditTools">
+<label><span data-l="Search"></span><input type="search" dir="auto" class="inset" id="auditSearch"></label>
+<select id="auditFilter" data-tip="view"><option data-l="All" value="all"></option><option data-l="losses" value="loss"></option><option data-l="gains" value="gain"></option><option data-l="balanced" value="balanced"></option></select>
+<select id="auditOrder" data-tip="sortBy"><option data-l="largestDrop" value="drop"></option><option data-l="largestGain" value="gain"></option><option data-l="language" value="lang"></option></select>
+<button id="auditReset" class="raised" data-l="clear"></button>
+</div>
+<div class="auditList inset"><table id="auditTable">
+<thead><tr><th data-l="language"></th><th data-l="task"></th><th data-l="model"></th><th id="auditA">A</th><th id="auditB">B</th><th data-l="delta"></th><th data-l="losses"></th><th data-l="gains"></th></tr></thead>
+<tbody id="auditBody"></tbody></table><p id="noRows" data-l="noResults" hidden></p></div>
+<div class="auditFoot"><span id="auditTotals"></span><button id="auditGo" class="raised"><i data-icon="chart"></i><span data-l="goChart"></span></button></div>
+<div id="auditInfo" class="inset"></div>
+</div>
+<div id="values" role="tabpanel" hidden><div class="pair">
+<article><div class="file"><b>A</b><strong data-l="reference"></strong></div><pre id="left" class="inset" dir="ltr"></pre></article>
+<article><div class="file"><b>B</b><strong data-l="candidate"></strong></div><pre id="right" class="inset" dir="ltr"></pre></article>
+</div></div>
+<div id="source" role="tabpanel" hidden><div class="pair">
+<article><div class="file"><b>A</b><strong data-l="reference"></strong></div><pre id="src0" class="inset" dir="ltr"></pre></article>
+<article><div class="file"><b>B</b><strong data-l="candidate"></strong></div><pre id="src1" class="inset" dir="ltr"></pre></article>
+</div></div>
+<div id="subset" role="tabpanel" hidden><p id="replayInfo"></p><div id="rowData" class="inset"></div></div>
+<div id="insight"><i id="stamp"></i><span id="outcome" role="status"></span></div>
+</div>
+<div id="check">
+<div class="paneTitle"><i data-icon="tools"></i><strong data-l="diagnosis"></strong><button id="fold" class="raised" data-tip="hide">−</button></div>
+<div id="diagnosis">
+<div class="inset editTable"><table><thead><tr><th data-l="property"></th><th data-l="candidate"></th><th data-l="reference"></th><th data-l="remaining"></th></tr></thead><tbody id="changes"></tbody></table></div>
+<div id="changeActions"><span id="finding"></span><button class="raised" id="edit" data-lab><i data-icon="tools"></i><span data-l="edit"></span></button></div>
+</div>
+</div>
+</section>
+</section>
+<footer class="status">
+<div id="statusMain" role="status"><i data-icon="monitor"></i><span id="story"></span></div><div id="dataTag"></div><div id="current"></div><div id="mode"></div><div id="local"><i data-icon="disk"></i><span data-l="local"></span></div><span class="grip"></span>
+</footer></main>
+<div id="shade" hidden>
+<section id="dialog" class="frame" role="dialog" aria-modal="true" aria-labelledby="modalName">
+<header class="titlebar"><i data-icon="app"></i><strong id="modalName"></strong><button id="dismiss" class="raised cross" data-tip="close"></button></header>
+<div id="editor" class="dialogContent" hidden>
+<div class="csvControls">
+<button class="raised" id="pickCsv"><i data-icon="table"></i><span data-l="csv"></span></button>
+<input hidden id="csvFile" type="file" accept=".csv,text/csv">
+<button class="raised" id="getCsv"><i data-icon="disk"></i><span data-l="sampleCsv"></span></button>
+<button class="raised" id="getAnswers"><i data-icon="disk"></i><span data-l="answersCsv"></span></button>
+</div><div class="csvControls csvSchema">
+<code dir="ltr">language,task,model,final,draft</code>
+<code dir="ltr">id,language,task,model,expected,before,after</code>
+<span data-l="matchRule"></span>
+</div>
+<div class="csvControls" id="pairCsv">
+<strong data-l="qPair"></strong><code dir="ltr">id,language,expected,prediction</code>
+<button class="raised" id="runA">A…</button><input id="inputA" type="file" accept=".csv,text/csv" hidden>
+<button class="raised" id="runB">B…</button><input id="inputB" type="file" accept=".csv,text/csv" hidden>
+<button id="pairImport" class="raised" data-l="qMatch" disabled></button>
+<span id="pairNames" dir="auto"></span>
+<small id="runLimits"></small><div class="samplesRow"><button class="raised" id="worldA">↓ MiniLM × 16</button><button class="raised" id="worldB">↓ E5 × 16</button>
+<button class="raised" id="qaA">↓ mT0-small</button><button class="raised" id="qaB">↓ mT0-base</button>
+<button class="raised" id="miniCsv">↓ MiniLM</button><button class="raised" id="e5Csv">↓ E5-small</button></div>
+</div>
+<p><span data-l="openHint"></span> <span data-l="drop"></span></p>
+<div class="pair">
+<fieldset><legend data-l="reference"></legend>
+<div class="browse"><button class="raised" id="pick0"><i data-icon="open"></i><span data-l="browse"></span></button><span dir="auto" id="name0"></span></div>
+<input hidden id="file0" type="file" accept=".json,application/json"><textarea id="raw0" class="inset" autocomplete="off" spellcheck="false" dir="ltr" data-tip="reference" placeholder="Vega-Lite JSON"></textarea></fieldset>
+<fieldset><legend data-l="candidate"></legend>
+<div class="browse"><button class="raised" id="pick1"><i data-icon="open"></i><span data-l="browse"></span></button><span dir="auto" id="name1"></span></div>
+<input hidden id="file1" type="file" accept=".json,application/json"><textarea id="raw1" class="inset" autocomplete="off" spellcheck="false" dir="ltr" data-tip="candidate" placeholder="Vega-Lite JSON"></textarea></fieldset>
+</div>
+<div class="checks"><label><input id="strict" type="checkbox" checked><span data-l="strict"></span></label><small id="sizeLimits"></small></div>
+<div id="error" role="alert"></div>
+<div class="footbuttons"><button class="raised" id="fill" data-l="fill"></button><button class="raised" id="clear" data-l="clear"></button><button id="run" class="raised default"><i data-icon="play"></i><span data-l="run" id="runText"></span></button></div>
+</div>
+<div id="about" class="dialogContent" hidden>
+<div class="heading"><i data-icon="app"></i><div><h2>PlotWitness 1.0.0</h2><p>Nabil Al-Harethi</p></div></div>
+<p data-l="aboutText"></p><p data-l="limits"></p><p data-l="privacy"></p>
+<details id="studyHelp"><summary>Belebele · mT0 / MiniLM / E5-small</summary><p data-l="ordMethod"></p><p data-l="qaExplain"></p><p data-l="qaOverlap"></p><p>BigScience · <a href="https://huggingface.co/bigscience/mt0-small" target="_blank" rel="noopener noreferrer">mT0-small</a> / <a href="https://huggingface.co/bigscience/mt0-base" target="_blank" rel="noopener noreferrer">mT0-base</a> · xP3</p><p data-l="qExplain"></p>
+<p>Belebele · Bandarkar et al. · FLORES-200 · <a href="https://huggingface.co/datasets/facebook/belebele" target="_blank" rel="noopener noreferrer">Dataset</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · eng_Latn · swe_Latn · arb_Arab · spa_Latn · fra_Latn · deu_Latn · por_Latn · zho_Hans · hin_Deva · ben_Beng · rus_Cyrl · jpn_Jpan · kor_Hang · ind_Latn · tur_Latn · ita_Latn · Extracted, reordered and paired with model predictions.</p>
+<p>MiniLM · sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2<br>E5-small · intfloat/multilingual-e5-small</p></details>
+<div id="shortcuts"></div>
+<p><!--REPO--> <!--GUIDE--> <a href="https://github.com/allisonhorst/palmerpenguins" rel="noopener noreferrer" target="_blank">Palmer Penguins (CC0)</a></p>
+<details><summary data-l="credits"></summary><pre id="credits" dir="ltr" class="inset"></pre></details>
+<div class="footbuttons"><button class="raised default" id="ok" data-l="close"></button></div>
+</div>
+</section>
+</div>
+<script id="samples" type="application/json">/*DATA*/</script>
+<script id="bundle" type="application/json">/*WORKER*/</script>
+<script id="desktop">/*MAIN*/</script>
+</body></html>

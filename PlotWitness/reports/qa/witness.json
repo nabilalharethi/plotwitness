@@ -1,0 +1,19 @@
+{
+  "index": 0,
+  "values": {
+    "language": "All",
+    "task": "All"
+  },
+  "changes": {},
+  "expected": {
+    "left": [
+      "Model: A / B; Pass rate: 26.85%; model: A / B  ·  y=0.268518518519 (higher up)"
+    ],
+    "right": [
+      "Model: A / B; Pass rate: 36.44%; model: A / B  ·  y=0.364444444444 (higher up)"
+    ]
+  },
+  "fields": [],
+  "strict": true,
+  "originalRows": 2700
+}

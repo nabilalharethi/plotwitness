@@ -1,0 +1,25 @@
+{
+  "index": 6,
+  "values": {
+    "island": "Biscoe",
+    "sex": "female"
+  },
+  "changes": {
+    "island": "Biscoe",
+    "sex": "female"
+  },
+  "expected": {
+    "left": [
+      "Species: Adelie; Penguins: 22",
+      "Species: Gentoo; Penguins: 58"
+    ],
+    "right": [
+      "Species: Adelie; Penguins: 95",
+      "Species: Chinstrap; Penguins: 34",
+      "Species: Gentoo; Penguins: 124"
+    ]
+  },
+  "fields": [],
+  "strict": false,
+  "originalRows": 344
+}

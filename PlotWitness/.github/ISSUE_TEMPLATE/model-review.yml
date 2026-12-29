@@ -1,0 +1,26 @@
+name: Model or evidence review
+description: Report a scoring, interface or installation issue using public or synthetic cases.
+title: "[Review] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not attach private reports, study sessions, tokens or workplace data.
+  - type: input
+    id: system
+    attributes:
+      label: PlotWitness version, operating system, CPU and browser
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps and safe example ID
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Expected and observed results
+    validations:
+      required: true

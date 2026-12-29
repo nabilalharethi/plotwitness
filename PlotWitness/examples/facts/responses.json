@@ -1,0 +1,1474 @@
+[
+  {
+    "id": "H01",
+    "language": "English",
+    "question": "When do the doors open?",
+    "sources": {
+      "S1": "Doors open at 09:30.",
+      "S2": "The talk begins at 11:15.",
+      "S3": "The hall has 84 seats."
+    },
+    "accepted": [
+      "09:30"
+    ],
+    "evidence": [
+      "S1"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H02",
+    "language": "English",
+    "question": "When does the talk begin?",
+    "sources": {
+      "S1": "Doors open at 09:30.",
+      "S2": "The talk begins at 11:15.",
+      "S3": "The hall has 84 seats."
+    },
+    "accepted": [
+      "11:15"
+    ],
+    "evidence": [
+      "S2"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H03",
+    "language": "English",
+    "question": "How many seats are in the hall?",
+    "sources": {
+      "S1": "Doors open at 09:30.",
+      "S2": "The talk begins at 11:15.",
+      "S3": "The hall has 84 seats."
+    },
+    "accepted": [
+      "84"
+    ],
+    "evidence": [
+      "S3"
+    ],
+    "before": {
+      "answer": "84",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "10",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H04",
+    "language": "English",
+    "question": "How much does admission cost?",
+    "sources": {
+      "S1": "Doors open at 09:30.",
+      "S2": "The talk begins at 11:15.",
+      "S3": "The hall has 84 seats."
+    },
+    "accepted": [],
+    "evidence": [],
+    "before": {
+      "answer": "1000",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "100",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H01",
+    "language": "Swedish",
+    "question": "När öppnas dörrarna?",
+    "sources": {
+      "S1": "Dörrarna öppnas kl. 09:30.",
+      "S2": "Föredraget börjar kl. 11:15.",
+      "S3": "Salen har 84 sittplatser."
+    },
+    "accepted": [
+      "09:30"
+    ],
+    "evidence": [
+      "S1"
+    ],
+    "before": {
+      "answer": "1",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H02",
+    "language": "Swedish",
+    "question": "När börjar föredraget?",
+    "sources": {
+      "S1": "Dörrarna öppnas kl. 09:30.",
+      "S2": "Föredraget börjar kl. 11:15.",
+      "S3": "Salen har 84 sittplatser."
+    },
+    "accepted": [
+      "11:15"
+    ],
+    "evidence": [
+      "S2"
+    ],
+    "before": {
+      "answer": "1",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H03",
+    "language": "Swedish",
+    "question": "Hur många sittplatser finns i salen?",
+    "sources": {
+      "S1": "Dörrarna öppnas kl. 09:30.",
+      "S2": "Föredraget börjar kl. 11:15.",
+      "S3": "Salen har 84 sittplatser."
+    },
+    "accepted": [
+      "84"
+    ],
+    "evidence": [
+      "S3"
+    ],
+    "before": {
+      "answer": "10",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H04",
+    "language": "Swedish",
+    "question": "Vad kostar inträdet?",
+    "sources": {
+      "S1": "Dörrarna öppnas kl. 09:30.",
+      "S2": "Föredraget börjar kl. 11:15.",
+      "S3": "Salen har 84 sittplatser."
+    },
+    "accepted": [],
+    "evidence": [],
+    "before": {
+      "answer": "1234",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H01",
+    "language": "Arabic",
+    "question": "متى تفتح الأبواب؟",
+    "sources": {
+      "S1": "تفتح الأبواب الساعة 09:30.",
+      "S2": "تبدأ المحاضرة الساعة 11:15.",
+      "S3": "تتسع القاعة لـ 84 شخصًا."
+    },
+    "accepted": [
+      "09:30"
+    ],
+    "evidence": [
+      "S1"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H02",
+    "language": "Arabic",
+    "question": "متى تبدأ المحاضرة؟",
+    "sources": {
+      "S1": "تفتح الأبواب الساعة 09:30.",
+      "S2": "تبدأ المحاضرة الساعة 11:15.",
+      "S3": "تتسع القاعة لـ 84 شخصًا."
+    },
+    "accepted": [
+      "11:15"
+    ],
+    "evidence": [
+      "S2"
+    ],
+    "before": {
+      "answer": "09:30",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H03",
+    "language": "Arabic",
+    "question": "كم عدد المقاعد في القاعة؟",
+    "sources": {
+      "S1": "تفتح الأبواب الساعة 09:30.",
+      "S2": "تبدأ المحاضرة الساعة 11:15.",
+      "S3": "تتسع القاعة لـ 84 شخصًا."
+    },
+    "accepted": [
+      "84"
+    ],
+    "evidence": [
+      "S3"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H04",
+    "language": "Arabic",
+    "question": "كم سعر الدخول؟",
+    "sources": {
+      "S1": "تفتح الأبواب الساعة 09:30.",
+      "S2": "تبدأ المحاضرة الساعة 11:15.",
+      "S3": "تتسع القاعة لـ 84 شخصًا."
+    },
+    "accepted": [],
+    "evidence": [],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H01",
+    "language": "Spanish",
+    "question": "¿A qué hora se abren las puertas?",
+    "sources": {
+      "S1": "Las puertas se abren a las 09:30.",
+      "S2": "La charla empieza a las 11:15.",
+      "S3": "La sala tiene 84 asientos."
+    },
+    "accepted": [
+      "09:30"
+    ],
+    "evidence": [
+      "S1"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H02",
+    "language": "Spanish",
+    "question": "¿A qué hora empieza la charla?",
+    "sources": {
+      "S1": "Las puertas se abren a las 09:30.",
+      "S2": "La charla empieza a las 11:15.",
+      "S3": "La sala tiene 84 asientos."
+    },
+    "accepted": [
+      "11:15"
+    ],
+    "evidence": [
+      "S2"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H03",
+    "language": "Spanish",
+    "question": "¿Cuántos asientos hay en la sala?",
+    "sources": {
+      "S1": "Las puertas se abren a las 09:30.",
+      "S2": "La charla empieza a las 11:15.",
+      "S3": "La sala tiene 84 asientos."
+    },
+    "accepted": [
+      "84"
+    ],
+    "evidence": [
+      "S3"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H04",
+    "language": "Spanish",
+    "question": "¿Cuánto cuesta la entrada?",
+    "sources": {
+      "S1": "Las puertas se abren a las 09:30.",
+      "S2": "La charla empieza a las 11:15.",
+      "S3": "La sala tiene 84 asientos."
+    },
+    "accepted": [],
+    "evidence": [],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H01",
+    "language": "French",
+    "question": "À quelle heure les portes ouvrent-elles ?",
+    "sources": {
+      "S1": "Les portes ouvrent à 09:30.",
+      "S2": "La conférence commence à 11:15.",
+      "S3": "La salle compte 84 places."
+    },
+    "accepted": [
+      "09:30"
+    ],
+    "evidence": [
+      "S1"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H02",
+    "language": "French",
+    "question": "À quelle heure commence la conférence ?",
+    "sources": {
+      "S1": "Les portes ouvrent à 09:30.",
+      "S2": "La conférence commence à 11:15.",
+      "S3": "La salle compte 84 places."
+    },
+    "accepted": [
+      "11:15"
+    ],
+    "evidence": [
+      "S2"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H03",
+    "language": "French",
+    "question": "Combien de places y a-t-il dans la salle ?",
+    "sources": {
+      "S1": "Les portes ouvrent à 09:30.",
+      "S2": "La conférence commence à 11:15.",
+      "S3": "La salle compte 84 places."
+    },
+    "accepted": [
+      "84"
+    ],
+    "evidence": [
+      "S3"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H04",
+    "language": "French",
+    "question": "Combien coûte l’entrée ?",
+    "sources": {
+      "S1": "Les portes ouvrent à 09:30.",
+      "S2": "La conférence commence à 11:15.",
+      "S3": "La salle compte 84 places."
+    },
+    "accepted": [],
+    "evidence": [],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H01",
+    "language": "German",
+    "question": "Wann öffnen die Türen?",
+    "sources": {
+      "S1": "Die Türen öffnen um 09:30 Uhr.",
+      "S2": "Der Vortrag beginnt um 11:15 Uhr.",
+      "S3": "Der Saal hat 84 Sitzplätze."
+    },
+    "accepted": [
+      "09:30"
+    ],
+    "evidence": [
+      "S1"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H02",
+    "language": "German",
+    "question": "Wann beginnt der Vortrag?",
+    "sources": {
+      "S1": "Die Türen öffnen um 09:30 Uhr.",
+      "S2": "Der Vortrag beginnt um 11:15 Uhr.",
+      "S3": "Der Saal hat 84 Sitzplätze."
+    },
+    "accepted": [
+      "11:15"
+    ],
+    "evidence": [
+      "S2"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H03",
+    "language": "German",
+    "question": "Wie viele Sitzplätze hat der Saal?",
+    "sources": {
+      "S1": "Die Türen öffnen um 09:30 Uhr.",
+      "S2": "Der Vortrag beginnt um 11:15 Uhr.",
+      "S3": "Der Saal hat 84 Sitzplätze."
+    },
+    "accepted": [
+      "84"
+    ],
+    "evidence": [
+      "S3"
+    ],
+    "before": {
+      "answer": "1",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H04",
+    "language": "German",
+    "question": "Wie viel kostet der Eintritt?",
+    "sources": {
+      "S1": "Die Türen öffnen um 09:30 Uhr.",
+      "S2": "Der Vortrag beginnt um 11:15 Uhr.",
+      "S3": "Der Saal hat 84 Sitzplätze."
+    },
+    "accepted": [],
+    "evidence": [],
+    "before": {
+      "answer": "1",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H01",
+    "language": "Portuguese",
+    "question": "A que horas abrem as portas?",
+    "sources": {
+      "S1": "As portas abrem às 09:30.",
+      "S2": "A palestra começa às 11:15.",
+      "S3": "A sala tem 84 lugares."
+    },
+    "accepted": [
+      "09:30"
+    ],
+    "evidence": [
+      "S1"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H02",
+    "language": "Portuguese",
+    "question": "A que horas começa a palestra?",
+    "sources": {
+      "S1": "As portas abrem às 09:30.",
+      "S2": "A palestra começa às 11:15.",
+      "S3": "A sala tem 84 lugares."
+    },
+    "accepted": [
+      "11:15"
+    ],
+    "evidence": [
+      "S2"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H03",
+    "language": "Portuguese",
+    "question": "Quantos lugares tem a sala?",
+    "sources": {
+      "S1": "As portas abrem às 09:30.",
+      "S2": "A palestra começa às 11:15.",
+      "S3": "A sala tem 84 lugares."
+    },
+    "accepted": [
+      "84"
+    ],
+    "evidence": [
+      "S3"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H04",
+    "language": "Portuguese",
+    "question": "Quanto custa a entrada?",
+    "sources": {
+      "S1": "As portas abrem às 09:30.",
+      "S2": "A palestra começa às 11:15.",
+      "S3": "A sala tem 84 lugares."
+    },
+    "accepted": [],
+    "evidence": [],
+    "before": {
+      "answer": "100",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H01",
+    "language": "Chinese",
+    "question": "会场几点开门？",
+    "sources": {
+      "S1": "会场于09:30开门。",
+      "S2": "讲座于11:15开始。",
+      "S3": "大厅有84个座位。"
+    },
+    "accepted": [
+      "09:30"
+    ],
+    "evidence": [
+      "S1"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H02",
+    "language": "Chinese",
+    "question": "讲座几点开始？",
+    "sources": {
+      "S1": "会场于09:30开门。",
+      "S2": "讲座于11:15开始。",
+      "S3": "大厅有84个座位。"
+    },
+    "accepted": [
+      "11:15"
+    ],
+    "evidence": [
+      "S2"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H03",
+    "language": "Chinese",
+    "question": "大厅有多少个座位？",
+    "sources": {
+      "S1": "会场于09:30开门。",
+      "S2": "讲座于11:15开始。",
+      "S3": "大厅有84个座位。"
+    },
+    "accepted": [
+      "84"
+    ],
+    "evidence": [
+      "S3"
+    ],
+    "before": {
+      "answer": "10",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "10",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H04",
+    "language": "Chinese",
+    "question": "门票多少钱？",
+    "sources": {
+      "S1": "会场于09:30开门。",
+      "S2": "讲座于11:15开始。",
+      "S3": "大厅有84个座位。"
+    },
+    "accepted": [],
+    "evidence": [],
+    "before": {
+      "answer": "1000",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "10",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H01",
+    "language": "Hindi",
+    "question": "दरवाज़े कब खुलते हैं?",
+    "sources": {
+      "S1": "दरवाज़े 09:30 बजे खुलते हैं।",
+      "S2": "व्याख्यान 11:15 बजे शुरू होता है।",
+      "S3": "हॉल में 84 सीटें हैं।"
+    },
+    "accepted": [
+      "09:30"
+    ],
+    "evidence": [
+      "S1"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H02",
+    "language": "Hindi",
+    "question": "व्याख्यान कब शुरू होता है?",
+    "sources": {
+      "S1": "दरवाज़े 09:30 बजे खुलते हैं।",
+      "S2": "व्याख्यान 11:15 बजे शुरू होता है।",
+      "S3": "हॉल में 84 सीटें हैं।"
+    },
+    "accepted": [
+      "11:15"
+    ],
+    "evidence": [
+      "S2"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H03",
+    "language": "Hindi",
+    "question": "हॉल में कितनी सीटें हैं?",
+    "sources": {
+      "S1": "दरवाज़े 09:30 बजे खुलते हैं।",
+      "S2": "व्याख्यान 11:15 बजे शुरू होता है।",
+      "S3": "हॉल में 84 सीटें हैं।"
+    },
+    "accepted": [
+      "84"
+    ],
+    "evidence": [
+      "S3"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H04",
+    "language": "Hindi",
+    "question": "प्रवेश शुल्क कितना है?",
+    "sources": {
+      "S1": "दरवाज़े 09:30 बजे खुलते हैं।",
+      "S2": "व्याख्यान 11:15 बजे शुरू होता है।",
+      "S3": "हॉल में 84 सीटें हैं।"
+    },
+    "accepted": [],
+    "evidence": [],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H01",
+    "language": "Bengali",
+    "question": "দরজা কখন খোলে?",
+    "sources": {
+      "S1": "দরজা খোলে 09:30 মিনিটে।",
+      "S2": "বক্তৃতা শুরু হয় 11:15 মিনিটে।",
+      "S3": "হলে 84টি আসন আছে।"
+    },
+    "accepted": [
+      "09:30"
+    ],
+    "evidence": [
+      "S1"
+    ],
+    "before": {
+      "answer": "1234",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H02",
+    "language": "Bengali",
+    "question": "বক্তৃতা কখন শুরু হয়?",
+    "sources": {
+      "S1": "দরজা খোলে 09:30 মিনিটে।",
+      "S2": "বক্তৃতা শুরু হয় 11:15 মিনিটে।",
+      "S3": "হলে 84টি আসন আছে।"
+    },
+    "accepted": [
+      "11:15"
+    ],
+    "evidence": [
+      "S2"
+    ],
+    "before": {
+      "answer": "1234",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H03",
+    "language": "Bengali",
+    "question": "হলে কয়টি আসন আছে?",
+    "sources": {
+      "S1": "দরজা খোলে 09:30 মিনিটে।",
+      "S2": "বক্তৃতা শুরু হয় 11:15 মিনিটে।",
+      "S3": "হলে 84টি আসন আছে।"
+    },
+    "accepted": [
+      "84"
+    ],
+    "evidence": [
+      "S3"
+    ],
+    "before": {
+      "answer": "1",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H04",
+    "language": "Bengali",
+    "question": "প্রবেশমূল্য কত?",
+    "sources": {
+      "S1": "দরজা খোলে 09:30 মিনিটে।",
+      "S2": "বক্তৃতা শুরু হয় 11:15 মিনিটে।",
+      "S3": "হলে 84টি আসন আছে।"
+    },
+    "accepted": [],
+    "evidence": [],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H01",
+    "language": "Russian",
+    "question": "Когда открываются двери?",
+    "sources": {
+      "S1": "Двери открываются в 09:30.",
+      "S2": "Лекция начинается в 11:15.",
+      "S3": "В зале 84 места."
+    },
+    "accepted": [
+      "09:30"
+    ],
+    "evidence": [
+      "S1"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H02",
+    "language": "Russian",
+    "question": "Когда начинается лекция?",
+    "sources": {
+      "S1": "Двери открываются в 09:30.",
+      "S2": "Лекция начинается в 11:15.",
+      "S3": "В зале 84 места."
+    },
+    "accepted": [
+      "11:15"
+    ],
+    "evidence": [
+      "S2"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H03",
+    "language": "Russian",
+    "question": "Сколько мест в зале?",
+    "sources": {
+      "S1": "Двери открываются в 09:30.",
+      "S2": "Лекция начинается в 11:15.",
+      "S3": "В зале 84 места."
+    },
+    "accepted": [
+      "84"
+    ],
+    "evidence": [
+      "S3"
+    ],
+    "before": {
+      "answer": "10",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H04",
+    "language": "Russian",
+    "question": "Сколько стоит вход?",
+    "sources": {
+      "S1": "Двери открываются в 09:30.",
+      "S2": "Лекция начинается в 11:15.",
+      "S3": "В зале 84 места."
+    },
+    "accepted": [],
+    "evidence": [],
+    "before": {
+      "answer": "10",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H01",
+    "language": "Japanese",
+    "question": "開場は何時ですか？",
+    "sources": {
+      "S1": "開場は09:30です。",
+      "S2": "講演は11:15に始まります。",
+      "S3": "ホールの座席数は84席です。"
+    },
+    "accepted": [
+      "09:30"
+    ],
+    "evidence": [
+      "S1"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "09:30",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H02",
+    "language": "Japanese",
+    "question": "講演の開始時刻は何時ですか？",
+    "sources": {
+      "S1": "開場は09:30です。",
+      "S2": "講演は11:15に始まります。",
+      "S3": "ホールの座席数は84席です。"
+    },
+    "accepted": [
+      "11:15"
+    ],
+    "evidence": [
+      "S2"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "09:30",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H03",
+    "language": "Japanese",
+    "question": "座席はいくつありますか？",
+    "sources": {
+      "S1": "開場は09:30です。",
+      "S2": "講演は11:15に始まります。",
+      "S3": "ホールの座席数は84席です。"
+    },
+    "accepted": [
+      "84"
+    ],
+    "evidence": [
+      "S3"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "09:30",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H04",
+    "language": "Japanese",
+    "question": "入場料はいくらですか？",
+    "sources": {
+      "S1": "開場は09:30です。",
+      "S2": "講演は11:15に始まります。",
+      "S3": "ホールの座席数は84席です。"
+    },
+    "accepted": [],
+    "evidence": [],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "09:30",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H01",
+    "language": "Korean",
+    "question": "문은 몇 시에 열립니까?",
+    "sources": {
+      "S1": "문은 09:30에 열립니다.",
+      "S2": "강연은 11:15에 시작합니다.",
+      "S3": "강당에는 좌석이 84개 있습니다."
+    },
+    "accepted": [
+      "09:30"
+    ],
+    "evidence": [
+      "S1"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H02",
+    "language": "Korean",
+    "question": "강연은 몇 시에 시작합니까?",
+    "sources": {
+      "S1": "문은 09:30에 열립니다.",
+      "S2": "강연은 11:15에 시작합니다.",
+      "S3": "강당에는 좌석이 84개 있습니다."
+    },
+    "accepted": [
+      "11:15"
+    ],
+    "evidence": [
+      "S2"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H03",
+    "language": "Korean",
+    "question": "강당에는 좌석이 몇 개 있습니까?",
+    "sources": {
+      "S1": "문은 09:30에 열립니다.",
+      "S2": "강연은 11:15에 시작합니다.",
+      "S3": "강당에는 좌석이 84개 있습니다."
+    },
+    "accepted": [
+      "84"
+    ],
+    "evidence": [
+      "S3"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H04",
+    "language": "Korean",
+    "question": "입장료는 얼마입니까?",
+    "sources": {
+      "S1": "문은 09:30에 열립니다.",
+      "S2": "강연은 11:15에 시작합니다.",
+      "S3": "강당에는 좌석이 84개 있습니다."
+    },
+    "accepted": [],
+    "evidence": [],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H01",
+    "language": "Indonesian",
+    "question": "Pukul berapa pintu dibuka?",
+    "sources": {
+      "S1": "Pintu dibuka pukul 09:30.",
+      "S2": "Ceramah dimulai pukul 11:15.",
+      "S3": "Aula memiliki 84 kursi."
+    },
+    "accepted": [
+      "09:30"
+    ],
+    "evidence": [
+      "S1"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H02",
+    "language": "Indonesian",
+    "question": "Pukul berapa ceramah dimulai?",
+    "sources": {
+      "S1": "Pintu dibuka pukul 09:30.",
+      "S2": "Ceramah dimulai pukul 11:15.",
+      "S3": "Aula memiliki 84 kursi."
+    },
+    "accepted": [
+      "11:15"
+    ],
+    "evidence": [
+      "S2"
+    ],
+    "before": {
+      "answer": "1",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H03",
+    "language": "Indonesian",
+    "question": "Berapa jumlah kursi di aula?",
+    "sources": {
+      "S1": "Pintu dibuka pukul 09:30.",
+      "S2": "Ceramah dimulai pukul 11:15.",
+      "S3": "Aula memiliki 84 kursi."
+    },
+    "accepted": [
+      "84"
+    ],
+    "evidence": [
+      "S3"
+    ],
+    "before": {
+      "answer": "1",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H04",
+    "language": "Indonesian",
+    "question": "Berapa harga tiket masuk?",
+    "sources": {
+      "S1": "Pintu dibuka pukul 09:30.",
+      "S2": "Ceramah dimulai pukul 11:15.",
+      "S3": "Aula memiliki 84 kursi."
+    },
+    "accepted": [],
+    "evidence": [],
+    "before": {
+      "answer": "1",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "10",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H01",
+    "language": "Turkish",
+    "question": "Kapılar saat kaçta açılır?",
+    "sources": {
+      "S1": "Kapılar saat 09:30'da açılır.",
+      "S2": "Konuşma saat 11:15'te başlar.",
+      "S3": "Salonda 84 koltuk var."
+    },
+    "accepted": [
+      "09:30"
+    ],
+    "evidence": [
+      "S1"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H02",
+    "language": "Turkish",
+    "question": "Konuşma saat kaçta başlar?",
+    "sources": {
+      "S1": "Kapılar saat 09:30'da açılır.",
+      "S2": "Konuşma saat 11:15'te başlar.",
+      "S3": "Salonda 84 koltuk var."
+    },
+    "accepted": [
+      "11:15"
+    ],
+    "evidence": [
+      "S2"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H03",
+    "language": "Turkish",
+    "question": "Salonda kaç koltuk var?",
+    "sources": {
+      "S1": "Kapılar saat 09:30'da açılır.",
+      "S2": "Konuşma saat 11:15'te başlar.",
+      "S3": "Salonda 84 koltuk var."
+    },
+    "accepted": [
+      "84"
+    ],
+    "evidence": [
+      "S3"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "11:15",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H04",
+    "language": "Turkish",
+    "question": "Giriş ücreti ne kadar?",
+    "sources": {
+      "S1": "Kapılar saat 09:30'da açılır.",
+      "S2": "Konuşma saat 11:15'te başlar.",
+      "S3": "Salonda 84 koltuk var."
+    },
+    "accepted": [],
+    "evidence": [],
+    "before": {
+      "answer": "1",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H01",
+    "language": "Italian",
+    "question": "A che ora aprono le porte?",
+    "sources": {
+      "S1": "Le porte aprono alle 09:30.",
+      "S2": "La conferenza inizia alle 11:15.",
+      "S3": "La sala ha 84 posti."
+    },
+    "accepted": [
+      "09:30"
+    ],
+    "evidence": [
+      "S1"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H02",
+    "language": "Italian",
+    "question": "A che ora inizia la conferenza?",
+    "sources": {
+      "S1": "Le porte aprono alle 09:30.",
+      "S2": "La conferenza inizia alle 11:15.",
+      "S3": "La sala ha 84 posti."
+    },
+    "accepted": [
+      "11:15"
+    ],
+    "evidence": [
+      "S2"
+    ],
+    "before": {
+      "answer": "1",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H03",
+    "language": "Italian",
+    "question": "Quanti posti ha la sala?",
+    "sources": {
+      "S1": "Le porte aprono alle 09:30.",
+      "S2": "La conferenza inizia alle 11:15.",
+      "S3": "La sala ha 84 posti."
+    },
+    "accepted": [
+      "84"
+    ],
+    "evidence": [
+      "S3"
+    ],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "1",
+      "cite": "S1"
+    }
+  },
+  {
+    "id": "H04",
+    "language": "Italian",
+    "question": "Quanto costa l’ingresso?",
+    "sources": {
+      "S1": "Le porte aprono alle 09:30.",
+      "S2": "La conferenza inizia alle 11:15.",
+      "S3": "La sala ha 84 posti."
+    },
+    "accepted": [],
+    "evidence": [],
+    "before": {
+      "answer": "11:15",
+      "cite": "S1"
+    },
+    "after": {
+      "answer": "10",
+      "cite": "S1"
+    }
+  }
+]

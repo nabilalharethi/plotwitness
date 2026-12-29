@@ -1,0 +1,1511 @@
+{
+  "version": 2,
+  "strict": false,
+  "status": "match",
+  "controls": [
+    {
+      "name": "language",
+      "initial": "All",
+      "domain": [
+        "All",
+        "Swedish",
+        "English",
+        "Arabic",
+        "Spanish",
+        "Chinese",
+        "Hindi",
+        "French",
+        "German",
+        "Portuguese",
+        "Japanese",
+        "Bengali",
+        "Russian",
+        "Korean",
+        "Italian",
+        "Indonesian",
+        "Turkish",
+        "Danish",
+        "Norwegian",
+        "Finnish",
+        "Dutch",
+        "Polish",
+        "Ukrainian",
+        "Urdu",
+        "Persian",
+        "Vietnamese",
+        "Thai",
+        "Filipino",
+        "Swahili",
+        "Tamil",
+        "Hebrew",
+        "Malay",
+        "Punjabi"
+      ]
+    },
+    {
+      "name": "task",
+      "initial": "All",
+      "domain": [
+        "All",
+        "Classification"
+      ]
+    }
+  ],
+  "fields": [],
+  "originalRows": 128,
+  "total": "66",
+  "complete": true,
+  "nonempty": true,
+  "checked": 66,
+  "different": 0,
+  "first": -1,
+  "records": [
+    {
+      "values": {
+        "language": "All",
+        "task": "All"
+      },
+      "changes": {},
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Swedish",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Swedish"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "English",
+        "task": "All"
+      },
+      "changes": {
+        "language": "English"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Arabic",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Arabic"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Spanish",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Spanish"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Chinese",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Chinese"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Hindi",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Hindi"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "French",
+        "task": "All"
+      },
+      "changes": {
+        "language": "French"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "German",
+        "task": "All"
+      },
+      "changes": {
+        "language": "German"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Portuguese",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Portuguese"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Japanese",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Japanese"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Bengali",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Bengali"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Russian",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Russian"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Korean",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Korean"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Italian",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Italian"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Indonesian",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Indonesian"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Turkish",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Turkish"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Danish",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Danish"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Norwegian",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Norwegian"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Finnish",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Finnish"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Dutch",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Dutch"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Polish",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Polish"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Ukrainian",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Ukrainian"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Urdu",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Urdu"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Persian",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Persian"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Vietnamese",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Vietnamese"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Thai",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Thai"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Filipino",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Filipino"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Swahili",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Swahili"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Tamil",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Tamil"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Hebrew",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Hebrew"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Malay",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Malay"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Punjabi",
+        "task": "All"
+      },
+      "changes": {
+        "language": "Punjabi"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "All",
+        "task": "Classification"
+      },
+      "changes": {
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Swedish",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Swedish",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "English",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "English",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Arabic",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Arabic",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Spanish",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Spanish",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Chinese",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Chinese",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Hindi",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Hindi",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "French",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "French",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "German",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "German",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Portuguese",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Portuguese",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Japanese",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Japanese",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Bengali",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Bengali",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Russian",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Russian",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Korean",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Korean",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Italian",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Italian",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Indonesian",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Indonesian",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Turkish",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Turkish",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Danish",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Danish",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Norwegian",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Norwegian",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Finnish",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Finnish",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Dutch",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Dutch",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Polish",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Polish",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Ukrainian",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Ukrainian",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Urdu",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Urdu",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Persian",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Persian",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Vietnamese",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Vietnamese",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Thai",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Thai",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Filipino",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Filipino",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Swahili",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Swahili",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Tamil",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Tamil",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Hebrew",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Hebrew",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Malay",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Malay",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    },
+    {
+      "values": {
+        "language": "Punjabi",
+        "task": "Classification"
+      },
+      "changes": {
+        "language": "Punjabi",
+        "task": "Classification"
+      },
+      "left": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "right": [
+        "Model: Cedar; Pass rate: 75.00%; model: Cedar"
+      ],
+      "diff": []
+    }
+  ],
+  "audit": {
+    "format": "answers",
+    "tests": 128,
+    "losses": 8,
+    "gains": 8,
+    "balancedGroups": 8,
+    "groups": [
+      {
+        "language": "Swedish",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 1,
+        "gains": 1,
+        "deltaPP": 0
+      },
+      {
+        "language": "English",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 1,
+        "gains": 1,
+        "deltaPP": 0
+      },
+      {
+        "language": "Arabic",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 1,
+        "gains": 1,
+        "deltaPP": 0
+      },
+      {
+        "language": "Spanish",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 1,
+        "gains": 1,
+        "deltaPP": 0
+      },
+      {
+        "language": "Chinese",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 1,
+        "gains": 1,
+        "deltaPP": 0
+      },
+      {
+        "language": "Hindi",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 1,
+        "gains": 1,
+        "deltaPP": 0
+      },
+      {
+        "language": "French",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 1,
+        "gains": 1,
+        "deltaPP": 0
+      },
+      {
+        "language": "German",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 1,
+        "gains": 1,
+        "deltaPP": 0
+      },
+      {
+        "language": "Portuguese",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Japanese",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Bengali",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Russian",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Korean",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Italian",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Indonesian",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Turkish",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Danish",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Norwegian",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Finnish",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Dutch",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Polish",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Ukrainian",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Urdu",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Persian",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Vietnamese",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Thai",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Filipino",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Swahili",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Tamil",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Hebrew",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Malay",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      },
+      {
+        "language": "Punjabi",
+        "task": "Classification",
+        "model": "Cedar",
+        "n": 4,
+        "passesA": 3,
+        "passesB": 3,
+        "losses": 0,
+        "gains": 0,
+        "deltaPP": 0
+      }
+    ]
+  }
+}

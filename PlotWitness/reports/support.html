@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PlotWitness · Paired review</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#203750;--muted:#52677b;--stroke:#cfdae3;--blue:#245b88;--pale:#e2eef9;--loss:#a33f25;--gain:#007468;--sheet:#f4f7f9}
+body{margin:0;color:var(--ink);font:14px/1.45 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums;background:#e6ecf1}
+button,input,select{font:inherit;color:inherit;background:white;border:1px solid #b2c2d0;border-radius:3px;min-height:31px;padding:4px 10px}
+button{cursor:pointer}button:disabled{opacity:.45;cursor:default}
+button:hover:enabled{background:#edf5fc}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #3980b1;outline-offset:-2px}
+header,footer,.row,.toolbar,.scale,.brand,nav{display:flex;align-items:center;gap:12px}
+header{height:48px;padding:0 20px;justify-content:space-between;color:#fff;background:#244d73}
+.brand{font-size:16px;font-weight:650;gap:9px}
+header small{color:#d2e0ee;font-weight:400;border-left:1px solid #6084a6;margin-left:6px;padding-left:13px;font-size:13px}
+header button{color:white;background:#2c557b;border:1px solid #8da6bf;font-size:13px}header button:hover:enabled{background:#416c92}
+main{max-width:1640px;margin:auto;padding:17px 20px}
+h1,h2,h3,p{margin:0}h1{font-size:21px;font-weight:600;letter-spacing:-.3px}h2{font-size:15px;font-weight:630}h3{font-size:14px}
+small,.subtle{font-size:12px;color:var(--muted)}
+.row{justify-content:space-between;flex-wrap:wrap}
+.intro{margin:0 0 14px}
+.intro p{color:#486076;margin-top:3px;font-size:13px}
+.intro strong{font-size:13px;padding:4px 10px;border-left:3px solid var(--blue);background:#f8fbfe}
+.intro strong.loss{border-color:var(--loss);background:#fff5ee}
+.metricbar{display:grid;grid-template-columns:repeat(5,1fr);background:white;border:1px solid #bfcfdb;margin-bottom:14px}
+.metricbar div{padding:10px 16px;border-inline-end:1px solid var(--stroke);min-width:0}
+.metricbar div:last-child{border:0}.metricbar span{display:block;color:var(--muted);font-size:12.5px;overflow-wrap:anywhere}
+.metricbar b{font-size:23px;font-weight:590;display:block;letter-spacing:-.7px;line-height:1.55}
+section,aside{border:1px solid #bccbd8;background:white;min-width:0}
+.paneltop,.toolbar,footer{padding:10px 14px;background:var(--sheet);border-bottom:1px solid var(--stroke)}
+.workspace{display:grid;grid-template-columns:minmax(430px, .94fr) 1.65fr;gap:13px}
+.scroll{overflow:auto;max-height:394px;scrollbar-color:#b1bfcb #f4f6f9}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:13px;text-align:right}
+td,th{padding:7px 10px;border-bottom:1px solid #dfe6ec;white-space:nowrap;max-width:220px;overflow:hidden;text-overflow:ellipsis}
+th{font-weight:550;font-size:12px;background:#edf2f6;color:var(--muted);position:sticky;top:0;z-index:2}
+th:first-child,td:first-child{text-align:left}
+tbody tr:hover{background:#f0f7fd}tbody tr[aria-selected=true]{background:var(--pale);box-shadow:inset 3px 0 var(--blue)}
+tbody tr{cursor:pointer}
+td button{min-height:20px;padding:0 2px;background:none;border:0;text-align:left;overflow:hidden;text-overflow:ellipsis;width:100%;color:#184e7b;font-weight:550}
+#groups td:nth-child(2){width:34%}
+.diverge{height:14px;position:relative;background:linear-gradient(to right,transparent calc(50% - .5px),#849bb0 calc(50% - .5px),#849bb0 calc(50% + .5px),transparent calc(50% + .5px))}
+.diverge i{position:absolute;height:8px;top:3px;min-width:0}
+.diverge i:first-child{background:#c66a48;right:50%}.diverge i:last-child{background:#228b80;left:50%}
+.loss{color:var(--loss)}.gain{color:var(--gain)}
+.scale{justify-content:space-between;font-size:11.5px;gap:6px;padding:7px 12px;border-top:1px solid var(--stroke)}
+.scale i{font-style:normal}.toolbar{flex-wrap:wrap;gap:7px}
+.toolbar h2{margin-right:auto}.toolbar input{width:138px;font-size:13px}.toolbar select{font-size:13px}
+nav{border-top:1px solid var(--stroke);padding:7px 12px;gap:6px}
+nav span{margin-right:auto;color:var(--muted);font-size:12.5px}
+nav button,.paneltop button{font-size:12px;min-height:26px;padding:3px 9px}
+#cases td{height:32px;padding:5px 10px}
+#cases th,#cases td{text-align:left;max-width:155px}
+#cases td:last-child{font-weight:600}
+#groups th:nth-child(2){text-align:center}
+#inspect{padding:12px 14px;border-top:1px solid var(--stroke);background:#fbfdff}
+#inspect p{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:6px}
+#inspect h3{overflow-wrap:anywhere}
+#inspect p:empty{display:none}
+#inspect div{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:8px}
+#inspect span{overflow-wrap:anywhere}
+#context{overflow-wrap:anywhere;max-width:320px}
+details{margin-top:13px;background:#f8fafc;border:1px solid #c1cfdb;padding:10px 14px;font-size:13px}
+summary{cursor:pointer;font-weight:600}details p{max-width:105ch;margin-top:7px}
+footer{justify-content:space-between;padding:11px 1px;color:#4f6578;background:none;border:none;font-size:12px}
+#empty{padding:25px 14px}
+@media(max-width:1100px){.workspace{grid-template-columns:1fr}#groupScroll{max-height:267px}main{padding:12px}.metricbar b{font-size:20px}}
+@media(max-width:660px){header{padding:0 10px}header small{display:none}.metricbar{grid-template-columns:repeat(2,1fr)}.metricbar div{padding:6px 9px}.metricbar div:nth-child(3){grid-column:span 2;grid-row:2}.metricbar b{font-size:19px}.toolbar h2{width:100%}.toolbar input{flex:1;min-width:75px}nav{flex-wrap:wrap}footer{flex-wrap:wrap}.intro h1{font-size:18px;overflow-wrap:anywhere}.intro div{min-width:0}#inspect{font-size:13px}.scroll{max-height:330px}.scale{flex-wrap:wrap}}
+@media print{body{background:white}header button,nav,.toolbar input,.toolbar select,.paneltop button{display:none}.workspace{display:block}.scroll,#groupScroll{max-height:none}section{margin-top:12px}tr{break-inside:avoid}*{print-color-adjust:exact}}
+</style></head>
+<body>
+<header><div class="brand"><svg width="25" height="25" viewBox="0 0 25 25" fill="none" aria-hidden="true"><rect x="1" y="1" width="23" height="23" rx="3" stroke="#dbeaf6"/><path d="M5 18V7M5 18H20M8 14l4-5 4 3 4-7" stroke="#fff" stroke-width="1.7"/><circle cx="16" cy="12" r="2" fill="#6fe0cc"/></svg> PlotWitness <small>Paired review</small></div><button id="print">Print view</button></header>
+<main>
+<div class="row intro"><div><h1 id="title"></h1><p id="subtitle"></p></div><strong id="verdict"></strong></div>
+<div class="metricbar" id="metrics"></div>
+<div class="workspace">
+<aside>
+<div class="row paneltop"><h2>Language and task</h2><button id="sort">Sort by losses ↓</button></div>
+<div id="groupScroll" class="scroll"><table id="groups" aria-label="Select a language and task">
+<thead><tr><th>Group</th><th><span class="loss">Lost</span> · <span class="gain">Gained</span></th><th>Δ pp</th><th>p <sub>Holm</sub></th></tr></thead><tbody></tbody></table></div>
+<div class="scale"><i id="scale"></i><span>Counts from the centre</span><i>Overall p is unadjusted</i></div>
+</aside>
+<section>
+<div class="toolbar"><h2>Case review</h2><select id="mode" aria-label="Outcome"><option value="loss">Lost correct</option><option value="gain">Gained correct</option><option value="neither">Both wrong</option><option value="both">Both correct</option><option value="any">All outcomes</option></select><input id="find" aria-label="Find cases" placeholder="Search ID or text"><button id="reset">Reset</button></div>
+<div class="scroll" id="caseScroll"><table id="cases" aria-label="Matched items"><thead><tr><th>ID</th><th>Language</th><th>Expected</th><th id="aLabel"></th><th id="bLabel"></th><th>Outcome</th></tr></thead><tbody></tbody></table><p id="empty" hidden>No matching cases. Try another outcome or reset filters.</p></div>
+<nav><span id="status" role="status"></span><button id="related">Same ID across languages</button><button id="prev">Previous</button><button id="next">Next</button></nav>
+<div id="inspect" aria-live="polite"></div>
+</section>
+</div>
+<details id="method"><summary>How to read this comparison</summary>
+<p>A loss is a previously correct answer that became incorrect. A gain is the reverse. The change in percentage points is 100 × (gains − losses) divided by the number of cases. The headline values always cover the entire comparison. Selecting a group filters the case review.</p>
+<p>The exact, two-sided test swaps model labels together within each source block. Its interpretation assumes that separate blocks can be swapped independently under the null. The overall p-value is unadjusted. Group values use Holm adjustment across every language and task combination, including groups hidden by filtering. A large p-value does not establish equivalence.</p>
+<p id="policy"></p><div id="failures"></div>
+</details>
+<details id="credits" hidden><summary>Data credits and licence</summary><p id="notice" style="white-space:pre-line;overflow-wrap:anywhere"></p></details>
+<footer><span>PlotWitness 1.0 · Local report · Contains case data</span><span id="foot"></span></footer>
+</main>
+<script id="data" type="application/json">{"schema":"plotwitness/1.0","names":["Current (synthetic)","Proposed (synthetic)"],"overall":{"n":24,"blocks":8,"informative":4,"a":17,"b":19,"gains":5,"losses":3,"both":14,"neither":2,"delta_pp":8.333333333333334,"p":0.875},"slices":[{"language":"Arabic","task":"Routing","n":8,"blocks":8,"informative":2,"a":6,"b":8,"gains":2,"losses":0,"both":6,"neither":0,"delta_pp":25.0,"p":0.5,"p_holm":1.0},{"language":"English","task":"Routing","n":8,"blocks":8,"informative":2,"a":5,"b":7,"gains":2,"losses":0,"both":5,"neither":1,"delta_pp":25.0,"p":0.5,"p_holm":1.0},{"language":"Swedish","task":"Routing","n":8,"blocks":8,"informative":4,"a":6,"b":4,"gains":1,"losses":3,"both":3,"neither":1,"delta_pp":-25.0,"p":0.625,"p_holm":1.0}],"policy":{"max_losses":null,"max_drop_pp":null,"max_slice_drop_pp":5,"min_slice_size":1},"failures":[{"rule":"max_slice_drop_pp","language":"Swedish","task":"Routing","actual":25.0}],"passed":false,"test":"exact two-sided block sign permutation","adjustment":"Holm across all language-task pairs","notice":"","rows":[["T01","English","Routing","delivery","delivery","delivery","both","Track my parcel"],["T01","Swedish","Routing","delivery","delivery","access","loss","Spåra mitt paket"],["T01","Arabic","Routing","delivery","delivery","delivery","both","تتبع طرد"],["T02","English","Routing","billing","billing","billing","both","Payment by card"],["T02","Swedish","Routing","billing","billing","billing","both","Betalning med kort"],["T02","Arabic","Routing","billing","billing","billing","both","دفع فاتورة"],["T03","English","Routing","access","access","access","both","Reset my password"],["T03","Swedish","Routing","access","access","access","both","Byt lösenord"],["T03","Arabic","Routing","access","access","access","both","كلمة مرور"],["T04","English","Routing","delivery","access","delivery","gain","Delayed delivery"],["T04","Swedish","Routing","delivery","delivery","access","loss","Försenad leverans"],["T04","Arabic","Routing","delivery","delivery","delivery","both","تأخر شحن طلبي"],["T05","English","Routing","billing","delivery","delivery","neither","I was charged for an order"],["T05","Swedish","Routing","billing","delivery","delivery","neither","Återbetalning för en order"],["T05","Arabic","Routing","billing","access","billing","gain","استرجاع المبلغ"],["T06","English","Routing","access","access","access","both","Account is locked"],["T06","Swedish","Routing","access","access","access","both","Låst konto"],["T06","Arabic","Routing","access","access","access","both","حساب مغلق"],["T07","English","Routing","delivery","delivery","delivery","both","Change shipping address"],["T07","Swedish","Routing","delivery","delivery","access","loss","Byt leveransadress för paket"],["T07","Arabic","Routing","delivery","delivery","delivery","both","تغيير عنوان الشحن"],["T08","English","Routing","billing","access","billing","gain","Request a refund"],["T08","Swedish","Routing","billing","access","billing","gain","Begär återbetalning"],["T08","Arabic","Routing","billing","access","billing","gain","أريد استرجاع المبلغ"]]}</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const d=JSON.parse($('data').textContent), o=d.overall, labels=d.names;
+const add=(root,tag,text='',cls='')=>{let node=document.createElement(tag);node.textContent=text;node.className=cls;root.append(node);return node};
+const count=x=>x.toLocaleString('en-US'), pct=(x,n)=>(100*x/n).toFixed(2)+'%', delta=x=>(x>0?'+':'')+x.toFixed(2), prob=x=>x<.0001?'<.0001':x.toFixed(4);
+const titles={loss:'Lost',gain:'Gained',both:'Both right',neither:'Both wrong'};
+const groupName=s=>s===o?'All cases':s.language+' / '+s.task;
+const rules={max_losses:'Lost answers',max_drop_pp:'Overall drop in pp',max_slice_drop_pp:'Group drop in pp'};
+const checks=Object.keys(rules).filter(k=>d.policy[k]!==null);
+if(d.notice){$('credits').hidden=false;$('notice').textContent=d.notice}
+if(!d.rows.some(r=>r[7]))$('find').placeholder='Search ID';
+$('title').textContent=labels.join('  →  ');
+$('subtitle').textContent=count(o.n)+' matched cases  ·  '+count(o.blocks)+' source blocks  ·  '+count(d.slices.length)+' groups';
+$('verdict').textContent=!checks.length?'Exploratory comparison':d.passed?'Within limits':d.failures.length+' limit'+(d.failures.length===1?'':'s')+' exceeded';
+if(!d.passed){$('verdict').className='loss';$('method').open=true}
+$('policy').textContent=checks.length?checks.map(k=>rules[k]+' ≤ '+d.policy[k]).join(' · ')+(checks.includes('max_slice_drop_pp')?' · Minimum group size '+d.policy.min_slice_size:''):'No pass or fail thresholds were applied.';
+for(const f of d.failures) add($('failures'),'p',(f.language?groupName(f)+' · ':'')+rules[f.rule]+' exceeded the limit ('+Number(f.actual.toFixed(3))+' > '+d.policy[f.rule]+').','loss');
+$('foot').textContent=count(o.informative)+' blocks with a nonzero change';
+$('aLabel').textContent=labels[0];$('bLabel').textContent=labels[1];
+for(const [title,value,sub,cls] of [[labels[0],pct(o.a,o.n),count(o.a)+' correct'],[labels[1],pct(o.b,o.n),count(o.b)+' correct'],['Accuracy change',delta(o.delta_pp)+' pp','Overall p '+prob(o.p),o.delta_pp>0?'gain':o.delta_pp<0?'loss':''],['Lost correct',count(o.losses),'Right → wrong','loss'],['Gained correct',count(o.gains),'Wrong → right','gain']]){
+ const m=add($('metrics'),'div');add(m,'span',title);add(m,'b',value,cls);add(m,'small',sub)
+}
+const limit=10, manyTasks=new Set(d.slices.map(s=>s.task)).size>1;
+let chosen=o, page=0, selected=null, sort=false, exact=null, matches=[];
+const scale=Math.max(1,...d.slices.map(s=>Math.max(s.losses,s.gains)));
+$('scale').textContent='Groups ±'+count(scale);
+function groups(){
+ const tbody=$('groups').tBodies[0];tbody.replaceChildren();
+ const ordered=d.slices.slice();if(sort)ordered.sort((a,b)=>b.losses-a.losses);
+ for(const s of [o,...ordered]){
+  const row=add(tbody,'tr');row.setAttribute('aria-selected',chosen===s);
+  const title=s===o?'All cases':manyTasks?groupName(s):s.language;
+  const btn=add(add(row,'td'),'button',title);btn.title=groupName(s)+' · '+count(s.n)+' cases';
+  const plot=add(row,'td');plot.title=s.losses+' lost, '+s.gains+' gained';plot.setAttribute('aria-label',plot.title);
+  if(s===o)plot.style.textAlign='center',plot.textContent=count(o.losses)+' / '+count(o.gains);
+  else {const bar=add(plot,'div','','diverge');for(const key of ['losses','gains'])add(bar,'i').style.width=s[key]/scale*50+'%'}
+  add(row,'td',delta(s.delta_pp),s.delta_pp>0?'gain':s.delta_pp<0?'loss':'');
+  add(row,'td',prob(s.p_holm??s.p)).title='Raw p = '+s.p.toPrecision(5)+' · '+s.blocks+' blocks';
+  row.onclick=()=>{chosen=s;exact=null;$('find').value='';for(const tr of tbody.rows)tr.setAttribute('aria-selected',tr===row);filter()}
+ }
+}
+function inspect(r){
+ selected=r;const target=$('inspect');target.replaceChildren();target.hidden=!r;$('related').disabled=!r;
+ if(!r)return;
+ add(target,'h3',r[0]+' · '+r[1]+' / '+r[2]+' · '+titles[r[6]],r[6]);
+ const parts=r[7].split('\n\n');const first=parts.shift();
+ const values=add(target,'div');
+ for(const [k,v] of [['Expected',r[3]],[labels[0],r[4]],[labels[1],r[5]]]){
+  const item=add(values,'span');add(item,'small',k+'   ');add(item,'b',v||'Abstained').dir='auto'
+ }
+ for(const line of first.split('\n'))add(target,'p',line).dir='auto';
+ if(parts.length){const more=add(target,'details');add(more,'summary','More context');add(more,'p',parts.join('\n\n')).dir='auto'}
+}
+function show(){
+ const tbody=$('cases').tBodies[0];tbody.replaceChildren();$('caseScroll').scrollTop=0;
+ const start=page*limit, items=matches.slice(start,start+limit);
+ $('prev').disabled=!page;$('next').disabled=start+limit>=matches.length;
+ $('status').textContent=(exact===null?groupName(chosen):'ID '+exact.id)+' · '+(items.length?count(start+1)+'–'+count(start+items.length)+' of ':'')+count(matches.length);
+ $('empty').hidden=!!items.length;
+ for(const r of items){
+  const tr=add(tbody,'tr');const button=add(add(tr,'td'),'button',r[0]);button.title=r[0];
+  for(const key of [1,3,4,5]){const cell=add(tr,'td',r[key]||'—');cell.title=cell.textContent;cell.dir='auto'}
+  add(tr,'td',titles[r[6]],r[6]);tr.onclick=()=>{for(const t of tbody.rows)t.setAttribute('aria-selected',t===tr);inspect(r)}
+ }
+ if(items.length)tbody.rows[0].click();else inspect(null)
+}
+function filter(){
+ page=0;const mode=$('mode').value,q=$('find').value.toLowerCase().trim();
+ matches=d.rows.filter(r=>(chosen===o||(r[1]===chosen.language&&r[2]===chosen.task))&&(!exact||(r[0]===exact.id&&r[2]===exact.task))&&(mode==='any'||mode===r[6])&&(!q||r[0].toLowerCase().includes(q)||r[7].toLowerCase().includes(q)));
+ show()
+}
+$('related').onclick=()=>{exact={id:selected[0],task:selected[2]};chosen=o;$('find').value='';$('mode').value='any';groups();filter()};
+$('find').oninput=()=>{exact=null;filter()};$('mode').onchange=filter;
+$('sort').onclick=()=>{sort=!sort;$('sort').textContent=sort?'Sort by name':'Sort by losses ↓';groups()};
+$('next').onclick=()=>{page++;show()};$('prev').onclick=()=>{page--;show()};
+$('reset').onclick=()=>{chosen=o;exact=null;sort=false;$('sort').textContent='Sort by losses ↓';$('find').value='';$('mode').value=o.losses?'loss':'any';groups();filter()};
+$('print').onclick=()=>window.print();$('reset').click()
+</script></body></html>

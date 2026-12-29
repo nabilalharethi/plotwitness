@@ -1,0 +1,4 @@
+392d940982f6738e1a07ef93a2ad9d260aee7f630b8c604868df2513f8ca689a  PlotWitness-1.0.0-Evidence.html
+c0826618c77254727fc8bcbc42b427857014d10dc9b33a8a5fece3ffbc89eebb  PlotWitness-1.0.0-Offline.html
+f3fe99069eaa4d2c5fcb48682e9eeaafa162579aa2788d44003ee6448f920456  PlotWitness-1.0.0-Same-Score.html
+fe1f3f090c8ff3ed6007a39dab4c1a116d6ba5cf4741660f884814e06eba2878  PlotWitness-Answer-Order-Study.pdf

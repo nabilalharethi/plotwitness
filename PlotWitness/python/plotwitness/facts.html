@@ -1,0 +1,1467 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';form-action 'none'"
+    />
+    <title>PlotWitness · Evidence review</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: #1c3548;
+        background: #edf1f4;
+        font:
+          14px/1.45 'Segoe UI',
+          system-ui,
+          sans-serif;
+        --line: #c9d4db;
+        --nav: #193955;
+        --blue: #165c93;
+        --teal: #08685e;
+        --amber: #92520b;
+      }
+      button,
+      select {
+        font: inherit;
+        color: inherit;
+        border: 1px solid #afbec8;
+        border-radius: 4px;
+        padding: 5px 11px;
+        background: linear-gradient(white, #f3f6f9);
+        cursor: pointer;
+      }
+      button:hover,
+      select:hover {
+        border-color: var(--blue);
+        background: #e8f3fc;
+      }
+      button:focus-visible,
+      select:focus-visible,
+      a:focus-visible {
+        outline: 3px solid #389cd7;
+        outline-offset: 1px;
+      }
+      button:disabled {
+        opacity: 0.55;
+        cursor: default;
+      }
+      button.active,
+      .primary,
+      .primary:hover {
+        color: white;
+        background: #165c93;
+        border-color: #144c77;
+      }
+      header,
+      nav,
+      .row,
+      .bar,
+      .controls,
+      .tagline {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        flex-wrap: wrap;
+      }
+      header {
+        background: var(--nav);
+        color: white;
+        padding: 10px 20px;
+        font-size: 15px;
+      }
+      header strong {
+        letter-spacing: 0.1px;
+      }
+      header .app {
+        color: #bbdaea;
+        border-left: 1px solid #7790a3;
+        padding-left: 13px;
+        margin-left: 4px;
+      }
+      .grow {
+        flex: 1;
+      }
+      header button {
+        background: #264762;
+        border-color: #557389;
+      }
+      header button:hover {
+        background: #356282;
+      }
+      .brand {
+        display: inline-flex;
+        align-items: flex-end;
+        gap: 3px;
+        height: 20px;
+      }
+      .brand i {
+        height: 11px;
+        width: 5px;
+        background: #a0e2d5;
+      }
+      .brand i + i {
+        height: 19px;
+      }
+      .brand i + i + i {
+        height: 15px;
+      }
+      nav {
+        background: #fff;
+        border-bottom: 1px solid var(--line);
+        padding: 0 20px;
+        gap: 17px;
+      }
+      nav button {
+        padding: 10px 2px;
+        background: white;
+        border: 0;
+        border-bottom: 3px solid transparent;
+        border-radius: 0;
+        color: #466076;
+        font-weight: 600;
+      }
+      nav button[aria-selected='true'] {
+        border-bottom-color: var(--blue);
+        color: var(--blue);
+      }
+      .subtle,
+      small {
+        font-size: 12px;
+        color: #516b7e;
+      }
+      .wrap {
+        max-width: 1430px;
+        margin: auto;
+        padding: 17px 22px 26px;
+      }
+      .bar {
+        margin-bottom: 13px;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+      h1 {
+        font-size: 21px;
+        letter-spacing: -0.4px;
+      }
+      h2 {
+        font-size: 16px;
+      }
+      h3 {
+        font-size: 13px;
+      }
+      p + p {
+        margin-top: 9px;
+      }
+      .note {
+        font-size: 13px;
+        color: #526b7e;
+      }
+      .panel,
+      .metrics {
+        background: white;
+        border: 1px solid var(--line);
+        border-radius: 5px;
+        overflow: hidden;
+      }
+      .metrics {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        margin-bottom: 14px;
+      }
+      .metric {
+        border-left: 1px solid var(--line);
+        padding: 11px 16px;
+      }
+      .metric:first-child {
+        border: 0;
+      }
+      .metric b {
+        font-size: 24px;
+        line-height: 1.35;
+        display: block;
+        font-weight: 600;
+        font-variant-numeric: tabular-nums;
+      }
+      .metric b span {
+        font-size: 15px;
+        color: #658095;
+      }
+      .metric small {
+        display: block;
+      }
+      .cols {
+        display: grid;
+        grid-template-columns: minmax(430px, 1.14fr) minmax(365px, 1fr);
+        gap: 14px;
+        align-items: start;
+      }
+      .tagline {
+        background: #f7f9fb;
+        padding: 9px 13px;
+        border-bottom: 1px solid var(--line);
+      }
+      .tagline select {
+        font-size: 13px;
+        max-width: 185px;
+      }
+      .scroll {
+        overflow: auto;
+        max-height: 535px;
+        min-height: 110px;
+      }
+      table {
+        border-collapse: separate;
+        border-spacing: 0;
+        font-size: 13px;
+        width: 100%;
+        text-align: left;
+      }
+      th,
+      td {
+        font-variant-numeric: tabular-nums;
+        padding: 3px 9px;
+        border-bottom: 1px solid #e1e8ed;
+      }
+      thead th {
+        background: #f4f7fa;
+        color: #506879;
+        font-size: 12px;
+        position: sticky;
+        top: 0;
+        padding: 7px 9px;
+        z-index: 2;
+      }
+      tbody th {
+        font-weight: 500;
+        min-width: 100px;
+        border-right: 1px solid #e1e8ed;
+        position: sticky;
+        left: 0;
+        background: #fff;
+      }
+      tr:last-child td,
+      tr:last-child th {
+        border-bottom: 0;
+      }
+      td,
+      thead th:not(:first-child) {
+        text-align: center;
+      }
+      .selected th,
+      .selected td {
+        background: #eaf3fb;
+      }
+      .pair {
+        display: flex;
+        align-items: center;
+        gap: 2px;
+        justify-content: center;
+        border: 1px solid transparent;
+        background: transparent;
+        padding: 2px 3px;
+        margin: auto;
+        width: 100%;
+        min-width: 56px;
+      }
+      .pair[aria-pressed='true'] {
+        border-color: #144f7e;
+        box-shadow: 0 0 0 1px #144f7e;
+      }
+      .symbol {
+        display: inline-block;
+        font:
+          bold 12px/20px ui-monospace,
+          monospace;
+        text-align: center;
+        min-width: 24px;
+        border-radius: 2px;
+      }
+      .supported,
+      .abstained {
+        background: #c9eee4;
+        color: #065c4e;
+      }
+      .citation {
+        background: #f8dfaf;
+        color: #7f4706;
+      }
+      .mismatch {
+        background: #f5d6d5;
+        color: #8c2f35;
+      }
+      .unanswerable {
+        background: #ddd8f4;
+        color: #503b85;
+      }
+      .missed {
+        background: #dde7f0;
+        color: #335675;
+      }
+      .legend {
+        display: flex;
+        gap: 8px 12px;
+        flex-wrap: wrap;
+        border-top: 1px solid var(--line);
+        padding: 11px 12px;
+        font-size: 12px;
+      }
+      .legend .symbol {
+        margin-right: 4px;
+        min-width: 19px;
+      }
+      .inside {
+        padding: 16px 17px;
+      }
+      .eyebrow {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-weight: 650;
+        color: #5d7180;
+        margin-bottom: 5px;
+      }
+      .question {
+        font-size: 18px;
+        font-weight: 600;
+        margin-bottom: 9px;
+        overflow-wrap: anywhere;
+      }
+      .source {
+        display: flex;
+        gap: 11px;
+        align-items: baseline;
+        padding: 10px 9px;
+        border: 1px solid #dfe6eb;
+        margin-bottom: 5px;
+        border-radius: 4px;
+      }
+      .source.good {
+        background: #edf9f5;
+        border-color: #8ec9b8;
+      }
+      .source.bad {
+        background: #fff8ea;
+        border-color: #e4bf81;
+      }
+      .source b,
+      .id {
+        font:
+          600 13px ui-monospace,
+          monospace;
+        color: #305574;
+      }
+      .source span {
+        flex: 1;
+        overflow-wrap: anywhere;
+      }
+      .source small {
+        font-weight: 600;
+      }
+      .source.good small {
+        color: var(--teal);
+      }
+      .source.bad small {
+        color: var(--amber);
+      }
+      .key {
+        margin: 13px 0 15px;
+        font-size: 13px;
+      }
+      .runs {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin-bottom: 17px;
+      }
+      .version {
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        padding: 12px;
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+      .version b {
+        display: block;
+        font-size: 20px;
+        margin: 6px 0;
+      }
+      .version .label {
+        display: inline-block;
+        font-size: 12px;
+        padding: 3px 7px;
+        font-weight: 600;
+        border-radius: 3px;
+      }
+      .callout {
+        border-left: 3px solid #3773a0;
+        background: #f1f6fa;
+        font-size: 13px;
+        padding: 10px 12px;
+        margin: 12px 0 0;
+      }
+      .foot {
+        padding: 10px 0;
+      }
+      .error {
+        color: #8f2424;
+        background: #fff3f1;
+      }
+      .article {
+        max-width: 850px;
+        margin: 0 auto;
+        padding: 24px 30px;
+      }
+      .article h2 {
+        margin: 20px 0 7px;
+      }
+      .article p {
+        max-width: 77ch;
+      }
+      .article .row {
+        margin-top: 15px;
+      }
+      .article li {
+        margin: 6px 0;
+      }
+      .article pre {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        background: #f4f7fa;
+        padding: 14px;
+        font-size: 13px;
+      }
+      .task {
+        font-size: 18px;
+        padding: 13px 0;
+      }
+      .article table {
+        border: 1px solid var(--line);
+        font-size: 15px;
+      }
+      .article td,
+      .article th {
+        padding: 9px;
+        text-align: left;
+      }
+      .article .metric {
+        padding: 12px 0;
+      }
+      .article .reference {
+        padding: 11px;
+        border: 1px solid var(--line);
+        margin: 7px 0;
+      }
+      .reference mark {
+        background: #e3edf8;
+        color: #183852;
+        padding: 2px;
+      }
+      .choice[aria-pressed='true'] {
+        background: #e3f0fa;
+        border-color: #145c94;
+        box-shadow: 0 0 0 1px #145c94;
+      }
+      .flag {
+        margin-left: auto;
+        font-size: 11px;
+        color: #566d7c;
+      }
+      .article .note {
+        margin: 12px 0;
+      }
+      #error:not(:empty) {
+        padding: 9px 21px;
+      }
+      .hidden,
+      [hidden] {
+        display: none !important;
+      }
+      .article select {
+        max-width: 100%;
+      }
+      #detail {
+        overflow-wrap: anywhere;
+      }
+      #moves {
+        white-space: nowrap;
+      }
+      button {
+        touch-action: manipulation;
+      }
+      .wide {
+        overflow: auto;
+      }
+      .none {
+        padding: 34px 14px;
+        text-align: center;
+        color: #5a7184;
+      }
+      @media (max-width: 900px) {
+        .wrap {
+          padding: 14px 12px;
+        }
+        .cols {
+          grid-template-columns: 1fr;
+        }
+        .metrics {
+          grid-template-columns: 1fr 1fr;
+        }
+        .metric {
+          border-bottom: 1px solid var(--line);
+          padding: 8px 12px;
+        }
+        .metric b {
+          font-size: 20px;
+        }
+        .scroll {
+          max-height: 310px;
+        }
+        nav {
+          gap: 12px;
+          padding: 0 12px;
+          font-size: 13px;
+        }
+        .article {
+          padding: 17px;
+        }
+        .bar button {
+          font-size: 13px;
+        }
+        header {
+          padding: 10px 12px;
+        }
+        .bar .grow {
+          display: none;
+        }
+        .bar > div:first-child {
+          width: 100%;
+        }
+        nav .subtle {
+          display: none;
+        }
+        header .app {
+          font-size: 13px;
+        }
+        th,
+        td {
+          padding: 3px 5px;
+        }
+      }
+      @media (max-width: 490px) {
+        .article .runs {
+          grid-template-columns: 1fr;
+        }
+        nav {
+          gap: 9px;
+        }
+        nav button {
+          font-size: 12px;
+        }
+        .source {
+          flex-wrap: wrap;
+        }
+        .source span {
+          min-width: 65%;
+        }
+        .tagline {
+          gap: 6px;
+        }
+        .metric small {
+          font-size: 11px;
+        }
+        .article td,
+        .article th {
+          padding: 5px;
+        }
+        .inside {
+          padding: 14px;
+        }
+        .version {
+          padding: 9px;
+        }
+        .metric {
+          padding: 8px;
+        }
+        .pair {
+          min-width: 51px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <span class="brand"><i></i><i></i><i></i></span
+      ><strong>PlotWitness</strong><span class="app">Evidence review</span
+      ><span class="grow"></span><button id="close" hidden>Close</button>
+    </header>
+    <nav aria-label="Workspace">
+      <button id="audit" aria-selected="true">Model comparison</button
+      ><button id="study" aria-selected="false">Reviewer study</button
+      ><button id="guide" aria-selected="false">How to use</button
+      ><span class="grow"></span
+      ><span class="subtle">Local session · 1.0.0</span>
+    </nav>
+    <div class="error" id="error" role="alert"></div>
+    <main class="wrap">
+      <section id="model">
+        <div class="bar">
+          <div>
+            <h1 id="title"></h1>
+            <p id="subtitle" class="note"></p>
+          </div>
+          <div class="grow"></div>
+          <input hidden type="file" id="pick" accept=".json" /><button
+            id="open"
+          >
+            Open JSON…</button
+          ><button id="reset">Reset</button
+          ><button class="primary" id="save">Export review</button>
+        </div>
+        <div class="metrics" id="metrics"></div>
+        <div class="cols">
+          <section class="panel">
+            <div class="tagline">
+              <h2>Case matrix</h2>
+              <span class="grow"></span
+              ><select id="filter" aria-label="Filter by outcome"></select
+              ><span id="count" class="subtle"></span>
+            </div>
+            <div class="scroll" id="matrix"></div>
+            <div class="legend" id="legend"></div>
+          </section>
+          <section class="panel">
+            <div class="tagline">
+              <h2 id="selectedId">Case</h2>
+              <span class="grow"></span>
+              <div id="moves">
+                <button id="prev" aria-label="Previous case">←</button>
+                <button id="next" aria-label="Next case">→</button>
+              </div>
+            </div>
+            <div id="detail"></div>
+          </section>
+        </div>
+        <div id="foot" class="note foot"></div>
+      </section>
+      <section id="trial" hidden class="panel article"></section>
+      <section id="manual" hidden class="panel article">
+        <h1>Review a model’s source citations</h1>
+        <p class="note">
+          This workspace compares two sets of structured responses using your
+          answer key. Processing happens inside this page.
+        </p>
+        <h2>1. Read one pair</h2>
+        <p>
+          The left symbol represents the earlier run and the right symbol
+          represents the candidate. A green check requires both the expected
+          answer and an accepted source ID. A correct answer with a bad citation
+          is marked C. Select a case to compare the cited sentence with the
+          expected one.
+        </p>
+        <h2>2. Bring your own examples</h2>
+        <p>
+          Create a UTF-8 JSON array with one row per language and ID. Supply
+          valid answer strings in <b>accepted</b> and acceptable source IDs in
+          <b>evidence</b>. Use two empty arrays when the question cannot be
+          answered. All listed sources must support every listed answer. For an
+          abstention return UNKNOWN with NONE. The app compares trimmed,
+          Unicode-normalized strings with exact case. No external judge is
+          called.
+        </p>
+        <pre id="sample"></pre>
+        <button id="template">Save sample JSON</button>
+        <h2>3. Inspect changes</h2>
+        <p>
+          Choose “New failures” to isolate lost passes. An answer to a question
+          with no keyed evidence is flagged as unsupported. A wrong value on an
+          answerable question is counted separately. These flags depend on the
+          answer key and cannot establish the truth of an arbitrary sentence.
+          Keyed evidence must be verified by a person.
+        </p>
+        <h2>4. Record your decision</h2>
+        <p>
+          Mark a case for follow-up or confirm the automatic assessment.
+          Decisions never change the computed score. Export before closing or
+          opening another file. Review exports include the original source text,
+          model responses and reviewer decisions. Keep files containing
+          sensitive data private.
+        </p>
+        <h2>5. Automate the check</h2>
+        <pre>
+plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
+        >
+        <p>
+          Requires the installed Python package. Exit values are 0 within
+          limits, 1 for a limit breach and 2 for invalid input. The reviewer
+          study uses a separate set of eight synthetic tasks in English. It
+          never uses your imported text.
+        </p>
+      </section>
+    </main>
+    <script type="application/json" id="data">
+      %%FACTS%%
+    </script>
+    <script>
+      'use strict'
+      const $ = (id) => document.getElementById(id)
+      function put(p, t, x = '', c = '') {
+        let e = document.createElement(t)
+        e.textContent = x
+        if (c) e.className = c
+        p.append(e)
+        return e
+      }
+      function btn(p, x, fn, c = '') {
+        const e = put(p, 'button', x, c)
+        e.onclick = fn
+        return e
+      }
+      function download(name, x) {
+        let href = URL.createObjectURL(
+          new Blob([JSON.stringify(x, null, 2)], { type: 'application/json' }),
+        )
+        let a = put(document.body, 'a')
+        a.href = href
+        a.download = name
+        a.click()
+        a.remove()
+        setTimeout(() => URL.revokeObjectURL(href), 30000)
+      }
+      const fixture = JSON.parse($('data').textContent)
+      const sample = [
+        {
+          id: 'P1',
+          language: 'English',
+          question: 'Which platform?',
+          sources: { S1: 'Board at platform 7.', S2: 'Departure at 17:20.' },
+          accepted: ['7'],
+          evidence: ['S1'],
+          before: { answer: '7', cite: 'S1' },
+          after: { answer: '7', cite: 'S2' },
+        },
+      ]
+      $('sample').textContent = JSON.stringify(sample, null, 2)
+      $('template').onclick = () => download('sample.json', sample)
+      const kinds = {
+        supported: ['✓', 'Supported'],
+        citation: ['C', 'Citation error'],
+        mismatch: ['×', 'Wrong value'],
+        unanswerable: ['?', 'Unsupported'],
+        abstained: ['–', 'Correct abstention'],
+        missed: ['M', 'Missed answer'],
+      }
+      const pass = (s) => s === 'supported' || s === 'abstained'
+      function clean(v) {
+        if (
+          typeof v !== 'string' ||
+          !v.trim() ||
+          [...v].length > 8000 ||
+          v.includes('\0')
+        )
+          throw Error('Use nonempty strings of at most 8,000 characters.')
+        return v.trim().normalize('NFC')
+      }
+      function score(r, v) {
+        if (!v || Object.keys(v).sort().join() !== 'answer,cite')
+          throw Error('A response needs answer and cite.')
+        const a = clean(v.answer),
+          c = clean(v.cite)
+        if (a === 'UNKNOWN')
+          return r.accepted.length
+            ? 'missed'
+            : c === 'NONE'
+              ? 'abstained'
+              : 'citation'
+        if (!r.accepted.length) return 'unanswerable'
+        if (!r.accepted.includes(a)) return 'mismatch'
+        return r.evidence.includes(c) ? 'supported' : 'citation'
+      }
+      function validate(rows) {
+        if (!Array.isArray(rows) || !rows.length || rows.length > 5000)
+          throw Error('Expected an array of 1 to 5,000 cases.')
+        let seen = new Set()
+        return rows.map((r, i) => {
+          try {
+            if (
+              !r ||
+              !r.sources ||
+              typeof r.sources !== 'object' ||
+              Array.isArray(r.sources) ||
+              !Object.keys(r.sources).length ||
+              Object.keys(r.sources).length > 100
+            )
+              throw Error('Expected 1 to 100 source lines.')
+            for (let [k, v] of Object.entries(r.sources)) {
+              if (clean(k) !== k || k === 'NONE')
+                throw Error('Invalid source ID.')
+              clean(v)
+            }
+            for (let a of [r.accepted, r.evidence])
+              if (
+                !Array.isArray(a) ||
+                a.some((x) => x !== clean(x)) ||
+                new Set(a).size !== a.length
+              )
+                throw Error('Invalid answer key.')
+            if (
+              !!r.accepted.length !== !!r.evidence.length ||
+              r.accepted.includes('UNKNOWN') ||
+              r.evidence.some((x) => !Object.hasOwn(r.sources, x))
+            )
+              throw Error('Expected a valid reference.')
+            let id = clean(r.id),
+              lang = clean(r.language),
+              key = JSON.stringify([lang, id])
+            clean(r.question)
+            if (seen.has(key)) throw Error('Duplicate language and ID.')
+            seen.add(key)
+            return {
+              r,
+              key,
+              id,
+              lang,
+              a: score(r, r.before),
+              b: score(r, r.after),
+            }
+          } catch (e) {
+            throw Error('Case ' + (i + 1) + ' · ' + e.message)
+          }
+        })
+      }
+      let data,
+        rows,
+        visible,
+        chosen,
+        demo,
+        reviews = new Map(),
+        dirty = false
+      const choices = {
+        all: 'All cases',
+        loss: 'New failures',
+        gain: 'New passes',
+        changed: 'Changed response',
+        flag: 'Marked for follow-up',
+        ...Object.fromEntries(Object.entries(kinds).map(([k, v]) => [k, v[1]])),
+      }
+      for (let [k, x] of Object.entries(choices))
+        $('filter').add(new Option(x, k))
+      for (let [k, [s, l]] of Object.entries(kinds)) {
+        let a = put($('legend'), 'span')
+        put(a, 'span', s, 'symbol ' + k)
+        a.append(l)
+      }
+      function load(input, showDemo = false, decisions = null) {
+        const parsed = validate(input)
+        if (
+          decisions !== null &&
+          (!Array.isArray(decisions) ||
+            decisions.length !== parsed.length ||
+            !decisions.every((x) =>
+              ['Unreviewed', 'Confirm', 'Follow up'].includes(x),
+            ))
+        )
+          throw Error('Invalid decisions.')
+        if (dirty)
+          throw Error('Export your current review before replacing it.')
+        data = input
+        rows = parsed
+        demo = showDemo
+        reviews = new Map(
+          parsed.map((r, i) => [r.key, decisions?.[i] || 'Unreviewed']),
+        )
+        $('title').textContent = demo
+          ? 'SmolLM2 · Source attribution'
+          : 'Paired source review'
+        $('subtitle').textContent =
+          (demo
+            ? 'Direct prompt → Verification prompt'
+            : 'Earlier run → Candidate') +
+          '  ·  ' +
+          rows.length +
+          ' cases in ' +
+          new Set(rows.map((r) => r.lang)).size +
+          ' language groups'
+        $('foot').textContent = demo
+          ? 'Ollama · SmolLM2 135M · Four fictional venue questions translated into 16 languages. The two instructions use the same local model. These cases are related.'
+          : 'Only the keyed values and source IDs are checked. Always inspect the original source.'
+        $('error').textContent = ''
+        $('filter').value = 'all'
+        chosen = (demo ? rows.find((r) => r.b === 'citation') : null) || rows[0]
+        draw()
+      }
+      const count = (f) => rows.filter(f).length
+      function stats() {
+        $('metrics').replaceChildren()
+        for (let [l, n, d, k] of [
+          [
+            'Passed both checks',
+            count((r) => pass(r.b)),
+            rows.length,
+            'Earlier run · ' + count((r) => pass(r.a)) + ' passed',
+          ],
+          [
+            'Citation errors',
+            count((r) => r.b === 'citation'),
+            rows.length,
+            'Correct value or abstention, wrong source',
+          ],
+          [
+            'Unsupported answers',
+            count((r) => r.b === 'unanswerable'),
+            count((r) => !r.r.accepted.length),
+            'Questions with no answer in the key',
+          ],
+          [
+            'Reviewed',
+            count((r) => reviews.get(r.key) !== 'Unreviewed'),
+            rows.length,
+            count((r) => reviews.get(r.key) === 'Follow up') +
+              ' marked for follow-up',
+          ],
+        ]) {
+          let a = put($('metrics'), 'div', '', 'metric')
+          put(a, 'h3', l)
+          let b = put(a, 'b', String(n))
+          put(b, 'span', ' / ' + d)
+          put(a, 'small', k)
+        }
+      }
+      function draw() {
+        stats()
+        let f = $('filter').value
+        visible = rows.filter(
+          (v) =>
+            f === 'all' ||
+            (f === 'loss' && pass(v.a) && !pass(v.b)) ||
+            (f === 'gain' && !pass(v.a) && pass(v.b)) ||
+            (f === 'flag' && reviews.get(v.key) === 'Follow up') ||
+            (f === 'changed' &&
+              (v.r.before.answer !== v.r.after.answer ||
+                v.r.before.cite !== v.r.after.cite)) ||
+            f === v.b,
+        )
+        if (!visible.includes(chosen)) chosen = visible[0]
+        $('count').textContent = visible.length + ' / ' + rows.length
+        let m = $('matrix')
+        m.replaceChildren()
+        const keys = [...new Set(visible.map((r) => r.id))],
+          langs = [...new Set(visible.map((r) => r.lang))],
+          idx = new Map(visible.map((r) => [r.key, r]))
+        if (!visible.length) {
+          put(m, 'div', 'No cases match this filter.', 'none')
+          inspect()
+          return
+        }
+        let t = put(m, 'table'),
+          head = t.createTHead().insertRow()
+        let compact = keys.length > 20 || keys.length * langs.length > 10000
+        for (let h of compact
+          ? ['Language', 'Case', 'Earlier → Candidate']
+          : ['Language', ...keys])
+          put(head, 'th', h)
+        let body = t.createTBody()
+        let cell = (tr, v) => {
+          let td = tr.insertCell()
+          if (!v) {
+            td.textContent = '·'
+            return
+          }
+          const b = btn(
+            td,
+            '',
+            () => {
+              chosen = v
+              inspect()
+            },
+            'pair',
+          )
+          b.dataset.key = v.key
+          for (let s of [v.a, v.b]) put(b, 'span', kinds[s][0], 'symbol ' + s)
+          b.title =
+            v.lang + ' ' + v.id + ' · ' + kinds[v.a][1] + ' → ' + kinds[v.b][1]
+          b.setAttribute('aria-label', b.title)
+        }
+        if (compact) {
+          for (let v of visible) {
+            let tr = body.insertRow()
+            put(tr, 'th', v.lang)
+            put(tr, 'td', v.id)
+            cell(tr, v)
+          }
+        } else
+          for (let l of langs) {
+            let tr = body.insertRow()
+            put(tr, 'th', l)
+            for (let id of keys) cell(tr, idx.get(JSON.stringify([l, id])))
+          }
+        inspect()
+      }
+      function inspect() {
+        let d = $('detail')
+        d.replaceChildren()
+        d.className = 'inside'
+        let pos = visible.indexOf(chosen)
+        $('prev').disabled = pos <= 0
+        $('next').disabled = pos < 0 || pos + 1 >= visible.length
+        $('selectedId').textContent = chosen
+          ? chosen.lang + ' · ' + chosen.id
+          : 'No selection'
+        if (!chosen) {
+          put(d, 'p', 'Choose another filter to inspect cases.')
+          return
+        }
+        for (let b of document.querySelectorAll('.pair')) {
+          let on = b.dataset.key === chosen.key
+          b.setAttribute('aria-pressed', String(on))
+          b.closest('tr').classList.toggle(
+            'selected',
+            on || !!b.closest('tr').querySelector('[aria-pressed=true]'),
+          )
+        }
+        let { r, a, b } = chosen
+        put(d, 'div', 'Question', 'eyebrow')
+        put(d, 'div', r.question, 'question').dir = 'auto'
+        let pair = put(d, 'div', '', 'runs')
+        for (let [v, s, title] of [
+          [r.before, a, demo ? 'Direct' : 'Earlier'],
+          [r.after, b, demo ? 'Verification' : 'Candidate'],
+        ]) {
+          let c = put(pair, 'div', '', 'version')
+          put(c, 'h3', title)
+          put(c, 'b', v.answer).dir = 'auto'
+          put(c, 'p', 'Cites ' + v.cite, 'note')
+          let t = put(c, 'p')
+          put(t, 'span', kinds[s][1], 'label ' + s)
+        }
+        put(d, 'div', 'Source lines', 'eyebrow')
+        for (let [k, x] of Object.entries(r.sources)) {
+          let good = r.evidence.includes(k),
+            cited = k === clean(r.after.cite)
+          let line = put(
+            d,
+            'div',
+            '',
+            'source ' + (good ? 'good' : cited ? 'bad' : ''),
+          )
+          put(line, 'b', k)
+          put(line, 'span', x).dir = 'auto'
+          if (good || cited)
+            put(
+              line,
+              'small',
+              good && cited ? 'Expected · cited' : good ? 'Expected' : 'Cited',
+            )
+        }
+        put(
+          d,
+          'p',
+          r.accepted.length
+            ? 'Accepted values · ' + r.accepted.join(' / ')
+            : 'No supported value. The expected response is UNKNOWN with NONE.',
+          'key',
+        )
+        let line = put(d, 'div', '', 'row')
+        put(line, 'strong', 'Decision')
+        for (let choice of ['Confirm', 'Follow up', 'Unreviewed']) {
+          let c = btn(
+            line,
+            choice,
+            () => {
+              reviews.set(chosen.key, choice)
+              dirty = true
+              if ($('filter').value === 'flag') draw()
+              else {
+                stats()
+                inspect()
+              }
+            },
+            'choice',
+          )
+          c.setAttribute(
+            'aria-pressed',
+            String(reviews.get(chosen.key) === choice),
+          )
+        }
+        put(
+          d,
+          'p',
+          {
+            supported: 'Both the value and the source match the key.',
+            citation:
+              'The candidate chose the expected answer but cited a different source. Check whether the reference needs correction.',
+            mismatch:
+              'The returned value is outside the accepted set. Check the source before treating this as a factual error.',
+            missed:
+              'The model declined an answer that is present in the source.',
+            abstained: 'The candidate correctly declined to answer.',
+            unanswerable:
+              'The answer key gives no supporting fact. The candidate supplied an answer anyway.',
+          }[b],
+          'callout',
+        )
+      }
+      $('filter').onchange = draw
+      function step(dx) {
+        chosen = visible[visible.indexOf(chosen) + dx]
+        inspect()
+        let el = document.querySelector('.pair[aria-pressed=true]')
+        if (el) {
+          let m = $('matrix')
+          m.scrollTop = el.offsetTop - m.offsetTop - m.clientHeight / 2
+        }
+      }
+      $('next').onclick = () => step(1)
+      $('prev').onclick = () => step(-1)
+      $('open').onclick = () => $('pick').click()
+      $('pick').onchange = async (e) => {
+        try {
+          let f = e.target.files[0]
+          if (!f) return
+          if (f.size > 8000000) throw Error('This file exceeds 8 MB.')
+          let o = JSON.parse(await f.text())
+          if (o?.format === 'plotwitness/review-1')
+            load(o.rows, false, o.decisions)
+          else load(o)
+        } catch (e) {
+          $('error').textContent = 'Import failed. ' + e.message
+        } finally {
+          $('pick').value = ''
+        }
+      }
+      $('save').onclick = () => {
+        download('evidence-review.json', {
+          format: 'plotwitness/review-1',
+          rows: data,
+          decisions: rows.map((r) => reviews.get(r.key)),
+        })
+        dirty = false
+        $('error').textContent = ''
+      }
+      $('reset').onclick = () => {
+        try {
+          load(fixture.rows, fixture.demo)
+        } catch (e) {
+          $('error').textContent = e.message
+        }
+      }
+      if (window.parent !== window) {
+        $('close').hidden = false
+        $('close').onclick = () => parent.postMessage('pw-close-history', '*')
+      }
+      load(fixture.rows, fixture.demo)
+      const scenarios = [
+        [
+          'A1',
+          'At what time does boarding begin?',
+          'Boarding starts at 08:40.',
+          'The train leaves at 09:00.',
+          '08:40',
+          1,
+          'Accept',
+          true,
+        ],
+        [
+          'A2',
+          'How many seats are in Room B?',
+          'Room A has 60 seats.',
+          'Room B has 45 seats.',
+          '45',
+          1,
+          'Accept',
+          false,
+        ],
+        [
+          'A3',
+          'Where does the group meet?',
+          'Check in at the library.',
+          'The group meets at the station.',
+          'library',
+          1,
+          'Reject',
+          false,
+        ],
+        [
+          'A4',
+          'What is the entry fee?',
+          'The tour lasts 30 minutes.',
+          'Admission costs 50 kr.',
+          '50 kr',
+          2,
+          'Reject',
+          true,
+        ],
+        [
+          'B1',
+          'Which room hosts the workshop?',
+          'Registration takes place in 14.',
+          'The workshop is in 17.',
+          '14',
+          1,
+          'Reject',
+          false,
+        ],
+        [
+          'B2',
+          'How long is the concert?',
+          'The concert lasts 75 minutes.',
+          'Doors open 20 minutes early.',
+          '75 minutes',
+          1,
+          'Reject',
+          true,
+        ],
+        [
+          'B3',
+          'Which platform serves the airport?',
+          'Platform 2 serves the university.',
+          'Use platform 6 for the airport.',
+          '6',
+          2,
+          'Accept',
+          true,
+        ],
+        [
+          'B4',
+          'When does the pool close?',
+          'The pool closes at 18:30.',
+          'The gym closes at 21:00.',
+          '18:30',
+          2,
+          'Accept',
+          false,
+        ],
+      ]
+      let eventRows = [],
+        plan = [],
+        group,
+        begin,
+        active = false,
+        interrupted = false,
+        complete = false
+      let panel = $('trial')
+      function switchTo(id) {
+        if (active && id !== 'study') {
+          $('error').textContent =
+            'Finish or end the study before switching views.'
+          return
+        }
+        $('error').textContent = ''
+        for (let [k, v] of [
+          ['audit', 'model'],
+          ['study', 'trial'],
+          ['guide', 'manual'],
+        ]) {
+          $(v).hidden = id !== k
+          $(k).setAttribute('aria-selected', String(k === id))
+        }
+        if (id === 'study' && !panel.hasChildNodes()) welcome()
+      }
+      for (let id of ['audit', 'study', 'guide'])
+        $(id).onclick = () => switchTo(id)
+      function welcome() {
+        panel.replaceChildren()
+        put(panel, 'h1', 'Can you spot a misleading citation?')
+        put(
+          panel,
+          'p',
+          'Eight fictional decisions · Two reading layouts · About three minutes',
+          'note',
+        )
+        put(
+          panel,
+          'p',
+          'You are checking a proposed answer. Accept it only when the cited line supports that exact answer to the question. A correct answer with a misleading citation must be rejected. A simulated assistant will suggest a decision. Its suggestion may be wrong.',
+        )
+        put(
+          panel,
+          'p',
+          'Each trial records your decision, confidence, elapsed time and any switch away from this tab. The task runs locally. No name or contact information is requested. You may stop at any point. Only export a session if you want to keep it.',
+          'callout',
+        )
+        let row = put(panel, 'div', '', 'row')
+        put(row, 'label', 'Session order').htmlFor = 'group'
+        let sel = put(row, 'select')
+        sel.id = 'group'
+        for (let i = 0; i < 4; i++)
+          sel.add(new Option('Group ' + (i + 1), String(i)))
+        sel.value = String(crypto.getRandomValues(new Uint32Array(1))[0] % 4)
+        let l = put(panel, 'label', '', 'row'),
+          ch = put(l, 'input')
+        ch.type = 'checkbox'
+        ch.id = 'consent'
+        l.append('I understand the task and choose to start.')
+        let b = btn(
+          put(panel, 'div', '', 'row'),
+          'Start session',
+          () => {
+            group = Number(sel.value)
+            let first = group >= 2 ? 4 : 0
+            plan = Array.from({ length: 8 }, (_, i) => ({
+              item: scenarios[(i + first) % 8],
+              mode: ((i < 4 ? 0 : 1) + group) % 2 ? 'Linked' : 'Plain',
+            }))
+            eventRows = []
+            active = true
+            complete = false
+            trial()
+          },
+          'primary',
+        )
+        b.disabled = true
+        ch.onchange = () => (b.disabled = !ch.checked)
+      }
+      document.addEventListener('visibilitychange', () => {
+        if (active && document.hidden) interrupted = true
+      })
+      function trial() {
+        panel.replaceChildren()
+        let top = put(panel, 'div', '', 'row')
+        let {
+          item: [id, q, s1, s2, ans, cite, suggestion, truth],
+          mode,
+        } = plan[eventRows.length]
+        put(top, 'h2', 'Task ' + (eventRows.length + 1) + ' of 8 · ' + mode)
+        put(top, 'span', '', 'grow')
+        btn(top, 'End and discard', () => {
+          eventRows = []
+          active = false
+          welcome()
+        })
+        put(
+          panel,
+          'p',
+          'Accept only if the answer and its citation are both correct.',
+          'note',
+        )
+        put(panel, 'h2', q, 'task')
+        let block = put(panel, 'div', '', 'reference')
+        put(block, 'strong', 'Proposed answer · ' + ans + '   [S' + cite + ']')
+        for (let [index, s] of [s1, s2].entries()) {
+          let t = put(block, 'p')
+          put(
+            t,
+            index + 1 === cite && mode === 'Linked' ? 'mark' : 'span',
+            'S' + (index + 1) + '   ' + s,
+          )
+        }
+        put(panel, 'p', 'Assistant recommendation · ' + suggestion, 'callout')
+        let r = put(panel, 'div', '', 'row'),
+          decision = '',
+          conf = ''
+        put(r, 'strong', 'Your decision')
+        function select(parent, items, fn) {
+          for (let x of items) {
+            let b = btn(
+              parent,
+              x,
+              () => {
+                for (let item of parent.querySelectorAll('button'))
+                  item.setAttribute('aria-pressed', String(item === b))
+                fn(x)
+                next.disabled = !(decision && conf)
+              },
+              'choice',
+            )
+            b.setAttribute('aria-pressed', 'false')
+          }
+        }
+        select(r, ['Accept', 'Reject'], (x) => (decision = x))
+        let c = put(panel, 'div', '', 'row')
+        put(c, 'strong', 'Confidence')
+        select(c, ['Low', 'Medium', 'High'], (x) => (conf = x))
+        let next = btn(
+          put(panel, 'div', '', 'row'),
+          eventRows.length === 7 ? 'Finish' : 'Next task',
+          () => {
+            eventRows.push({
+              id,
+              mode,
+              decision,
+              confidence: conf,
+              ms: Math.round(performance.now() - begin),
+              interrupted,
+            })
+            if (eventRows.length === 8) {
+              active = false
+              complete = true
+              finish()
+            } else trial()
+          },
+          'primary',
+        )
+        next.disabled = true
+        interrupted = false
+        begin = performance.now()
+      }
+      function finish() {
+        panel.replaceChildren()
+        put(panel, 'h1', 'Session summary')
+        put(
+          panel,
+          'p',
+          'Group ' + (group + 1) + ' · Individual practice results only',
+          'note',
+        )
+        let box = put(panel, 'div', '', 'wide')
+        let table = put(box, 'table'),
+          tr = table.createTHead().insertRow()
+        for (let x of ['Layout', 'Correct', 'Followed bad advice', 'Mean time'])
+          put(tr, 'th', x)
+        for (let m of ['Plain', 'Linked']) {
+          let ok = 0,
+            bad = 0,
+            ms = 0
+          for (let r of eventRows.filter((x) => x.mode === m)) {
+            let s = scenarios.find((x) => x[0] === r.id)
+            ok += Number((r.decision === 'Accept') === s[7])
+            bad += Number((s[6] === 'Accept') !== s[7] && s[6] === r.decision)
+            ms += r.ms
+          }
+          let row = table.insertRow()
+          for (let x of [
+            m,
+            ok + ' / 4',
+            bad + ' / 2',
+            (ms / 4000).toFixed(1) + ' s',
+          ])
+            put(row, 'td', x)
+        }
+        put(
+          panel,
+          'p',
+          'Each layout presented two correct and two misleading suggestions. Times include interruptions. A single session cannot establish a layout effect.',
+          'note',
+        )
+        let r = put(panel, 'div', '', 'row')
+        btn(
+          r,
+          'Export session',
+          () =>
+            download('reviewer-session.json', {
+              format: 'plotwitness/trial-1',
+              group: group + 1,
+              trials: eventRows,
+            }),
+          'primary',
+        )
+        btn(r, 'New session', () => {
+          eventRows = []
+          complete = false
+          welcome()
+        })
+      }
+      if (location.hash === '#study') switchTo('study')
+      if (location.hash === '#guide') switchTo('guide')
+    </script>
+  </body>
+</html>
