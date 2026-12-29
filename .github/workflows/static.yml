@@ -57,8 +57,44 @@ jobs:
           PW_CI_PROFILE: "1"
         run: python desktop/native_check.py --cache ../runtimes --download
 
+  atlas:
+    name: Research console and Atlas (SQLite, PostgreSQL, Chrome)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: atlas
+          POSTGRES_PASSWORD: local_ci_only
+          POSTGRES_DB: atlas_ci
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U atlas -d atlas_ci"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: PlotWitness/package-lock.json
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm run build
+      - run: python -m pip install -r research/server/requirements.txt httpx==0.28.1 playwright==1.62.0
+      - run: python research/server/test_server.py -v
+        env:
+          PW_DISPOSABLE_TEST_PG: postgresql://atlas:local_ci_only@127.0.0.1:5432/atlas_ci
+      - run: python test/atlas_browser.py
+
   build:
-    needs: checks
+    needs: [checks, atlas]
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     permissions:

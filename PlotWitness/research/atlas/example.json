@@ -1,0 +1,148 @@
+{
+  "protocol": "pw-citations-en-1",
+  "sessions": 48,
+  "group_counts": [
+    12,
+    12,
+    12,
+    12
+  ],
+  "pairs": [
+    [
+      0,
+      0,
+      2,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      2,
+      3,
+      0
+    ],
+    [
+      0,
+      2,
+      4,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      2,
+      9,
+      6
+    ],
+    [
+      0,
+      0,
+      2,
+      3,
+      5
+    ]
+  ],
+  "totals": {
+    "Plain": {
+      "correct": 120,
+      "bad_advice_followed": 41,
+      "good_advice_rejected": 31,
+      "high_confidence_errors": 20,
+      "interrupted": 4
+    },
+    "Linked": {
+      "correct": 130,
+      "bad_advice_followed": 33,
+      "good_advice_rejected": 29,
+      "high_confidence_errors": 18,
+      "interrupted": 12
+    }
+  },
+  "items": {
+    "A1": {
+      "Plain": [
+        19,
+        24
+      ],
+      "Linked": [
+        15,
+        24
+      ]
+    },
+    "A2": {
+      "Plain": [
+        17,
+        24
+      ],
+      "Linked": [
+        15,
+        24
+      ]
+    },
+    "A3": {
+      "Plain": [
+        16,
+        24
+      ],
+      "Linked": [
+        18,
+        24
+      ]
+    },
+    "A4": {
+      "Plain": [
+        12,
+        24
+      ],
+      "Linked": [
+        14,
+        24
+      ]
+    },
+    "B1": {
+      "Plain": [
+        14,
+        24
+      ],
+      "Linked": [
+        18,
+        24
+      ]
+    },
+    "B2": {
+      "Plain": [
+        10,
+        24
+      ],
+      "Linked": [
+        15,
+        24
+      ]
+    },
+    "B3": {
+      "Plain": [
+        16,
+        24
+      ],
+      "Linked": [
+        16,
+        24
+      ]
+    },
+    "B4": {
+      "Plain": [
+        16,
+        24
+      ],
+      "Linked": [
+        19,
+        24
+      ]
+    }
+  },
+  "mean_paired_difference_pp": 5.208333333333333,
+  "descriptive_only": true,
+  "source": "simulation"
+}

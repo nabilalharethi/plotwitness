@@ -38,6 +38,7 @@
   for (const [id, html] of [
     ['runHistory', props?.historyViewer],
     ['facts', props?.factsViewer],
+    ['atlas', props?.atlasViewer],
   ]) {
     if (lab && html) {
       $(id).onclick = () => {
