@@ -30,3 +30,6 @@ sessions/
 *.whl
 *.zip
 *.tar.gz
+
+# Built from source by npm run build and published by Pages.
+/site/index.html

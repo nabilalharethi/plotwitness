@@ -3,29 +3,49 @@
 import argparse, json, statistics, sys
 from pathlib import Path
 
+from uuid import UUID
+
+BANK = json.loads(
+    (Path(__file__).resolve().parents[1] / "python/plotwitness/study.json")
+    .read_text(encoding="utf-8")
+)
+PROTOCOL = BANK["protocol"]
 KEYS = [
-    ("A1", "Accept", "Accept"),
-    ("A2", "Reject", "Accept"),
-    ("A3", "Reject", "Reject"),
-    ("A4", "Accept", "Reject"),
-    ("B1", "Reject", "Reject"),
-    ("B2", "Accept", "Reject"),
-    ("B3", "Accept", "Accept"),
-    ("B4", "Reject", "Accept"),
+    (item[0], "Accept" if item[7] else "Reject", item[6])
+    for item in BANK["items"]
 ]
 
 
+def validate_header(record):
+    if not isinstance(record, dict) or not isinstance(record.get("trials"), list):
+        raise ValueError("Expected a study session with a trials array")
+    kind = record.get("format")
+    if kind == "plotwitness/trial-1":
+        if PROTOCOL != "pw-citations-en-1" or "session_id" in record or "protocol" in record:
+            raise ValueError("Incompatible legacy study export")
+    elif kind == "plotwitness/trial-2":
+        if record.get("protocol") != PROTOCOL:
+            raise ValueError("Unsupported study protocol")
+        sid = record.get("session_id")
+        if not isinstance(sid, str) or str(UUID(sid)) != sid or UUID(sid).version != 4:
+            raise ValueError("Expected a random session UUID")
+    else:
+        raise ValueError("Unknown study format")
+
+
 def summarize(record):
-    g = record["group"]
+    validate_header(record)
+    g = record.get("group")
     if (
-        record.get("format") != "plotwitness/trial-1"
-        or type(g) != int
+        type(g) != int
         or not 1 <= g <= 4
         or len(record["trials"]) != 8
     ):
         raise ValueError("Expected complete study session")
     out = {}
     for i, r in enumerate(record["trials"]):
+        if not isinstance(r, dict) or not {"id", "mode", "decision", "confidence", "ms", "interrupted"} <= r.keys():
+            raise ValueError(f"Incomplete trial {i + 1}")
         id, answer, advice = KEYS[(i + (4 if g > 2 else 0)) % 8]
         mode = ["Plain", "Linked"][(i // 4 + g - 1) % 2]
         if (
@@ -76,6 +96,35 @@ def aggregate(records):
     )
 
 
+def analyze(sessions):
+    """Check identity before reducing sessions to anonymous summaries."""
+    seen_ids, legacy, modern = set(), set(), set()
+    summaries = []
+    for record in sessions:
+        summary = summarize(record)
+        sid = record.get("session_id")
+        # Old exports have no ID. Compare normalized trial values, ignoring
+        # filenames, indentation, extra metadata and JSON object order.
+        signature = (
+            record["group"],
+            tuple(
+                tuple(row[k] for k in ("id", "mode", "decision", "confidence", "ms", "interrupted"))
+                for row in record["trials"]
+            ),
+        )
+        if sid is not None:
+            if sid in seen_ids:
+                raise ValueError("Duplicate session ID. Include one export per session.")
+            seen_ids.add(sid)
+            modern.add(signature)
+        if signature in legacy or (sid is None and signature in modern):
+            raise ValueError("Duplicate legacy session. Check the original files.")
+        if sid is None:
+            legacy.add(signature)
+        summaries.append(summary)
+    return dict(aggregate(summaries), protocol=PROTOCOL, legacy_sessions=len(legacy))
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("files", type=Path, nargs="+")
@@ -83,16 +132,7 @@ if __name__ == "__main__":
         paths = p.parse_args().files
         if len(set(p.resolve() for p in paths)) != len(paths):
             raise ValueError("Duplicate input path")
-        print(
-            json.dumps(
-                aggregate(
-                    [
-                        summarize(json.loads(p.read_text(encoding="utf-8-sig")))
-                        for p in paths
-                    ]
-                ),
-                indent=2,
-            )
-        )
+        result = analyze(json.loads(p.read_text(encoding="utf-8-sig")) for p in paths)
+        print(json.dumps(result, indent=2))
     except (ValueError, TypeError, KeyError, OSError) as exc:
         sys.exit(f"Invalid export: {exc}")

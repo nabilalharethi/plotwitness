@@ -1,42 +1,107 @@
-# Simple workflow for deploying static content to GitHub Pages
-name: Deploy static content to Pages
-
+name: Test PlotWitness and deploy Pages
 on:
-  # Runs on pushes targeting the default branch
+  pull_request:
   push:
-    branches: ["main"]
-
-  # Allows you to run this workflow manually from the Actions tab
+    branches: [main]
   workflow_dispatch:
 
-# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
-# Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
-# However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
 concurrency:
-  group: "pages"
-  cancel-in-progress: false
+  group: plotwitness-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+defaults:
+  run:
+    working-directory: PlotWitness
 
 jobs:
-  # Single deploy job since we're just deploying
+  checks:
+    name: Tests and desktop launch (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest, macos-15-intel]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: PlotWitness/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: python -m pip install ./python
+      - run: python -m unittest discover -s python/tests -v
+      - run: npm test
+      - name: Check recovery in a real browser
+        if: runner.os == 'Linux'
+        run: |
+          python -m pip install playwright==1.62.0
+          python test/recovery_browser.py
+      - name: Check reference model changes
+        if: runner.os == 'Linux'
+        run: |
+          plotwitness-eval examples/world/mini.csv examples/world/e5.csv \
+            --blocks examples/world/blocks.csv --max-losses 1791 --max-drop-pp 0 \
+            --max-slice-drop-pp 0 --min-slice-size 900 --json regression.json
+      - name: Launch the desktop build with the pinned Electron runtime
+        env:
+          PW_CI_PROFILE: "1"
+        run: python desktop/native_check.py --cache ../runtimes --download
+
+  build:
+    needs: checks
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: PlotWitness/package-lock.json
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - uses: actions/configure-pages@v5
+        id: pages
+      - run: npm run build
+        env:
+          PW_REPOSITORY: ${{ github.repository }}
+          PW_BASE_URL: ${{ steps.pages.outputs.base_url }}
+      - name: Package a single-file offline workspace from the tested code
+        run: |
+          npm run build
+          zip -j _site/PlotWitness-Offline.zip site/index.html
+          unzip -t _site/PlotWitness-Offline.zip
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: PlotWitness/_site
+
   deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
+      url: ${{ steps.publish.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: './PlotWitness/site'
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v5
+      - uses: actions/deploy-pages@v4
+        id: publish

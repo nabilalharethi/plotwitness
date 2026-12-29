@@ -4,7 +4,7 @@ The larger mT0 model answered **259 more items correctly** across English, Swedi
 
 ## Inspect two examples
 
-Open the [offline workspace](../site/index.html) with the **Belebele · mT0** study. The grid uses a plus for a gain and a minus for a loss. A tick means both models were right. A cross means both were wrong, even if they chose different options.
+Open the [offline workspace](https://nabilalharethi.github.io/plotwitness/PlotWitness-Offline.zip) with the **Belebele · mT0** study. The grid uses a plus for a gain and a minus for a loss. A tick means both models were right. A cross means both were wrong, even if they chose different options.
 
 - **B029** asks about a castle. Both English and Swedish go from the correct second option to the third. The Arabic translation goes from the third to the correct second option. Switch languages to see the choices and scores. The question ID is stable across both studies.
 - **B053** is the first row in **English gain, Swedish or Arabic loss**. The second model gets English right, loses Swedish, and keeps the same wrong answer in Arabic. There are 25 items in this subset of the 53. Select **All** to search outside a filter.

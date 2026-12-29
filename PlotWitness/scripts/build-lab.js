@@ -219,14 +219,17 @@ const historyViewer = read('python/plotwitness/history.html').replace(
   () => read('examples/order/history.json'),
 )
 save(output + '/runs.html', historyViewer)
-const factsViewer = read('python/plotwitness/facts.html').replace(
-  '%%FACTS%%',
-  () =>
+const factsViewer = read('python/plotwitness/facts.html')
+  .replace('/*DRAFT_STORE*/', () => read('python/plotwitness/draft-store.js'))
+  .replace('%%STUDY%%', () =>
+    read('python/plotwitness/study.json').replaceAll('<', '\\u003c'),
+  )
+  .replace('%%FACTS%%', () =>
     JSON.stringify({
       demo: true,
       rows: JSON.parse(read('examples/facts/responses.json')),
     }).replaceAll('<', '\\u003c'),
-)
+  )
 save(output + '/evidence.html', factsViewer)
 copyFileSync('research/same-score.html', output + '/same-score.html')
 copyFileSync(

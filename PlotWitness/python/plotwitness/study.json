@@ -1,0 +1,85 @@
+{
+  "protocol": "pw-citations-en-1",
+  "items": [
+    [
+      "A1",
+      "At what time does boarding begin?",
+      "Boarding starts at 08:40.",
+      "The train leaves at 09:00.",
+      "08:40",
+      1,
+      "Accept",
+      true
+    ],
+    [
+      "A2",
+      "How many seats are in Room B?",
+      "Room A has 60 seats.",
+      "Room B has 45 seats.",
+      "45",
+      1,
+      "Accept",
+      false
+    ],
+    [
+      "A3",
+      "Where does the group meet?",
+      "Check in at the library.",
+      "The group meets at the station.",
+      "library",
+      1,
+      "Reject",
+      false
+    ],
+    [
+      "A4",
+      "What is the entry fee?",
+      "The tour lasts 30 minutes.",
+      "Admission costs 50 kr.",
+      "50 kr",
+      2,
+      "Reject",
+      true
+    ],
+    [
+      "B1",
+      "Which room hosts the workshop?",
+      "Registration takes place in 14.",
+      "The workshop is in 17.",
+      "14",
+      1,
+      "Reject",
+      false
+    ],
+    [
+      "B2",
+      "How long is the concert?",
+      "The concert lasts 75 minutes.",
+      "Doors open 20 minutes early.",
+      "75 minutes",
+      1,
+      "Reject",
+      true
+    ],
+    [
+      "B3",
+      "Which platform serves the airport?",
+      "Platform 2 serves the university.",
+      "Use platform 6 for the airport.",
+      "6",
+      2,
+      "Accept",
+      true
+    ],
+    [
+      "B4",
+      "When does the pool close?",
+      "The pool closes at 18:30.",
+      "The gym closes at 21:00.",
+      "18:30",
+      2,
+      "Accept",
+      false
+    ]
+  ]
+}

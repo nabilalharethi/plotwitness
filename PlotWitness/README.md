@@ -8,17 +8,17 @@ PlotWitness is an offline evaluation workspace for developers and researchers. C
 
 ## Try it in a minute
 
-Download the source ZIP, extract it, then open `site/evidence.html` in a recent browser. Select **English · H02**. The model says 11:15 and cites the sentence about opening the doors. The next sentence supports the answer. Select **Follow up** to keep this case in your review.
+Download the source ZIP, extract it, then open `site/evidence.html` in a recent browser. Select **English · H02**. The model says 11:15 and cites the sentence about opening the doors. The next sentence supports the answer. Select **Follow up** to flag the case. Wait for the draft to save, then reopen Evidence and select **Resume review**. See [local recovery](docs/EVIDENCE.md#local-recovery).
 
 ![The source inspector separates the model’s cited line from the accepted line for an English question](docs/evidence.png)
 
 For your own data, select **How to use → Save sample JSON**. The tool checks short structured responses against approved values and source IDs. Human reviewers define the evidence. The example uses 128 recorded local responses to 64 related cases in 16 languages.
 
-Open `site/index.html` for the full desktop workspace or `site/guide.html` for the offline user manual. A separate [oversight task](research/PROTOCOL.md) compares highlighted citations with plain text using simulated recommendations. No human performance result is claimed.
+After running `npm ci` and `npm run build` in this directory, open `site/index.html` for the full desktop workspace or `site/guide.html` for the offline user manual. A separate [oversight task](research/PROTOCOL.md) compares highlighted citations with plain text using simulated recommendations. No human performance result is claimed.
 
 ## Other comparisons
 
-[Open the workspace](site/index.html) · [Desktop builds](desktop/README.md) · [16 languages and answer order](docs/WORLD.md) · [Reading study](docs/QA.md) · [Altair tutorial](site/how-to-test-altair-charts.html) · [Chart benchmark](reports/benchmark.json)
+[Open the workspace](https://nabilalharethi.github.io/plotwitness/) · [Desktop builds](desktop/README.md) · [16 languages and answer order](docs/WORLD.md) · [Reading study](docs/QA.md) · [Altair tutorial](site/how-to-test-altair-charts.html) · [Chart benchmark](reports/benchmark.json)
 
 ![Inspect a Spanish question alongside the cross-language comparison in PlotWitness](docs/desktop.png)
 
@@ -43,7 +43,7 @@ Open demo.html locally and inspect English case T02. Next, try two CSVs, a Pytho
 
 ## Paired evaluations
 
-[Python SDK and model adapters](python/README.md) · [Interactive paired report](reports/paired.html) · [Example regression](reports/support.html) · [CI workflow](.github/workflows/model-evaluation.yml) · [Study protocol](docs/WORLD.md)
+[Python SDK and model adapters](python/README.md) · [Interactive paired report](reports/paired.html) · [Example regression](reports/support.html) · [CI workflow](../.github/workflows/static.yml) · [Study protocol](docs/WORLD.md)
 
 Which answers became wrong after a model update? The Python package evaluates a callable or compares two prediction files, checks user-defined regression limits and writes an offline review. No runtime dependencies. The wheel is a private build. There is no public package release.
 
@@ -62,7 +62,7 @@ The **Answer order** study now has a second set of 32 questions from different p
 
 ## Start offline
 
-Download `site/index.html` and open it in a recent desktop browser. If a viewer shows source code, save the HTML file and open it locally. The app includes eight examples and the comparison engine. There is no account, server or model download. The separate Windows x64, Linux x64 and macOS Apple Silicon and Intel desktop ZIPs include this same page. See [desktop instructions and packaging](desktop/README.md).
+Download the [latest offline workspace](https://nabilalharethi.github.io/plotwitness/PlotWitness-Offline.zip), extract the ZIP and open **index.html** in a recent browser. The app includes eight examples and the comparison engine. There is no account, server or model download. From a source checkout, run `npm ci` and then `npm run build` inside `PlotWitness/`. This generates `site/index.html` locally. The v1.0.0 native downloads are historical builds. See [desktop instructions and packaging](desktop/README.md).
 
 ## Check 16 languages
 

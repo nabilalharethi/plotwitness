@@ -12,7 +12,9 @@ Imagine asking an AI when a talk begins. It says **11:15**, which is correct. Bu
 
 1. Open [Evidence review](https://nabilalharethi.github.io/plotwitness/evidence.html). The example opens on **English · H02**.
 2. Compare the sentence marked **Cited** with the one marked **Expected**. Which one gives the start time?
-3. Choose **Follow up** to flag the answer. Select **Export review** to save your decisions to a local file.
+3. Choose **Follow up** to flag the answer. Wait for the local save message, then reopen Evidence and choose **Resume review**. Select **Export review** for a portable copy.
+
+Review recovery stores decisions, a selection and a fingerprint of your input in this browser. Reopen the same data to resume. Study recovery is optional and saves completed tasks. Use **Delete draft** or **Discard session** to clear local progress. [Recovery and privacy](PlotWitness/docs/EVIDENCE.md#local-recovery)
 
 [![PlotWitness highlights the cited line about doors opening at 09:30 and the expected line about the talk starting at 11:15.](PlotWitness/docs/evidence.png)](https://nabilalharethi.github.io/plotwitness/evidence.html)
 
@@ -59,7 +61,11 @@ Browser comparisons run locally. Review exports can contain source text and pred
 
 ## Download
 
-The easiest option is the [offline HTML file](https://github.com/nabilalharethi/plotwitness/releases/download/v1.0.0/PlotWitness-1.0.0-Offline.html). Open **PlotWitness-1.0.0-Offline.html** in a recent browser and select **Evidence** in the toolbar. The examples work without an account, Python or a model download.
+For the latest research changes, [download the offline workspace](https://nabilalharethi.github.io/plotwitness/PlotWitness-Offline.zip). Extract **index.html** and open it in a recent browser. This ZIP updates when the tests on the main branch pass.
+
+### Original v1.0.0 release
+
+The original downloads predate draft recovery. For that snapshot, download the [offline HTML file](https://github.com/nabilalharethi/plotwitness/releases/download/v1.0.0/PlotWitness-1.0.0-Offline.html). Open **PlotWitness-1.0.0-Offline.html** in a recent browser and select **Evidence** in the toolbar. The examples work without an account, Python or a model download.
 
 For the desktop app, open [v1.0.0 on GitHub](https://github.com/nabilalharethi/plotwitness/releases/tag/v1.0.0) and expand **Assets**. Choose the ZIP for your computer and extract the entire folder.
 

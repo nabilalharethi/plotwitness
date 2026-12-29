@@ -102,6 +102,11 @@ def render(rows, demo=False):
     payload = json.dumps(
         {"demo": demo, "rows": rows}, ensure_ascii=False, allow_nan=False
     ).replace("<", "\\u003c")
+    def resource(name):
+        return Path(__file__).with_name(name).read_text(encoding="utf-8")
+
+    template = template.replace("/*DRAFT_STORE*/", resource("draft-store.js"))
+    template = template.replace("%%STUDY%%", resource("study.json").replace("<", "\\u003c"))
     return template.replace("%%FACTS%%", payload)
 
 

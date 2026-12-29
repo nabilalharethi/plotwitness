@@ -31,6 +31,7 @@
     "CITATION.cff"
   ],
   "scripts": {
+    "pretest": "npm run build",
     "test": "node --test test/*.test.js",
     "demo": "node bin/plotwitness.js demo",
     "bench": "node bench/run.js",

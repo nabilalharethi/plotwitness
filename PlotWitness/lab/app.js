@@ -1,5 +1,7 @@
 // PlotWitness Desktop. One view implementation for the lab and exported reports.
 ;(function () {
+  /*DRAFT_STORE*/
+  const storage = draftStore()
   const $ = (id) => document.getElementById(id)
   const all = (q) => [...document.querySelectorAll(q)]
   const put = (id, t) => {
@@ -45,13 +47,39 @@
         const frame = el(dialog, 'iframe')
         frame.title = 'PlotWitness · ' + $(id).textContent
         frame.setAttribute('sandbox', 'allow-scripts allow-downloads')
-        const close = (e) => {
-          if (e.source === frame.contentWindow && e.data === 'pw-close-history')
-            dialog.close()
+        let unsaved = false
+        const protect = (e) => {
+          if (unsaved) {
+            e.preventDefault()
+            e.returnValue = true
+          }
         }
-        window.addEventListener('message', close)
+        const receive = async (e) => {
+          if (e.source !== frame.contentWindow) return
+          if (e.data === 'pw-close-history') return dialog.close()
+          if (id !== 'facts') return
+          if (e.data?.type === 'pw-dirty') unsaved = e.data.value === true
+          if (e.data?.type !== 'pw-draft' || !e.ports[0]) return
+          const reply = e.ports[0]
+          try {
+            reply.postMessage({ result: await storage(e.data.request) })
+          } catch {
+            reply.postMessage({ error: 'Local drafts unavailable' })
+          } finally {
+            reply.close()
+          }
+        }
+        // Escape and Close must use the same guard, including the sandbox.
+        if (id === 'facts')
+          dialog.oncancel = (e) => {
+            e.preventDefault()
+            frame.contentWindow.postMessage('pw-request-close', '*')
+          }
+        window.addEventListener('message', receive)
+        window.addEventListener('beforeunload', protect)
         dialog.onclose = () => {
-          window.removeEventListener('message', close)
+          window.removeEventListener('message', receive)
+          window.removeEventListener('beforeunload', protect)
           dialog.remove()
           $(id).focus()
         }

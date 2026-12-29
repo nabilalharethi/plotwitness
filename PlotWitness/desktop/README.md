@@ -9,7 +9,7 @@ Extract the entire ZIP into its own folder. Keep the executable and supporting f
 | Mac with M-series chip | macOS-AppleSilicon | PlotWitness.app |
 | Mac with Intel chip | macOS-Intel | PlotWitness.app |
 
-This private preview has no Windows publisher certificate. The Mac app is ad hoc signed locally and has no Apple Developer ID or notarization. Linux needs a compatible graphical environment with GTK and Chromium sandbox support. If your system blocks a build, keep OS protections enabled and open the included **PlotWitness.html** in a recent desktop browser. This copy has the same examples and analysis tools. The source archive stores that page under `site/index.html`.
+This private preview has no Windows publisher certificate. The Mac app is ad hoc signed locally and has no Apple Developer ID or notarization. Linux needs a compatible graphical environment with GTK and Chromium sandbox support. If your system blocks a build, keep OS protections enabled and open the included **PlotWitness.html** in a recent desktop browser. This copy has the same examples and analysis tools. Build the current source with `npm ci` and `npm run build` in `PlotWitness/` to generate `site/index.html`.
 
 ## Source review
 

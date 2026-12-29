@@ -2,12 +2,41 @@
 
 from pathlib import Path
 import platform
+import os
+import re
+from contextlib import contextmanager
 import argparse
 import tempfile
 import zipfile
 import subprocess
 import sys
 from package import get_runtime, HERE
+
+
+@contextmanager
+def linux_ci_profile(executable):
+    """Allow Chromium's user namespace sandbox for one temporary test binary."""
+    if not (sys.platform == "linux" and os.environ.get("GITHUB_ACTIONS") == "true"
+            and os.environ.get("PW_CI_PROFILE") == "1"):
+        yield
+        return
+    path = str(executable.resolve())
+    if not re.fullmatch(r"/tmp/tmp[a-zA-Z0-9_]+/electron", path):
+        raise ValueError("Unexpected temporary path")
+    policy = (
+        "abi <abi/4.0>,\n"
+        f"profile pw-test-{os.getpid()} {path} flags=(unconfined) {{\n"
+        "  userns,\n"
+        "}\n"
+    )
+    def profile(action):
+        subprocess.run(["sudo", "-n", "apparmor_parser", action],
+                       input=policy, text=True, check=True)
+    profile("-a")
+    try:
+        yield
+    finally:
+        profile("-R")
 
 
 def main():
@@ -42,9 +71,10 @@ def main():
                 "--disable-gpu",
                 "--disable-dev-shm-usage",
             ]
-        subprocess.run(
-            [sys.executable, HERE / "smoke.py", executable, *extra], check=True
-        )
+        with linux_ci_profile(executable):
+            subprocess.run(
+                [sys.executable, HERE / "smoke.py", executable, *extra], check=True
+            )
 
 
 if __name__ == "__main__":

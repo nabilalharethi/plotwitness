@@ -29,7 +29,11 @@ Each session starts with a random group selected. For a balanced pilot, shuffle 
 
 Primary outcome is each participant’s linked accuracy minus plain accuracy in percentage points. Unit of analysis is a participant. The paired difference moves in 25-point steps with four tasks per layout. Include all complete sessions in accuracy summaries. Secondary outcomes per layout include following incorrect recommendations out of two, rejecting good recommendations out of two, high-confidence errors and median time over uninterrupted tasks. Monitor interruptions separately. Timings include choosing confidence. Browser visibility flags cannot detect all distractions. The on-screen mean includes interruptions.
 
-Run the following command outside the public source tree or supply full paths for the records. The script checks task order, condition, fields and repeated paths. It reports descriptive paired differences and group sizes. It cannot detect renamed duplicate sessions. The bundled tests exercise simulated clicks only.
+Run the following command outside the public source tree or supply full paths for the records. The script checks task order, condition, fields and repeated paths. It reports descriptive paired differences and group sizes. It rejects repeated session IDs, changed copies with the same ID, and duplicate legacy trial records even under different filenames. A new random UUID identifies a session, never a participant. Separate sessions from one person still require a study enrollment check. Identical older exports have no IDs to disambiguate them. Check the original records if a legacy duplicate is flagged.
+
+The versioned task bank lives in [study.json](../python/plotwitness/study.json). The browser and the Python importer use its item order and answer key. Update the protocol identifier when items, scoring or task order change. The importer accepts the original trial-1 records for this protocol and trial-2 records with an explicit matching protocol and session ID.
+
+For shared workstations, leave recovery off. If the study plan allows local recovery, the participant can opt in before starting. Resume from the same browser and device. An incomplete question restarts with its timing marked interrupted. Export the completed session and confirm that the file exists before deleting the local draft. Opening a new session clears the previous session’s saved progress. The bundled tests exercise simulated clicks only.
 
 ```sh
 python research/reviewer.py session-a.json session-b.json
