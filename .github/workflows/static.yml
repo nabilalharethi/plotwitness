@@ -38,10 +38,20 @@ jobs:
         with:
           python-version: '3.12'
       - run: npm ci --ignore-scripts --no-audit --no-fund
-      - run: npm run build
       - run: python -m pip install ./python
       - run: python -m unittest discover -s python/tests -v
       - run: npm test
+      - name: Check recovery in a real browser
+        if: runner.os == 'Linux'
+        run: |
+          python -m pip install playwright==1.62.0
+          python test/recovery_browser.py
+      - name: Check reference model changes
+        if: runner.os == 'Linux'
+        run: |
+          plotwitness-eval examples/world/mini.csv examples/world/e5.csv \
+            --blocks examples/world/blocks.csv --max-losses 1791 --max-drop-pp 0 \
+            --max-slice-drop-pp 0 --min-slice-size 900 --json regression.json
       - name: Launch the desktop build with the pinned Electron runtime
         env:
           PW_CI_PROFILE: "1"
@@ -71,6 +81,11 @@ jobs:
         env:
           PW_REPOSITORY: ${{ github.repository }}
           PW_BASE_URL: ${{ steps.pages.outputs.base_url }}
+      - name: Package a single-file offline workspace from the tested code
+        run: |
+          npm run build
+          zip -j _site/PlotWitness-Offline.zip site/index.html
+          unzip -t _site/PlotWitness-Offline.zip
       - uses: actions/upload-pages-artifact@v3
         with:
           path: PlotWitness/_site

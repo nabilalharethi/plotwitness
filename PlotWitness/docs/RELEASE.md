@@ -1,6 +1,6 @@
-# PlotWitness 1.0.0 private build
+# PlotWitness research build
 
-Start with the prebuilt [offline desktop](../site/index.html) and [Run history](../site/runs.html). The source distribution also includes a [research example](../research/same-score.html), [paper](../research/PlotWitness-Answer-Order-Study.pdf) and [Python guide](../python/README.md). Extract the archive first. Open HTML files in a recent browser with JavaScript enabled.
+Extract the [offline ZIP](https://nabilalharethi.github.io/plotwitness/PlotWitness-Offline.zip) and [Run history](../site/runs.html). The source distribution also includes a [research example](../research/same-score.html), [paper](../research/PlotWitness-Answer-Order-Study.pdf) and [Python guide](../python/README.md). Extract the archive first. Open HTML files in a recent browser with JavaScript enabled.
 
 ## Reproduce the build
 
@@ -22,7 +22,9 @@ npm run build
 npm test
 ```
 
-The manual workflow in .github/workflows/release-check.yml checks for differences from the committed research outputs and web pages. It prints checksums in the job log and has read-only repository permissions. The separate Pages workflow is a deployment operation. Leave it disabled during private review. Use [the desktop instructions](../desktop/README.md) for native packaging.
+[GitHub Actions](../../.github/workflows/static.yml) runs the JavaScript and Python suites and an Electron launch check on Linux, Windows and macOS. Linux also runs the browser recovery test and model comparison. Only a passing main branch build publishes the web app and the latest offline ZIP. The nested workflow examples are inactive in this repository layout. The [desktop instructions](../desktop/README.md) cover native packaging. The v1.0.0 release files are preserved as the original snapshot.
+
+To run the browser checks, install Playwright in the Python environment and run `python test/recovery_browser.py` from the PlotWitness directory after building. The test uses an installed Chrome browser or the Chromium executable specified by `PW_CHROMIUM`. All records are simulated.
 
 ## Research checks
 

@@ -57,3 +57,11 @@ In the UI, the left mark is the first run and the right mark is the second. Filt
 The --max-losses threshold checks pass-to-fail transitions. --max-unsupported counts answers on unanswerable cases only. --max-citation-errors counts key matches with unsupported citation IDs, including incorrect abstention citations. A limit is inclusive. Exit codes are 0 within limits, 1 for an exceeded budget and 2 for an input failure.
 
 For the simulated oversight study, see [the pilot protocol](../research/PROTOCOL.md).
+
+## Local recovery
+
+The current web and source builds use IndexedDB. They keep the selected case index, decisions and a fingerprint of the original dataset. The recovery store does not copy the question text, source text or model responses. No draft is uploaded. Opening the same dataset in the same browser offers **Resume review** or **Discard draft**. Keep the original file unchanged, including row order. The full **Export review** file includes your data, so keep it private.
+
+Use **Delete draft** and confirm to remove a saved copy. This leaves the current decisions open. Making another decision creates a new draft. Exported files remain on your device until you delete them separately. Private browsing, cleared site data and storage restrictions can make recovery unavailable. Export before moving between browsers, addresses, files or devices. If two tabs edit the same saved draft, the later conflicting save stops and warns you to export.
+
+The separate reviewer study has one local recovery slot per protocol. It starts with recovery off. If you opt in, it stores a random session ID, group, task IDs and modes, decisions, confidence, elapsed times and interruption flags. An unfinished task restarts and its timing is marked interrupted. Delete the study draft after you verify your export. See the [study protocol](../research/PROTOCOL.md).

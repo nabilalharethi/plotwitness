@@ -21,4 +21,4 @@ plotwitness-eval = "plotwitness.__main__:main"
 packages = ["plotwitness"]
 
 [tool.setuptools.package-data]
-plotwitness = ["review.html", "history.html", "facts.html"]
+plotwitness = ["review.html", "history.html", "facts.html", "study.json", "draft-store.js"]

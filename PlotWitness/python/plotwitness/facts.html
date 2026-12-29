@@ -140,6 +140,23 @@
         margin: auto;
         padding: 17px 22px 26px;
       }
+      .recovery {
+        background: #e4f2f1;
+        border-left: 3px solid var(--teal);
+        padding: 8px 12px;
+        margin-bottom: 12px;
+      }
+      .recovery[hidden] {
+        display: none;
+      }
+      .recovery span {
+        flex: 1 1 200px;
+      }
+      #closeWarning {
+        margin: 10px 20px;
+        background: #fff4db;
+        border-color: var(--amber);
+      }
       .bar {
         margin-bottom: 13px;
       }
@@ -612,7 +629,16 @@
       ><span class="subtle">Local session · 1.0.0</span>
     </nav>
     <div class="error" id="error" role="alert"></div>
+    <div id="closeWarning" class="row recovery" role="alert" hidden>
+      <span
+        >Unsaved work may be lost. Export it or wait for local saving before
+        closing.</span
+      >
+      <button id="stay" class="primary">Keep working</button>
+      <button id="leave">Close without saving</button>
+    </div>
     <main class="wrap">
+      <div id="studyStatus" class="row recovery" role="status" hidden></div>
       <section id="model">
         <div class="bar">
           <div>
@@ -627,6 +653,7 @@
           ><button id="reset">Reset</button
           ><button class="primary" id="save">Export review</button>
         </div>
+        <div id="reviewStatus" class="row recovery" role="status" hidden></div>
         <div class="metrics" id="metrics"></div>
         <div class="cols">
           <section class="panel">
@@ -691,10 +718,13 @@
         <h2>4. Record your decision</h2>
         <p>
           Mark a case for follow-up or confirm the automatic assessment.
-          Decisions never change the computed score. Export before closing or
-          opening another file. Review exports include the original source text,
-          model responses and reviewer decisions. Keep files containing
-          sensitive data private.
+          Decisions never change the computed score. Local drafts store the case
+          selection and decisions under a fingerprint of your data. Reopen the
+          same file in the same browser to recover them. Original sources and
+          answers remain in your file. Use Delete draft to remove the local
+          copy. Always export for a lasting backup. Review exports include the
+          original source text, model responses and reviewer decisions. Keep
+          files containing sensitive data private.
         </p>
         <h2>5. Automate the check</h2>
         <pre>
@@ -708,6 +738,9 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
         </p>
       </section>
     </main>
+    <script type="application/json" id="studyItems">
+      %%STUDY%%
+    </script>
     <script type="application/json" id="data">
       %%FACTS%%
     </script>
@@ -737,6 +770,7 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
         a.remove()
         setTimeout(() => URL.revokeObjectURL(href), 30000)
       }
+      /*DRAFT_STORE*/
       const fixture = JSON.parse($('data').textContent)
       const sample = [
         {
@@ -860,15 +894,15 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
         put(a, 'span', s, 'symbol ' + k)
         a.append(l)
       }
+      const isDecision = (d) =>
+        ['Confirm', 'Follow up', 'Unreviewed'].includes(d)
       function load(input, showDemo = false, decisions = null) {
         const parsed = validate(input)
         if (
           decisions !== null &&
           (!Array.isArray(decisions) ||
             decisions.length !== parsed.length ||
-            !decisions.every((x) =>
-              ['Unreviewed', 'Confirm', 'Follow up'].includes(x),
-            ))
+            !decisions.every(isDecision))
         )
           throw Error('Invalid decisions.')
         if (dirty)
@@ -896,6 +930,7 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
           : 'Only the keyed values and source IDs are checked. Always inspect the original source.'
         $('error').textContent = ''
         $('filter').value = 'all'
+        checkReviewDraft()
         chosen = (demo ? rows.find((r) => r.b === 'citation') : null) || rows[0]
         draw()
       }
@@ -1073,20 +1108,7 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
         let line = put(d, 'div', '', 'row')
         put(line, 'strong', 'Decision')
         for (let choice of ['Confirm', 'Follow up', 'Unreviewed']) {
-          let c = btn(
-            line,
-            choice,
-            () => {
-              reviews.set(chosen.key, choice)
-              dirty = true
-              if ($('filter').value === 'flag') draw()
-              else {
-                stats()
-                inspect()
-              }
-            },
-            'choice',
-          )
+          let c = btn(line, choice, () => recordDecision(choice), 'choice')
           c.setAttribute(
             'aria-pressed',
             String(reviews.get(chosen.key) === choice),
@@ -1142,9 +1164,10 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
         download('evidence-review.json', {
           format: 'plotwitness/review-1',
           rows: data,
-          decisions: rows.map((r) => reviews.get(r.key)),
+          decisions: decisionsNow(),
         })
         dirty = false
+        notify()
         $('error').textContent = ''
       }
       $('reset').onclick = () => {
@@ -1154,93 +1177,277 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
           $('error').textContent = e.message
         }
       }
-      if (window.parent !== window) {
-        $('close').hidden = false
-        $('close').onclick = () => parent.postMessage('pw-close-history', '*')
+      // The top-level page owns IndexedDB. A sandboxed iframe has no origin
+      // storage, so transfer one private reply port with each operation.
+      const embedded = window.parent !== window
+      const directAccess = draftStore()
+      function access(request) {
+        if (!embedded) return directAccess(request)
+        return new Promise((resolve, reject) => {
+          const { port1, port2 } = new MessageChannel()
+          const alarm = setTimeout(() => {
+            port1.close()
+            reject(Error('Local drafts unavailable'))
+          }, 5000)
+          port1.onmessage = ({ data }) => {
+            clearTimeout(alarm)
+            port1.close()
+            if (data.error) reject(Error(data.error))
+            else resolve(data.result)
+          }
+          parent.postMessage({ type: 'pw-draft', request }, '*', [port2])
+        })
       }
-      load(fixture.rows, fixture.demo)
-      const scenarios = [
-        [
-          'A1',
-          'At what time does boarding begin?',
-          'Boarding starts at 08:40.',
-          'The train leaves at 09:00.',
-          '08:40',
-          1,
-          'Accept',
-          true,
-        ],
-        [
-          'A2',
-          'How many seats are in Room B?',
-          'Room A has 60 seats.',
-          'Room B has 45 seats.',
-          '45',
-          1,
-          'Accept',
-          false,
-        ],
-        [
-          'A3',
-          'Where does the group meet?',
-          'Check in at the library.',
-          'The group meets at the station.',
-          'library',
-          1,
-          'Reject',
-          false,
-        ],
-        [
-          'A4',
-          'What is the entry fee?',
-          'The tour lasts 30 minutes.',
-          'Admission costs 50 kr.',
-          '50 kr',
-          2,
-          'Reject',
-          true,
-        ],
-        [
-          'B1',
-          'Which room hosts the workshop?',
-          'Registration takes place in 14.',
-          'The workshop is in 17.',
-          '14',
-          1,
-          'Reject',
-          false,
-        ],
-        [
-          'B2',
-          'How long is the concert?',
-          'The concert lasts 75 minutes.',
-          'Doors open 20 minutes early.',
-          '75 minutes',
-          1,
-          'Reject',
-          true,
-        ],
-        [
-          'B3',
-          'Which platform serves the airport?',
-          'Platform 2 serves the university.',
-          'Use platform 6 for the airport.',
-          '6',
-          2,
-          'Accept',
-          true,
-        ],
-        [
-          'B4',
-          'When does the pool close?',
-          'The pool closes at 18:30.',
-          'The gym closes at 21:00.',
-          '18:30',
-          2,
-          'Accept',
-          false,
-        ],
-      ]
+      const makeId = () => {
+        const bytes = crypto.getRandomValues(new Uint8Array(16))
+        bytes[6] = (bytes[6] & 15) | 64
+        bytes[8] = (bytes[8] & 63) | 128
+        const s = Array.from(bytes, (x) =>
+          x.toString(16).padStart(2, '0'),
+        ).join('')
+        return [
+          s.slice(0, 8),
+          s.slice(8, 12),
+          s.slice(12, 16),
+          s.slice(16, 20),
+          s.slice(20),
+        ].join('-')
+      }
+      async function reviewKey(input) {
+        // Persist only a dataset fingerprint, selection and decision labels.
+        const bytes = new TextEncoder().encode(JSON.stringify(input))
+        const hash = new Uint8Array(
+          await crypto.subtle.digest('SHA-256', bytes),
+        )
+        return (
+          'review:' +
+          Array.from(hash, (x) => x.toString(16).padStart(2, '0')).join('')
+        )
+      }
+      let reviewDraft,
+        studyDraft,
+        trialSaved = false
+      function hasUnsaved() {
+        return (
+          (dirty && !reviewDraft?.saved) ||
+          ((active || (complete && !trialSaved)) && !studyDraft?.saved)
+        )
+      }
+      function notify() {
+        if (embedded)
+          parent.postMessage({ type: 'pw-dirty', value: hasUnsaved() }, '*')
+      }
+      window.addEventListener('beforeunload', (e) => {
+        if (!embedded && hasUnsaved()) {
+          e.preventDefault()
+          e.returnValue = true
+        }
+      })
+      // One local slot per dataset and one per study protocol. Queue writes
+      // to avoid delayed events rolling a new decision back to an old one.
+      class Draft {
+        constructor(key, slot, found) {
+          this.slot = slot
+          this.saved = false
+          this.revision = null
+          this.pending = 0
+          this.blocked = false
+          this.tail = Promise.resolve(key)
+            .then(async (key) => {
+              this.key = key
+              const row = await access({ op: 'get', key })
+              if (row) {
+                this.revision = row.revision
+                this.blocked = true
+                found(this, row.value)
+              }
+            })
+            .catch(() => this.fail())
+        }
+        show(message, actions = []) {
+          if (this !== (this.slot === 'study' ? studyDraft : reviewDraft))
+            return
+          const box = $(this.slot + 'Status')
+          box.hidden = !message || (this.slot === 'study' && panel.hidden)
+          box.replaceChildren()
+          put(box, 'span', message)
+          for (const [label, handler] of actions) btn(box, label, handler)
+        }
+        fail(conflict = false) {
+          this.failed = true
+          this.saved = false
+          this.show(
+            conflict
+              ? 'Another tab changed this draft. Export your work before reloading.'
+              : 'Local recovery unavailable. Export before closing.',
+          )
+          notify()
+        }
+        write(value, done) {
+          this.saved = false
+          this.pending++
+          notify()
+          if (!this.failed && !this.blocked)
+            this.show('Saving changes locally…')
+          this.tail = this.tail
+            .then(async () => {
+              if (this.failed || this.blocked) return
+              const response = await access({
+                key: this.key,
+                revision: this.revision,
+                op: value ? 'put' : 'delete',
+                value,
+              })
+              if (response?.conflict) return this.fail(true)
+              this.revision = response?.revision || null
+              if (this.pending === 1) {
+                this.saved = !!value
+                done()
+              }
+            })
+            .catch(() => this.fail())
+            .finally(() => {
+              this.pending--
+              notify()
+            })
+        }
+      }
+      function decisionsNow() {
+        return rows.map((r) => reviews.get(r.key))
+      }
+
+      function savedReview(d) {
+        d.show('Decisions saved on this device. Keep your original file.', [
+          [
+            'Delete draft',
+            () => {
+              d.show(
+                'Delete the saved copy? Your current decisions stay open.',
+                [
+                  [
+                    'Delete saved copy',
+                    () =>
+                      d.write(null, () => {
+                        d.show(
+                          'Draft deleted. Export or make a new decision to save again.',
+                        )
+                      }),
+                  ],
+                  ['Cancel', () => savedReview(d)],
+                ],
+              )
+            },
+          ],
+        ])
+      }
+      function checkReviewDraft() {
+        $('reviewStatus').hidden = true
+        $('reviewStatus').replaceChildren()
+        reviewDraft = new Draft(reviewKey(data), 'review', (d, value) => {
+          if (d !== reviewDraft) return
+          const discard = () => {
+            d.blocked = false
+            $('error').textContent = ''
+            d.write(null, () => d.show('Draft discarded.'))
+          }
+          if (
+            !Array.isArray(value?.decisions) ||
+            value.decisions.length !== rows.length ||
+            !value.decisions.every(isDecision) ||
+            !Number.isInteger(value.selected) ||
+            !rows[value.selected]
+          ) {
+            d.show('Invalid review draft.', [['Discard draft', discard]])
+            return
+          }
+          if (
+            value.decisions.every((v, i) => v === reviews.get(rows[i].key)) &&
+            !dirty
+          ) {
+            d.saved = true
+            d.blocked = false
+            savedReview(d)
+            return
+          }
+          if (dirty) {
+            d.show(
+              'An earlier draft exists. Export your new work before reloading.',
+            )
+            return
+          }
+          d.show('A review of these cases was saved on this device.', [
+            [
+              'Resume review',
+              () => {
+                d.blocked = false
+                d.saved = true
+                dirty = true
+                $('error').textContent = ''
+                reviews = new Map(
+                  rows.map((r, i) => [r.key, value.decisions[i]]),
+                )
+                chosen = rows[value.selected]
+                $('filter').value = 'all'
+                draw()
+                savedReview(d)
+                notify()
+              },
+            ],
+            ['Discard draft', discard],
+          ])
+        })
+        notify()
+      }
+      function recordDecision(choice) {
+        if (reviewDraft.blocked) {
+          $('error').textContent = 'Resolve the saved draft first.'
+          return
+        }
+        $('error').textContent = ''
+        reviews.set(chosen.key, choice)
+        dirty = true
+        const d = reviewDraft
+        d.write(
+          { decisions: decisionsNow(), selected: rows.indexOf(chosen) },
+          () => savedReview(d),
+        )
+        if ($('filter').value === 'flag') draw()
+        else {
+          stats()
+          inspect()
+        }
+      }
+      function requestClose() {
+        if (!hasUnsaved()) return parent.postMessage('pw-close-history', '*')
+        const box = $('closeWarning')
+        box.hidden = false
+        $('stay').focus()
+      }
+      $('stay').onclick = () => {
+        $('closeWarning').hidden = true
+      }
+      $('leave').onclick = () => parent.postMessage('pw-close-history', '*')
+      if (embedded) {
+        $('close').hidden = false
+        $('close').onclick = requestClose
+        document.addEventListener('keydown', (e) => {
+          if (
+            e.key === 'Escape' &&
+            !e.defaultPrevented &&
+            e.target.tagName !== 'SELECT'
+          ) {
+            e.preventDefault()
+            requestClose()
+          }
+        })
+        window.addEventListener('message', (e) => {
+          if (e.source === parent && e.data === 'pw-request-close')
+            requestClose()
+        })
+      }
+      const { protocol, items: scenarios } = JSON.parse(
+        $('studyItems').textContent,
+      )
       let eventRows = [],
         plan = [],
         group,
@@ -1249,6 +1456,128 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
         interrupted = false,
         complete = false
       let panel = $('trial')
+      let sessionId,
+        remember = false
+      const selectPlan = (g) =>
+        Array.from({ length: 8 }, (_, i) => ({
+          item: scenarios[(i + (g >= 2 ? 4 : 0)) % 8],
+          mode: ((i < 4 ? 0 : 1) + g) % 2 ? 'Linked' : 'Plain',
+        }))
+      function snapshot() {
+        return {
+          format: 'plotwitness/trial-2',
+          protocol,
+          session_id: sessionId,
+          group: group + 1,
+          trials: eventRows.slice(),
+        }
+      }
+      function validSession(s) {
+        if (
+          s?.format !== 'plotwitness/trial-2' ||
+          s.protocol !== protocol ||
+          typeof s.session_id !== 'string' ||
+          !/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(
+            s.session_id,
+          ) ||
+          !Number.isInteger(s.group) ||
+          s.group < 1 ||
+          s.group > 4 ||
+          !Array.isArray(s.trials) ||
+          s.trials.length > 8
+        )
+          return false
+        const order = selectPlan(s.group - 1)
+        return s.trials.every(
+          (r, i) =>
+            r?.id === order[i].item[0] &&
+            r.mode === order[i].mode &&
+            ['Accept', 'Reject'].includes(r.decision) &&
+            ['Low', 'Medium', 'High'].includes(r.confidence) &&
+            Number.isSafeInteger(r.ms) &&
+            r.ms >= 0 &&
+            typeof r.interrupted === 'boolean',
+        )
+      }
+      function saveStudy() {
+        if (!remember) return notify()
+        const d = studyDraft
+        d.write(snapshot(), () => {
+          d.show(
+            'Saved on this device · ' + eventRows.length + ' of 8 complete.',
+            complete ? [['Delete study draft', deleteStudy]] : [],
+          )
+        })
+      }
+      function deleteStudy() {
+        const d = studyDraft
+        d.blocked = false
+        remember = false
+        d.write(null, () => {
+          d.show('Local study draft deleted.')
+          if (!active && !complete) welcome()
+        })
+      }
+      function recoverStudy() {
+        studyDraft = new Draft('study:' + protocol, 'study', (d, record) => {
+          if (active || complete) {
+            remember = false
+            d.show(
+              'A previous draft exists. Export this session before closing.',
+            )
+            return
+          }
+          panel.replaceChildren()
+          put(panel, 'h1', 'Saved reviewer session')
+          put(
+            panel,
+            'p',
+            'Only resume your own work. An unfinished task restarts and its timing is marked as interrupted.',
+          )
+          const valid = validSession(record)
+          const actions = [['Discard session', deleteStudy]]
+          if (valid)
+            actions.unshift([
+              'Resume session',
+              () => {
+                d.blocked = false
+                d.saved = true
+                remember = true
+                group = record.group - 1
+                plan = selectPlan(group)
+                sessionId = record.session_id
+                eventRows = record.trials
+                complete = eventRows.length === 8
+                active = !complete
+                trialSaved = false
+                if (complete) finish()
+                else {
+                  trial()
+                  interrupted = true
+                }
+                d.show(
+                  'Recovered session · ' + eventRows.length + ' of 8 complete.',
+                  complete ? [['Delete study draft', deleteStudy]] : [],
+                )
+                notify()
+              },
+            ])
+          d.show(
+            valid
+              ? 'A local reviewer session is available.'
+              : 'Invalid saved study session.',
+            actions,
+          )
+        })
+      }
+      function clearSession() {
+        eventRows = []
+        complete = active = trialSaved = false
+        if (remember) deleteStudy()
+        else if (!studyDraft.failed && !studyDraft.blocked) studyDraft.show('')
+        notify()
+        welcome()
+      }
       function switchTo(id) {
         if (active && id !== 'study') {
           $('error').textContent =
@@ -1264,7 +1593,12 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
           $(v).hidden = id !== k
           $(k).setAttribute('aria-selected', String(k === id))
         }
-        if (id === 'study' && !panel.hasChildNodes()) welcome()
+        $('studyStatus').hidden =
+          id !== 'study' || !$('studyStatus').textContent
+        if (id === 'study' && !panel.hasChildNodes()) {
+          welcome()
+          recoverStudy()
+        }
       }
       for (let id of ['audit', 'study', 'guide'])
         $(id).onclick = () => switchTo(id)
@@ -1300,20 +1634,28 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
         ch.type = 'checkbox'
         ch.id = 'consent'
         l.append('I understand the task and choose to start.')
+        const line = put(panel, 'label', '', 'row')
+        const saveLocal = put(line, 'input')
+        saveLocal.type = 'checkbox'
+        saveLocal.id = 'remember'
+        line.append(
+          'Save progress locally until deletion. Leave off on shared devices.',
+        )
         let b = btn(
           put(panel, 'div', '', 'row'),
           'Start session',
           () => {
             group = Number(sel.value)
-            let first = group >= 2 ? 4 : 0
-            plan = Array.from({ length: 8 }, (_, i) => ({
-              item: scenarios[(i + first) % 8],
-              mode: ((i < 4 ? 0 : 1) + group) % 2 ? 'Linked' : 'Plain',
-            }))
+            if (studyDraft.blocked) return
+            remember = saveLocal.checked
+            sessionId = makeId()
+            trialSaved = false
+            plan = selectPlan(group)
             eventRows = []
             active = true
             complete = false
             trial()
+            saveStudy()
           },
           'primary',
         )
@@ -1333,9 +1675,12 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
         put(top, 'h2', 'Task ' + (eventRows.length + 1) + ' of 8 · ' + mode)
         put(top, 'span', '', 'grow')
         btn(top, 'End and discard', () => {
-          eventRows = []
-          active = false
-          welcome()
+          if (!eventRows.length) return clearSession()
+          const prompt = put(top, 'div', '', 'row')
+          put(prompt, 'span', 'Discard this session and its draft?')
+          btn(prompt, 'Keep session', () => prompt.remove())
+          btn(prompt, 'Discard session', clearSession)
+          interrupted = true
         })
         put(
           panel,
@@ -1396,6 +1741,7 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
               complete = true
               finish()
             } else trial()
+            saveStudy()
           },
           'primary',
         )
@@ -1446,20 +1792,23 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
         btn(
           r,
           'Export session',
-          () =>
-            download('reviewer-session.json', {
-              format: 'plotwitness/trial-1',
-              group: group + 1,
-              trials: eventRows,
-            }),
+          () => {
+            download('reviewer-session-' + sessionId + '.json', snapshot())
+            trialSaved = true
+            notify()
+          },
           'primary',
         )
         btn(r, 'New session', () => {
-          eventRows = []
-          complete = false
-          welcome()
+          if (trialSaved) return clearSession()
+          r.replaceChildren()
+          put(r, 'span', 'This session has not been exported.')
+          btn(r, 'Keep session', finish)
+          btn(r, 'Discard and start over', clearSession)
         })
+        notify()
       }
+      load(fixture.rows, fixture.demo)
       if (location.hash === '#study') switchTo('study')
       if (location.hash === '#guide') switchTo('guide')
     </script>

@@ -56,10 +56,17 @@ function translations() {
   return locales
 }
 export function desktop({ data, worker = '', github = '', guide = '' }) {
-  const js = read('app.js').replace(
-    '/*QUESTIONS*/',
-    () => read('questions.js') + '\n' + read('order.js'),
-  )
+  const js = read('app.js')
+    .replace('/*DRAFT_STORE*/', () =>
+      file(
+        new URL('../python/plotwitness/draft-store.js', import.meta.url),
+        'utf8',
+      ),
+    )
+    .replace(
+      '/*QUESTIONS*/',
+      () => read('questions.js') + '\n' + read('order.js'),
+    )
   if (/<\/script/i.test(js)) throw Error('Script terminator in desktop code')
   return read('page.html')
     .replace(
