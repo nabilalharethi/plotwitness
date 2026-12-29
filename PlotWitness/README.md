@@ -4,7 +4,7 @@
 
 PlotWitness is an offline evaluation workspace for developers and researchers. Compare multilingual predictions, inspect model citations and reproduce changes in interactive Vega-Lite and Altair charts. The first example runs in a browser with no account, server or model download.
 
-[User guide](docs/START.md) · [Evidence and limitations](docs/EVIDENCE.md) · [Python SDK](python/README.md) · [Desktop](desktop/README.md) · [Research](research/PlotWitness-Answer-Order-Study.pdf) · [Pilot protocol](research/PROTOCOL.md)
+[Answer Atlas and local research console](research/ATLAS.md) · [User guide](docs/START.md) · [Evidence and limitations](docs/EVIDENCE.md) · [Python SDK](python/README.md) · [Desktop](desktop/README.md) · [Research](research/PlotWitness-Answer-Order-Study.pdf) · [Pilot protocol](research/PROTOCOL.md)
 
 ## Try it in a minute
 

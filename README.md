@@ -6,7 +6,7 @@ PlotWitness is an independent research project by [Nabil Al-Harethi](https://git
 
 Imagine asking an AI when a talk begins. It says **11:15**, which is correct. But the sentence it cites says the doors open at **09:30**. PlotWitness puts the answer, the cited sentence and the supporting evidence side by side so you can see the mistake.
 
-[**Try the example**](https://nabilalharethi.github.io/plotwitness/evidence.html) · [Compare two runs](https://nabilalharethi.github.io/plotwitness/same-score.html) · [Open the full app](https://nabilalharethi.github.io/plotwitness/) · [Download](#download)
+[**Open Answer Atlas**](https://nabilalharethi.github.io/plotwitness/atlas.html) · [Try the example](https://nabilalharethi.github.io/plotwitness/evidence.html) · [Compare two runs](https://nabilalharethi.github.io/plotwitness/same-score.html) · [Open the full app](https://nabilalharethi.github.io/plotwitness/) · [Download](#download)
 
 ## Try it in a minute
 
@@ -28,9 +28,15 @@ I designed a [pilot study](PlotWitness/research/PROTOCOL.md) in which each perso
 
 The separate model experiment below examines what a single accuracy score can hide.
 
+[Explore simulated reviewer scores](https://nabilalharethi.github.io/plotwitness/atlas.html#study) or [run the optional local research console](PlotWitness/research/ATLAS.md#start-a-private-console). The public preview uses 48 generated sessions. The console imports completed study exports into SQLite or PostgreSQL.
+
 ## Preliminary result from a model experiment
 
 **Two runs scored 277 out of 1,024. Only 19 cases were correct in both.**
+
+[![Four bands of correct and incorrect answers with the path for English question B006 highlighted in white.](PlotWitness/docs/atlas.png)](https://nabilalharethi.github.io/plotwitness/atlas.html)
+
+[Open Answer Atlas](https://nabilalharethi.github.io/plotwitness/atlas.html) and choose **Isolate case**. Follow the white line as the correct answer moves. Switch models or select one of 16 languages, then save an SVG figure or a CSV of the underlying cases.
 
 What happens when you change the order of the four answer choices? I tested mT0-small on 64 Belebele reading questions in 16 languages. The passage, question and possible answers stayed the same. I matched the selected answers by their original identity after rotating the choices.
 

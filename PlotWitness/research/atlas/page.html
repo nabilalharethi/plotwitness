@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en" data-server="off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Answer Atlas · PlotWitness</title>
+<meta name="description" content="Trace how two multilingual models answer the same questions in four layouts. Explore individual cases behind identical scores.">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header><div class="wrap mast">
+<div class="brand"><svg viewBox="0 0 42 32" width="38" height="32" fill="none" stroke-width="3" aria-hidden="true"><path stroke="#087e79" d="M1 4C17 4 24 28 41 28M1 10C17 10 24 22 41 22"/><path stroke="#d24c22" d="M1 28C17 28 24 4 41 4M1 22C17 22 24 10 41 10"/></svg> PlotWitness <i>/</i> <span>Atlas</span></div>
+<nav aria-label="Research view"><button id="orderTab" aria-pressed="true">Answer order</button><button id="studyTab" aria-pressed="false">Reviewer study</button></nav>
+<div class="end"><button id="save"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5" aria-hidden="true"><path d="M8 1v9M4 6l4 4 4-4M2 10v4h12v-4"/></svg>Save figure</button><button id="close" hidden>Close</button></div>
+</div></header>
+<noscript>Enable JavaScript to explore the recorded answers.</noscript>
+<main class="wrap">
+<section id="order">
+<div class="intro">
+<div><div class="label"><b>01</b> &nbsp; / &nbsp; Recorded predictions &nbsp; · &nbsp; Belebele</div>
+<h1 id="title">Same score, different answers.</h1>
+<p id="story" aria-live="polite"></p></div>
+<div class="controls"><label>Model<select id="model"><option>mT0-small</option><option>mT0-base</option></select></label>
+<label>Language<select id="language"><option value="">All 16 languages</option></select></label></div>
+</div>
+<div class="plate">
+<div class="chart">
+<div class="chartbar"><h2>Answer paths</h2><span id="amount"></span>
+<button id="lens" aria-pressed="false">Isolate case</button></div>
+<div id="streams"></div>
+<div class="legend" id="legend" aria-label="Highlight outcomes between Layouts 1 and 4"></div>
+</div>
+<aside aria-label="Case inspector">
+<div class="row"><div class="label">Selected case</div><div class="arrows"><button id="prev" aria-label="Previous case">←</button><button id="next" aria-label="Next case">→</button></div></div>
+<div id="detail" aria-live="polite"></div>
+</aside>
+</div>
+<div class="caption"><span>Each band groups cases that followed the same path. The white line traces the selected case. Correct answers run above the gap, wrong answers below. Colors compare layouts 1 and 4.</span>
+<button class="subtle" id="clear">Reset view ↺</button></div>
+<div class="sectionBar"><div><h2>Across languages</h2><p>Each column is one question. Select a square to trace it above.</p></div>
+<div class="controls"><label>Jump to question<select id="question"></select></label><button id="csv">Save CSV</button></div></div>
+<div class="row current"><span id="gridCase"></span><button id="backToTrace" class="subtle">View path ↑</button></div>
+<div id="gridWrap"><table id="grid" aria-label="Answer outcomes by language and question. Use arrow keys to navigate."></table></div>
+<div class="caption"><span id="gridNote"></span><span>Use arrow keys to move between cases.</span></div>
+<details><summary>How to read this experiment</summary>
+<p>The same 64 questions appear in 16 translations. The four answer options rotate one position to the left at each step. A, B, C and D always refer to the original answers. The model picks a displayed position. We convert that position back to the original answer before scoring.</p>
+<p>The four layouts are separate evaluations, not a time series. A case can be wrong in both outer layouts even if it changes from one wrong answer to another. The middle layouts stay visible so you can see those differences in correctness.</p>
+<p>The comparison of the first and fourth layouts was selected after inspecting results. Translations are related observations. These results describe the recorded sample and do not establish overall language performance. Each CSV contains every case for the selected model and language scope, including dimmed cases.</p>
+<div id="plainData"></div></details>
+</section>
+<section id="study" hidden>
+<div class="intro"><div><div class="label"><b>02</b> &nbsp; / &nbsp; Citation highlighting &nbsp; · &nbsp; English pilot</div>
+<h1>When the citation lights up.</h1><p>Does highlighting the cited line help reviewers spot unsupported answers?</p></div>
+<button id="counts">Save counts</button></div>
+<div id="source" role="status"></div>
+<section id="local" hidden>
+<h2>Local research console</h2>
+<div class="controls">
+<label>Terminal access key<input type="password" id="key" autocomplete="off"></label>
+<button id="unlock">Open collection</button><button id="lock" hidden>Lock</button></div>
+<div hidden id="management">
+<div class="controls"><label>Completed trial-2 JSON files<input type="file" id="files" accept=".json" multiple></label>
+<label class="check"><input id="approval" type="checkbox"> I have permission to store these sessions.</label><button id="import">Import batch</button></div>
+<details><summary>Withdraw a session</summary>
+<p>This deletes one stored session. Remove separate exports and backups according to your study plan.</p>
+<div class="controls"><label>Session UUID<input id="sid" autocomplete="off"></label>
+<label class="check"><input id="confirm" type="checkbox"> Delete this session permanently</label><button id="withdraw">Withdraw</button></div></details>
+</div><p role="status" id="notice"></p>
+</section>
+<div id="results">
+<div class="plate"><div class="chart">
+<div class="chartbar"><h2>Paired scores</h2><span id="studyN"></span></div>
+<div id="paired"></div><div id="pairLegend" class="legend"></div>
+</div><aside><div class="label">Linked minus plain</div><div id="estimate"></div></aside></div>
+<div class="caption">One path connects the two scores of a session. Thicker paths represent more sessions. Each layout uses four different tasks. Select a path to see its count.</div>
+<div class="studyGrid">
+<div><h2>Accuracy by question</h2><div id="items"></div></div>
+<div><h2>Review decisions</h2><div id="decisions"></div>
+<p class="muted">Incorrect advice occurs twice per layout. Agreement alone cannot establish that the recommendation changed a decision.</p></div>
+</div>
+<details><summary>Paired counts and study design</summary><div id="pairsTable"></div>
+<p>The mean uses one linked minus plain accuracy difference per complete session. Task order varies across four groups. Interrupted trials count toward accuracy. A session ID identifies a file, and separate enrollment checks are necessary to establish one session per person. The results are descriptive.</p></details>
+</div>
+</section>
+<footer><span>PlotWitness &nbsp; / &nbsp; Independent research by Nabil Al-Harethi</span><span id="foot"></span></footer>
+</main>
+<script type="application/json" id="payload">/*PAYLOAD*/</script>
+<script>/*DRAW*/</script>
+</body></html>

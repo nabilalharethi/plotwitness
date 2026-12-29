@@ -1,3 +1,4 @@
+import { atlasData } from './atlas.js'
 import { attachStudy } from '../src/study.js'
 import { desktop } from '../src/template.js'
 import { build } from 'esbuild'
@@ -237,8 +238,16 @@ copyFileSync(
   output + '/study.pdf',
 )
 copyFileSync('lab/manual.html', output + '/guide.html')
+const draw = await bundle('research/atlas/draw.js')
+const atlasViewer = read('research/atlas/page.html')
+  .replace('/*STYLE*/', () => read('research/atlas/style.css'))
+  .replace('/*PAYLOAD*/', () =>
+    JSON.stringify(atlasData(read)).replaceAll('<', '\\u003c'),
+  )
+  .replace('/*DRAW*/', () => draw.outputFiles[0].text)
+save(output + '/atlas.html', atlasViewer)
 const page = desktop({
-  data: { samples, credits, historyViewer, factsViewer },
+  data: { samples, credits, historyViewer, factsViewer, atlasViewer },
   worker: worker.outputFiles[0].text,
   github,
   guide,
@@ -260,6 +269,7 @@ if (hosted) {
     'evidence.html',
     'guide.html',
     'same-score.html',
+    'atlas.html',
   ]
     .map((t) => '<url><loc>' + base + t + '</loc></url>')
     .join('')
