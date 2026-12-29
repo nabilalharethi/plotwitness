@@ -2,6 +2,8 @@
 
 from pathlib import Path
 import platform
+import stat
+import os
 import argparse
 import tempfile
 import zipfile
@@ -37,6 +39,17 @@ def main():
         else:
             subprocess.run(["unzip", "-qo", archive, "-d", root], check=True)
             executable = root / "electron"
+            # Ubuntu runners restrict unprivileged user namespaces. Reuse
+            # Chrome's system-managed helper in this disposable extraction.
+            # Never elevate the downloaded archive or turn sandboxing off.
+            if os.environ.get("GITHUB_ACTIONS") == "true":
+                helper = Path("/opt/google/chrome/chrome-sandbox")
+                if helper.is_file():
+                    info = helper.stat()
+                    if info.st_uid == 0 and info.st_mode & stat.S_ISUID:
+                        link = root / "chrome-sandbox"
+                        link.unlink(missing_ok=True)
+                        link.symlink_to(helper)
             extra = [
                 "--ozone-platform=headless",
                 "--disable-gpu",
