@@ -17,6 +17,12 @@ In English H02 the answer is 11:15. Both prompts produce that value with source 
 
 Each column covers 64 related cases. Both prompts matched 12 of 48 available values. Both supplied an unsupported response to all 16 translations of the admission price question. The citation check changed which responses qualified as passes. One extra pass on this fixture is insufficient evidence of an improvement from prompting.
 
+### Reading the review
+
+**Matrix** shows the earlier and candidate outcomes from left to right. **List** spells out both outcomes alongside your decision. The selection, filter and decisions carry across views. Click a case or focus it and use the left and right arrow keys to step through the filtered cases.
+
+The response table shows both answers and their source IDs. Below it, the two checks compare the candidate answer and citation independently. In H02, **Cited** shows S1 and **Expected** shows S2. A matching source ID alone does not establish that the answer is correct. If the key accepts several source IDs, the reviewer can see every alternative. Expand **Other source lines** for context.
+
 ### Scope
 
 The 16 translations describe one fictional venue, three keyed facts and one missing fact. The names of the source lines and the order of the facts are fixed. The same small quantized model answers all prompts. The model may exploit position and response constraints. This is a pipeline demonstration. It cannot establish a hallucination rate for a language, a model family or open-ended writing. A missing accepted alias can be a keying error. The source documents and annotations require human review. Review decisions remain separate from automatic scores.

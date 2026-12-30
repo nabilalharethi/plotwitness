@@ -1,22 +1,22 @@
 import { ranks } from './data.js'
 const palettes = {
   coast: [
-    '#fffef9',
-    '#132d3d',
+    '#ffffff',
+    '#1c3045',
     '#4b6270',
     '#d3dedc',
-    '#007c76',
-    '#c44820',
+    '#19776e',
+    '#a54b2b',
     '#6b7b96',
-    '#edf3f1',
+    '#eff3f7',
   ],
   dusk: [
     '#102338',
     '#fffaf0',
     '#c1d5e0',
     '#344e64',
-    '#43dcbd',
-    '#ff9966',
+    '#70c6bb',
+    '#edaa87',
     '#acc1f5',
     '#162f47',
   ],
@@ -138,8 +138,7 @@ export function figure(p) {
       `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" opacity="${o}" stroke-linecap="round" stroke-dasharray="${dash || 'none'}"/>`,
     )
   const ruleAt = (h) => stroke('M40 ' + h + 'H1080', rule, 1)
-  const tag = (x, y, s, c = muted, a = 'start') =>
-    T(x, y, s, 13, c, a, 600, 'monospace', 'letter-spacing="1.15"')
+  const tag = (x, y, s, c = muted, a = 'start') => T(x, y, s, 13, c, a, 600)
   function open(r) {
     const info =
       r.name + ' · ' + r.v.map((v, i) => columns[i] + ' ' + fmt(v)).join(' / ')
@@ -148,27 +147,17 @@ export function figure(p) {
   function close() {
     add('</g>')
   }
-  tag(40, 38, names[kind].toUpperCase(), up)
-  tag(1080, 38, 'PLOTWITNESS    /    FIGURE STUDIO', muted, 'end')
-  y = 93
-  for (const s of wrap(p.title || 'Untitled comparison', 24)) {
-    T(
-      38,
-      y,
-      s,
-      42,
-      ink,
-      'start',
-      400,
-      'Georgia, serif',
-      'letter-spacing="-1.1"',
-    )
-    y += 48
+  tag(40, 29, names[kind].toUpperCase(), muted)
+  tag(1080, 29, 'PlotWitness  /  Figure Studio', muted, 'end')
+  y = 67
+  for (const s of wrap(p.title || 'Untitled comparison', 33)) {
+    T(40, y, s, 28, ink, 'start', 600)
+    y += 34
   }
-  y -= 14
-  for (const s of wrap(p.note, 56)) {
-    T(40, y, s, 18, muted)
-    y += 25
+  y -= 6
+  for (const s of wrap(p.note, 60)) {
+    T(40, y, s, 16, muted)
+    y += 22
   }
   ruleAt(y)
   y += 29

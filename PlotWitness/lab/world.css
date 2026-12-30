@@ -21,7 +21,7 @@
   display: block;
   color: inherit;
   width: 100%;
-  font-size: 10.5px;
+  font-size: 11px;
   letter-spacing: 0;
   font-weight: 650;
   min-height: 33px;
@@ -31,7 +31,7 @@
 }
 .worldStudy #qList th.chosenColumn {
   color: #fff;
-  background: #2c6290;
+  background: #224f77;
 }
 .worldStudy #qList th.chosenColumn button:hover {
   background: #275272;
@@ -48,10 +48,10 @@
 .worldStudy #qRows .miss button {
   font-weight: 500;
   font-size: 12px;
-  color: #99a7b3;
+  color: #647483;
 }
 .worldStudy #qRows .steady button {
-  color: #607d99;
+  color: #4e6378;
 }
 .worldStudy #qRows .miss button:hover,
 .worldStudy #qRows .steady button:hover {
@@ -59,7 +59,7 @@
 }
 .worldStudy #qRows button[tabindex='0'] {
   color: white;
-  background: #2b689d;
+  background: #224f77;
 }
 .worldStudy #qRows .fall,
 .worldStudy #qRows .rise {

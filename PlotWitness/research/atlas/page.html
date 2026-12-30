@@ -11,7 +11,7 @@
 </head>
 <body>
 <header><div class="wrap mast">
-<div class="brand"><svg viewBox="0 0 42 32" width="38" height="32" fill="none" stroke-width="3" aria-hidden="true"><path stroke="#087e79" d="M1 4C17 4 24 28 41 28M1 10C17 10 24 22 41 22"/><path stroke="#d24c22" d="M1 28C17 28 24 4 41 4M1 22C17 22 24 10 41 10"/></svg> PlotWitness <i>/</i> <span>Atlas</span></div>
+<div class="brand"><svg width="16" height="17" viewBox="0 0 16 17" fill="#224f77" aria-hidden="true"><path d="M0 7h4v10H0zM6 0h4v17H6zM12 4h4v13h-4z"/></svg> PlotWitness <span>Atlas</span></div>
 <nav aria-label="Research view"><button id="orderTab" aria-pressed="true">Answer order</button><button id="studyTab" aria-pressed="false">Reviewer study</button></nav>
 <div class="end"><button id="save"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5" aria-hidden="true"><path d="M8 1v9M4 6l4 4 4-4M2 10v4h12v-4"/></svg>Save figure</button><button id="close" hidden>Close</button></div>
 </div></header>
@@ -19,7 +19,7 @@
 <main class="wrap">
 <section id="order">
 <div class="intro">
-<div><div class="label"><b>01</b> &nbsp; / &nbsp; Recorded predictions &nbsp; · &nbsp; Belebele</div>
+<div><div class="label">Recorded predictions · Belebele</div>
 <h1 id="title">Same score, different answers.</h1>
 <p id="story" aria-live="polite"></p></div>
 <div class="controls"><label>Model<select id="model"><option>mT0-small</option><option>mT0-base</option></select></label>
@@ -37,11 +37,11 @@
 <div id="detail" aria-live="polite"></div>
 </aside>
 </div>
-<div class="caption"><span>Each band groups cases that followed the same path. The white line traces the selected case. Correct answers run above the gap, wrong answers below. Colors compare layouts 1 and 4.</span>
-<button class="subtle" id="clear">Reset view ↺</button></div>
+<div class="caption"><span>Each band groups cases that followed the same path. The dark line traces the selected case. Correct answers run above the gap, wrong answers below. Colors compare layouts 1 and 4.</span>
+<button class="subtle" id="clear">Reset view</button></div>
 <div class="sectionBar"><div><h2>Across languages</h2><p>Each column is one question. Select a square to trace it above.</p></div>
 <div class="controls"><label>Jump to question<select id="question"></select></label><button id="csv">Save CSV</button></div></div>
-<div class="row current"><span id="gridCase"></span><button id="backToTrace" class="subtle">View path ↑</button></div>
+<div class="row current"><span id="gridCase"></span><button id="backToTrace" class="subtle">View path</button></div>
 <div id="gridWrap"><table id="grid" aria-label="Answer outcomes by language and question. Use arrow keys to navigate."></table></div>
 <div class="caption"><span id="gridNote"></span><span>Use arrow keys to move between cases.</span></div>
 <details><summary>How to read this experiment</summary>
@@ -51,8 +51,8 @@
 <div id="plainData"></div></details>
 </section>
 <section id="study" hidden>
-<div class="intro"><div><div class="label"><b>02</b> &nbsp; / &nbsp; Citation highlighting &nbsp; · &nbsp; English pilot</div>
-<h1>When the citation lights up.</h1><p>Does highlighting the cited line help reviewers spot unsupported answers?</p></div>
+<div class="intro"><div><div class="label">Citation highlighting · English pilot</div>
+<h1>Citation review</h1><p>Does highlighting the cited line help reviewers spot unsupported answers?</p></div>
 <button id="counts">Save counts</button></div>
 <div id="source" role="status"></div>
 <section id="local" hidden>

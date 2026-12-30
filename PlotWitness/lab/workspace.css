@@ -1,30 +1,30 @@
 /* PlotWitness 1.0 · shared desktop, standalone and replay styles */
 :root {
-  --face: #f6f8fa;
+  --face: #f7f9fa;
   --light: #fff;
   --low: #b6c1cf;
   --black: #243647;
-  --blue: #245d96;
-  --selection: #225f99;
-  --first: #245f9e;
+  --blue: #224f77;
+  --selection: #224f77;
+  --first: #224f77;
   --second: #a04a31;
   --left: 250px;
   --raise: 0 0 0 1px #cad4de;
   --sink: 0 0 0 1px #cbd6e0;
-  --stroke: #dbe3eb;
-  --ink: #24374a;
-  --muted: #60748a;
+  --stroke: #d3dce4;
+  font-variant-numeric: tabular-nums;
+  --ink: #1e3042;
+  --muted: #506478;
   --surface: #fff;
-  --h: #2a5b88;
-  background: #e8eef4;
+  --h: #224f77;
+  background: #f3f5f7;
   color: var(--ink);
   font:
     15px/1.45 'Segoe UI',
-    Inter,
-    Roboto,
+    Arial,
+    system-ui,
     -apple-system,
     BlinkMacSystemFont,
-    Arial,
     sans-serif;
 }
 body,
@@ -48,7 +48,7 @@ textarea,
 select {
   font-family: inherit;
   color: var(--ink);
-  border-radius: 4px;
+  border-radius: 3px;
   box-shadow: none;
 }
 button {
@@ -57,7 +57,7 @@ button {
 }
 button:hover:not(:disabled),
 button.raised:hover:not(:disabled) {
-  background: #e8f1fb;
+  background: #eef3f8;
   color: #144d82;
 }
 button:focus-visible,
@@ -85,7 +85,7 @@ button.raised,
 .inset,
 .raised {
   background: white;
-  border-radius: 4px;
+  border-radius: 3px;
   box-shadow: var(--raise);
 }
 button.raised:active:not(:disabled),
@@ -97,7 +97,7 @@ button.raised[aria-pressed='true'] {
 button.default,
 button.default:hover:not(:disabled) {
   color: white;
-  background: #225f99;
+  background: #224f77;
   box-shadow: none;
 }
 .flexSpace {
@@ -106,8 +106,9 @@ button.default:hover:not(:disabled) {
 #caption,
 .titlebar,
 [dir='rtl'] .titlebar {
-  background: #275d8c;
-  color: white;
+  background: #fff;
+  color: var(--ink);
+  border-bottom: 1px solid var(--stroke);
   height: auto;
   min-height: 44px;
   padding: 0 17px;
@@ -125,12 +126,13 @@ button.default:hover:not(:disabled) {
   display: flex;
   align-items: center;
   gap: 10px;
-  font-size: 17px;
-  letter-spacing: -0.3px;
+  font-size: 16px;
+  padding-inline-end: 14px;
+  border-inline-end: 1px solid #ccd5dc;
 }
 .identity i {
-  width: 27px;
-  height: 27px;
+  width: 16px;
+  height: 17px;
 }
 .identity #projectName {
   display: none;
@@ -153,20 +155,20 @@ button.default:hover:not(:disabled) {
   min-height: 32px;
   font-size: 14px;
   padding: 6px 12px;
-  color: #fff;
+  color: var(--ink);
   text-decoration: none;
 }
 #caption .menu > button:hover,
 #caption .menu > button[aria-expanded='true'] {
-  background: #ffffff24;
+  background: #edf2f7;
 }
 #caption .dropdown {
   padding: 5px;
   background: #fff;
   filter: none;
   border: 1px solid #c8d4e0;
-  box-shadow: 0 6px 16px #04234326;
-  border-radius: 5px;
+  box-shadow: 0 2px 6px #19344a15;
+  border-radius: 3px;
 }
 #caption .dropdown button {
   width: 100%;
@@ -188,9 +190,9 @@ button.default:hover:not(:disabled) {
 }
 #lang {
   min-width: 0;
-  background: #ffffff14;
-  border: 1px solid #ffffff50;
-  color: white;
+  background: #fff;
+  border: 1px solid #a9bac8;
+  color: var(--ink);
   font-size: 13px;
   padding: 3px 4px;
   max-width: 160px;
@@ -201,15 +203,15 @@ button.default:hover:not(:disabled) {
 }
 #caption button:focus-visible,
 #lang:focus-visible {
-  outline-color: white;
+  outline-color: var(--blue);
 }
 .toolbar {
-  padding: 7px 16px;
+  padding: 5px 16px;
   background: var(--face);
   border-bottom: 1px solid #d5dee8;
   box-shadow: none;
   gap: 4px;
-  min-height: 54px;
+  min-height: 46px;
 }
 .toolbar:before,
 .studying .navAct {
@@ -217,16 +219,16 @@ button.default:hover:not(:disabled) {
 }
 .toolbar i,
 #tabs i {
-  width: 19px;
-  height: 19px;
-  color: #28679e;
+  width: 17px;
+  height: 17px;
+  color: #385571;
 }
 .toolbar button {
   color: #364e65;
   font-size: 13px;
   gap: 7px;
-  padding: 7px 10px;
-  min-height: 34px;
+  padding: 6px 9px;
+  min-height: 32px;
 }
 .toolbar button:hover:not(:disabled):not(:active),
 .toolbar button[aria-pressed='true'] {
@@ -283,7 +285,7 @@ button.default:hover:not(:disabled) {
 }
 #explorer {
   padding: 10px;
-  background: #f6f8fa;
+  background: #f7f9fa;
   font-size: 13px;
 }
 #tree {
@@ -322,7 +324,7 @@ fieldset {
   border: 1px solid var(--stroke);
   padding: 10px;
   background: #fff;
-  border-radius: 5px;
+  border-radius: 3px;
 }
 legend {
   font-weight: 600;
@@ -364,7 +366,7 @@ legend {
   flex-wrap: wrap;
   gap: 5px;
   background: #fff;
-  min-height: 41px;
+  min-height: 37px;
   margin: 0;
   padding: 0 14px;
   border-bottom: 1px solid #cbd7e3;
@@ -374,11 +376,11 @@ legend {
 #tabs button[aria-selected='true'] {
   font-weight: 500;
   box-shadow: none;
-  min-height: 41px;
+  min-height: 37px;
   background: none;
-  color: #536a81;
+  color: #405366;
   border: 0;
-  border-bottom: 3px solid transparent;
+  border-bottom: 2px solid transparent;
   position: static;
   padding: 6px 14px;
   margin: 0;
@@ -461,7 +463,7 @@ legend {
   border: none;
   background: white;
   border-radius: 8px;
-  box-shadow: 0 16px 60px #10284352;
+  box-shadow: 0 3px 12px #16304920;
   padding: 0;
   max-height: 94dvh;
 }
@@ -474,7 +476,7 @@ legend {
 }
 #dismiss:before,
 #dismiss:after {
-  background: white;
+  background: var(--ink);
 }
 .dialogContent {
   padding: 18px;
@@ -815,7 +817,7 @@ textarea.inset {
   min-height: 0;
   min-width: 0;
   overflow: auto;
-  padding: 16px;
+  padding: 12px;
   scrollbar-color: #b0becd transparent;
   container-type: inline-size;
 }
@@ -824,8 +826,7 @@ textarea.inset {
   min-height: 100%;
   max-width: 1220px;
   margin: auto;
-  padding: 23px clamp(16px, 2.1vw, 38px) 27px;
-  box-shadow: 0 1px 4px #223a5530;
+  padding: 16px clamp(14px, 1.6vw, 24px) 20px;
   border: 1px solid #dce4ec;
 }
 .studyTitle,
@@ -839,20 +840,19 @@ textarea.inset {
 }
 .studyTitle {
   justify-content: space-between;
-  margin-bottom: 16px;
+  margin-bottom: 12px;
 }
 .studyTitle h1 {
-  font-size: 23px;
-  letter-spacing: -0.45px;
+  font-size: 20px;
   font-weight: 650;
-  color: #265980;
+  color: var(--ink);
   margin: 0 0 2px;
   line-height: 1.26;
 }
 .studyTitle p,
 .resultNote {
   margin: 0;
-  color: #586e83;
+  color: #4c6074;
   font-size: 13px;
   line-height: 1.55;
 }
@@ -1390,7 +1390,7 @@ i svg:has(use[href='#i-app']) {
   stroke: none;
 }
 #dialog .titlebar {
-  background: #275d8c;
+  background: #fff;
 }
 #studyHelp {
   font-size: 13px;
@@ -1455,9 +1455,6 @@ select,
   padding-inline-end: 29px;
   text-overflow: ellipsis;
   cursor: pointer;
-}
-#lang {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m3 6 5 5 5-5' fill='none' stroke='white' stroke-linecap='round' stroke-width='1.8'/%3E%3C/svg%3E");
 }
 [dir='rtl'] #datasets,
 [dir='rtl'] #qMode,

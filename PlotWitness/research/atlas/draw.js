@@ -10,10 +10,10 @@ const letter = (i) => 'ABCD'[i - 1]
 const signed = (n) => (n > 0 ? '+' : '') + (Math.round(n * 10) / 10).toFixed(1)
 const pct = (a, b) => (b ? ((100 * a) / b).toFixed(1) + '%' : '—')
 const outcome = {
-  loss: ['Lost', '#ff8858', '#d35b2d'],
-  gain: ['Gained', '#41dcce', '#05837b'],
-  both: ['Both right', '#ffcf69', '#dea02e'],
-  neither: ['Both wrong', '#92a9d3', '#a7b6cc'],
+  loss: ['Lost', '#af5633', '#ac5131'],
+  gain: ['Gained', '#21796f', '#19776e'],
+  both: ['Both right', '#254e78', '#254e78'],
+  neither: ['Both wrong', '#91a3b4', '#b9c5cf'],
 }
 const studyKey = {
   gain: ['Higher linked', ...outcome.gain.slice(1)],
@@ -49,7 +49,7 @@ function text(
   y,
   label,
   size = 13,
-  fill = '#ecf4ff',
+  fill = '#1e3042',
   anchor = 'middle',
   bold = 450,
 ) {
@@ -68,7 +68,7 @@ function path(points) {
 }
 function canvas(w, h, description, content) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" style="height:auto" role="img" aria-label="${description}"><title>${description}</title>
-  <rect width="100%" height="100%" fill="#101f30"/>${content}</svg>`
+  <rect width="100%" height="100%" fill="#fff"/>${content}</svg>`
 }
 const line = (x, y, d, c, width = 1) =>
   `<path d="M${x} ${y}v${d}" stroke="${c}" stroke-width="${width}"/>`
@@ -133,20 +133,20 @@ function plot() {
     }
     const size = small ? 11 : 13
     labels +=
-      text(x, 21, 'LAYOUT ' + (i + 1), size, '#a9c2d4', 'middle', 600) +
-      text(x, 46, good + ' ✓', small ? 15 : 19, '#fff', 'middle', 600) +
+      text(x, 21, 'LAYOUT ' + (i + 1), size, '#4c6076', 'middle', 600) +
+      text(x, 46, good + ' ✓', small ? 15 : 19, '#1e3042', 'middle', 600) +
       text(
         x,
         h - 16,
         n - good + ' ×',
         small ? 14 : 17,
-        '#cee0f4',
+        '#354c61',
         'middle',
         600,
       )
     marks +=
-      line(x, yTop, good * step, '#dafff4', 3) +
-      line(x, cut + gap, (n - good) * step, '#ced9ee', 3)
+      line(x, yTop, good * step, '#274c50', 3) +
+      line(x, cut + gap, (n - good) * step, '#526478', 3)
     marks += `<path d="M${x} ${cut + 7}v${gap - 14}" stroke="#47627b" stroke-dasharray="2 5"/>`
   }
   for (const g of [...groups].sort((a, b) => b.total - a.total)) {
@@ -164,7 +164,7 @@ function plot() {
     for (let i = stride; i < g.total; i += stride) texture += curve(i)
     art += `<g data-outcome="${g.key}" data-pattern="${g.pattern}" opacity="${dark ? 0.065 : 1}" fill="none">
       <path d="${band}" fill="${tint}" opacity="${alpha}"/>
-      <path d="${texture}" stroke="#0a1a2c" stroke-width="0.6" opacity=".37"/>
+      <path d="${texture}" stroke="#fff" stroke-width="0.6" opacity=".45"/>
       <path d="${curve(0)}" stroke="${tint}" stroke-width=".85"/></g>`
     const label = `${g.pattern
       .split('')
@@ -202,8 +202,8 @@ function trace() {
   const points = g.point(g.cases.indexOf(selected))
   const curve = path(points)
   $('trace').innerHTML = `<g pointer-events="none" fill="none">
-    <path d="${curve}" stroke="#09192c" stroke-opacity=".66" stroke-width="4.3"/>
-    <path d="${curve}" stroke="#fff" stroke-width="2"/>
+    <path d="${curve}" stroke="#fff" stroke-width="5.6"/>
+    <path d="${curve}" stroke="#12273a" stroke-width="2.5"/>
     ${points.map(([x, y]) => `<circle cx="${x}" cy="${round(y)}" r="4.7" fill="#101f30" stroke="#fff" stroke-width="2.2"/>`).join('')}</g>`
 }
 function inspect() {
@@ -424,17 +424,17 @@ function paired() {
     [left, 'PLAIN'],
     [right, 'LINKED'],
   ]) {
-    marks += text(x, 28, title, 13, '#c7d7e6', 'middle', 600)
+    marks += text(x, 28, title, 13, '#40566d', 'middle', 600)
     for (const i of sizes) {
       const size = (x === left ? across : down)(i) * unit
       marks +=
-        line(x, y(i) - size / 2, size, '#edf6ff', 3) +
+        line(x, y(i) - size / 2, size, '#3e5b72', 3) +
         text(
           x + (x === left ? -14 : 14),
           y(i) + 5,
           i + '/4',
           14,
-          '#e1ebff',
+          '#1e3042',
           x === left ? 'end' : 'start',
         )
     }
@@ -469,7 +469,7 @@ function paired() {
     'Session counts between plain and linked scores. Full table below.',
     layers +
       marks +
-      `<g id="pairInfo">${text(w / 2, h - 8, 'Correct decisions out of four', 13, '#d7e6f4')}</g>`,
+      `<g id="pairInfo">${text(w / 2, h - 8, 'Correct decisions out of four', 13, '#40566d')}</g>`,
   )
   $('paired').onclick = (e) => {
     if (e.target.dataset.label)
@@ -605,7 +605,7 @@ $('save').onclick = () => {
     ? $('story').textContent
     : `Linked minus plain accuracy averaged ${signed(stats.mean_paired_difference_pp)} percentage points. Descriptive only.`
   const note = order
-    ? `Upper band = correct. Lower band = wrong. White line = ${selected.id}, ${selected.language}. Colors compare layouts 1 and 4.`
+    ? `Upper band = correct. Lower band = wrong. Dark line = ${selected.id}, ${selected.language}. Colors compare layouts 1 and 4.`
     : 'Each path connects paired scores for one or more sessions. Width represents session count.'
   figure.setAttribute('x', (w - Number(figure.getAttribute('width'))) / 2)
   figure.setAttribute('y', 91)
@@ -628,7 +628,7 @@ $('save').onclick = () => {
             '  ' +
             b.lastChild.textContent,
           14,
-          '#fff',
+          '#1e3042',
           'start',
         )
       )
@@ -638,11 +638,11 @@ $('save').onclick = () => {
     w,
     h + 185,
     'PlotWitness · ' + source,
-    text(24, 30, 'PlotWitness    /    ' + source, 15, '#afd7db', 'start', 600) +
-      text(24, 65, caption, 18, '#fff', 'start', 600) +
+    text(24, 30, 'PlotWitness    /    ' + source, 15, '#425d75', 'start', 600) +
+      text(24, 65, caption, 18, '#1e3042', 'start', 600) +
       figure.outerHTML +
       keys +
-      text(24, h + 157, note, 14, '#bdd0df', 'start'),
+      text(24, h + 157, note, 14, '#465d73', 'start'),
   )
   saveAs(
     'PlotWitness-' + (order ? mode() : stats.source) + '.svg',

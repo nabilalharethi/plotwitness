@@ -2,13 +2,13 @@
 // Inject only the fixed shell. All study content is inserted as text.
 export function reviewer(root, plan, practice) {
   root.innerHTML = `<style>
-*{box-sizing:border-box}body,:host{display:block;margin:0;background:#f6f7f5;font:17px/1.5 Arial,sans-serif;color:#142f3e}
+*{box-sizing:border-box}body,:host{display:block;margin:0;background:#f3f5f7;font:16px/1.5 "Segoe UI",Arial,sans-serif;color:#142f3e}
 main{width:min(710px,96%);margin:2vh auto;background:white;border:1px solid #d5dddd;padding:clamp(16px,4vw,36px);overflow-wrap:anywhere}
-h1{font:normal 30px Georgia,serif;margin:14px 0}p{margin:12px 0}small{font:13px monospace;color:#4e6873}
+h1{font:600 20px/1.32 "Segoe UI",Arial,sans-serif;margin:14px 0}p{margin:12px 0}small{font:13px "Segoe UI",Arial,sans-serif;color:#4e6873}
 #source p{padding:10px;border-left:3px solid #cdd7db;margin:4px 0}.highlight{background:#ffefb0}#source .highlight{border-color:#b8811c}
 #actions{border-top:1px solid #cfdbdf;padding-top:12px;margin:12px 0;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
-button,select{background:white;color:inherit;padding:9px 16px;font:inherit;border:1px solid #91a6b0;border-radius:4px;cursor:pointer}
-button:hover{background:#ecf5f4}.primary,button[aria-pressed=true],button.primary:hover{background:#00675e;color:white}
+button,select{background:white;color:inherit;padding:9px 16px;font:inherit;border:1px solid #91a6b0;border-radius:3px;cursor:pointer}
+button:hover{background:#edf2f7}.primary,button[aria-pressed=true],button.primary:hover{background:#224f77;color:white}
 button:disabled{opacity:.5}label{display:block;margin:12px 0}.line{display:flex;gap:8px;align-items:center;margin:14px 0;flex-wrap:wrap}
 </style><main><small id="status"></small><h1 id="heading"></h1><section id="body"></section><div id="actions"></div></main>`
   const get = (id) => root.querySelector('#' + id)

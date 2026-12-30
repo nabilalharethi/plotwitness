@@ -255,8 +255,8 @@ const studioCSS = read('research/studio/style.css')
 const share = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline';connect-src 'none';base-uri 'none';form-action 'none'"><title>PlotWitness figure</title>
 <style>${studioCSS}
 body{max-width:1120px;margin:12px auto}nav{display:flex;flex-wrap:wrap;gap:6px;padding:12px;height:auto}
-nav button,nav button[aria-pressed=true]{height:auto;border-radius:4px;padding:8px}
-nav button{background:white;border:1px solid #87969a;color:var(--ink)}nav button[aria-pressed=true]{background:#00675e;color:white;border:1px solid #00675e}
+nav button,nav button[aria-pressed=true]{height:auto;border-radius:3px;padding:6px 10px}
+nav button{background:white;border:1px solid #87969a;color:var(--ink)}nav button[aria-pressed=true]{background:var(--accent);color:white;border:1px solid var(--accent)}
 main{display:block;overflow:auto}main svg{width:100%;height:auto;min-width:680px}g[data-row]{cursor:pointer}
 #shareTools{display:flex;gap:8px;margin:0 12px 12px}</style></head>
 <body><nav aria-label="Figure views"></nav><div id="shareTools"><button id="findPatterns" aria-haspopup="dialog">Find patterns</button><button id="resetShare">Reset figure</button></div><main></main>${explorerUI}<script type="application/json" id="payload">/*FIGURE*/</script><script>${shareJS.outputFiles[0].text}</script></body></html>`
