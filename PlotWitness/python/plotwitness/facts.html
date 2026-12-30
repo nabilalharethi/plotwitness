@@ -14,26 +14,27 @@
       }
       body {
         margin: 0;
-        color: #1c3548;
-        background: #edf1f4;
+        color: #1d2c3a;
+        background: #f3f5f7;
         font:
-          14px/1.45 'Segoe UI',
+          14px/1.43 'Segoe UI',
+          Arial,
           system-ui,
           sans-serif;
-        --line: #c9d4db;
-        --nav: #193955;
-        --blue: #165c93;
-        --teal: #08685e;
-        --amber: #92520b;
+        --line: #cdd5dc;
+        --nav: #fff;
+        --blue: #224f77;
+        --teal: #006458;
+        --amber: #963b1f;
       }
       button,
       select {
         font: inherit;
         color: inherit;
         border: 1px solid #afbec8;
-        border-radius: 4px;
+        border-radius: 3px;
         padding: 5px 11px;
-        background: linear-gradient(white, #f3f6f9);
+        background: #fff;
         cursor: pointer;
       }
       button:hover,
@@ -55,7 +56,7 @@
       .primary,
       .primary:hover {
         color: white;
-        background: #165c93;
+        background: var(--blue);
         border-color: #144c77;
       }
       header,
@@ -69,96 +70,103 @@
         gap: 9px;
         flex-wrap: wrap;
       }
+      body {
+        font-variant-numeric: tabular-nums;
+      }
       header {
-        background: var(--nav);
-        color: white;
-        padding: 10px 20px;
-        font-size: 15px;
+        height: 44px;
+        background: white;
+        border-bottom: 1px solid var(--line);
+        padding: 0 20px;
+        gap: 8px;
       }
       header strong {
-        letter-spacing: 0.1px;
+        font-size: 16px;
       }
       header .app {
-        color: #bbdaea;
-        border-left: 1px solid #7790a3;
-        padding-left: 13px;
+        font-weight: 500;
+        color: #465768;
+        border-left: 1px solid var(--line);
+        padding-left: 12px;
         margin-left: 4px;
-      }
-      .grow {
-        flex: 1;
-      }
-      header button {
-        background: #264762;
-        border-color: #557389;
-      }
-      header button:hover {
-        background: #356282;
       }
       .brand {
         display: inline-flex;
         align-items: flex-end;
-        gap: 3px;
-        height: 20px;
+        gap: 2px;
+        height: 17px;
       }
       .brand i {
-        height: 11px;
-        width: 5px;
-        background: #a0e2d5;
+        width: 4px;
+        height: 10px;
+        background: var(--blue);
       }
-      .brand i + i {
-        height: 19px;
+      .brand i:nth-child(2) {
+        height: 17px;
       }
-      .brand i + i + i {
-        height: 15px;
+      .brand i:last-child {
+        height: 13px;
+      }
+      .grow {
+        flex: 1;
+      }
+      button,
+      select {
+        font-size: 13px;
+        line-height: 1.4;
+        min-height: 31px;
       }
       nav {
-        background: #fff;
+        background: #fafbfc;
         border-bottom: 1px solid var(--line);
         padding: 0 20px;
-        gap: 17px;
+        gap: 22px;
       }
       nav button {
-        padding: 10px 2px;
-        background: white;
+        padding: 9px 0 8px;
         border: 0;
-        border-bottom: 3px solid transparent;
+        border-bottom: 2px solid transparent;
         border-radius: 0;
-        color: #466076;
+        color: #455666;
+        background: transparent;
         font-weight: 600;
       }
       nav button[aria-selected='true'] {
         border-bottom-color: var(--blue);
         color: var(--blue);
       }
+      nav button:hover {
+        background: transparent;
+        color: var(--blue);
+      }
       .subtle,
       small {
         font-size: 12px;
-        color: #516b7e;
+        color: #516171;
       }
       .wrap {
-        max-width: 1430px;
+        max-width: 1580px;
         margin: auto;
-        padding: 17px 22px 26px;
+        padding: 14px 20px 10px;
       }
       .recovery {
-        background: #e4f2f1;
+        background: #edf5f2;
         border-left: 3px solid var(--teal);
-        padding: 8px 12px;
-        margin-bottom: 12px;
-      }
-      .recovery[hidden] {
-        display: none;
+        padding: 6px 10px;
+        margin-bottom: 9px;
+        font-size: 13px;
       }
       .recovery span {
         flex: 1 1 200px;
       }
       #closeWarning {
-        margin: 10px 20px;
-        background: #fff4db;
+        background: #fff1e9;
         border-color: var(--amber);
+        margin: 10px 20px;
       }
       .bar {
-        margin-bottom: 13px;
+        margin-bottom: 12px;
+        gap: 7px;
       }
       h1,
       h2,
@@ -167,116 +175,200 @@
         margin: 0;
       }
       h1 {
-        font-size: 21px;
-        letter-spacing: -0.4px;
+        font-size: 20px;
+        line-height: 1.35;
+        font-weight: 600;
       }
       h2 {
-        font-size: 16px;
+        font-size: 15px;
+        line-height: 1.35;
+        font-weight: 600;
       }
       h3 {
         font-size: 13px;
+        font-weight: 600;
       }
       p + p {
-        margin-top: 9px;
+        margin-top: 8px;
       }
       .note {
         font-size: 13px;
-        color: #526b7e;
+        color: #485e70;
+      }
+      #subtitle {
+        margin-top: 2px;
+      }
+      .primary,
+      .primary:hover {
+        font-weight: 600;
+      }
+      .primary:hover {
+        background: #1b405f;
       }
       .panel,
       .metrics {
-        background: white;
+        background: #fff;
         border: 1px solid var(--line);
-        border-radius: 5px;
+        border-radius: 3px;
         overflow: hidden;
+        min-width: 0;
       }
       .metrics {
         display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        margin-bottom: 14px;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        margin-bottom: 12px;
       }
       .metric {
-        border-left: 1px solid var(--line);
-        padding: 11px 16px;
+        padding: 9px 14px;
+        display: grid;
+        grid-template-columns: 1fr auto;
+        align-content: center;
+        align-items: baseline;
+        gap: 2px 6px;
       }
-      .metric:first-child {
-        border: 0;
+      .metric + .metric {
+        border-left: 1px solid var(--line);
+      }
+      .metric h3 {
+        color: #2c4052;
       }
       .metric b {
-        font-size: 24px;
-        line-height: 1.35;
-        display: block;
+        font-size: 20px;
+        line-height: 1.25;
         font-weight: 600;
-        font-variant-numeric: tabular-nums;
       }
       .metric b span {
-        font-size: 15px;
-        color: #658095;
+        font-size: 13px;
+        font-weight: 400;
+        color: #536578;
       }
       .metric small {
-        display: block;
+        grid-column: 1/-1;
       }
       .cols {
         display: grid;
-        grid-template-columns: minmax(430px, 1.14fr) minmax(365px, 1fr);
-        gap: 14px;
+        grid-template-columns: minmax(425px, 0.94fr) minmax(0, 1.06fr);
+        gap: 12px;
         align-items: start;
       }
       .tagline {
-        background: #f7f9fb;
-        padding: 9px 13px;
+        background: #f9fafb;
         border-bottom: 1px solid var(--line);
+        padding: 7px 12px;
+        gap: 8px;
+        min-height: 47px;
       }
-      .tagline select {
-        font-size: 13px;
-        max-width: 185px;
+      #filter {
+        width: auto;
+        max-width: 180px;
+        padding: 4px 7px;
+      }
+      .switch {
+        display: flex;
+        margin-left: 6px;
+      }
+      .switch button,
+      #moves button {
+        padding: 4px 10px;
+        min-height: 29px;
+      }
+      .switch button:first-child {
+        border-radius: 3px 0 0 3px;
+      }
+      .switch button:last-child {
+        border-radius: 0 3px 3px 0;
+        margin-left: -1px;
+      }
+      .switch button[aria-pressed='true'],
+      .choice[aria-pressed='true'] {
+        background: #e8eff6;
+        border-color: var(--blue);
+        color: #163d60;
+        position: relative;
+        font-weight: 600;
+        z-index: 1;
+      }
+      #moves {
+        display: flex;
+        gap: 5px;
+      }
+      #moves button {
+        font-size: 15px;
+        line-height: 1;
+      }
+      #selectedId {
+        word-break: break-word;
       }
       .scroll {
         overflow: auto;
-        max-height: 535px;
-        min-height: 110px;
+        max-height: clamp(336px, calc(100dvh - 386px), 502px);
+        min-height: 93px;
+        scroll-padding-top: 34px;
       }
       table {
-        border-collapse: separate;
-        border-spacing: 0;
-        font-size: 13px;
         width: 100%;
+        border-spacing: 0;
+        border-collapse: separate;
+        font-size: 13px;
         text-align: left;
       }
       th,
       td {
         font-variant-numeric: tabular-nums;
-        padding: 3px 9px;
-        border-bottom: 1px solid #e1e8ed;
+        padding: 2px 8px;
+        border-bottom: 1px solid #e1e6ea;
       }
       thead th {
-        background: #f4f7fa;
-        color: #506879;
-        font-size: 12px;
+        background: #f1f4f6;
         position: sticky;
         top: 0;
-        padding: 7px 9px;
         z-index: 2;
+        padding: 6px 9px;
+        color: #455867;
+        font-size: 12px;
+        font-weight: 600;
       }
-      tbody th {
-        font-weight: 500;
-        min-width: 100px;
-        border-right: 1px solid #e1e8ed;
+      #matrix th:first-child {
         position: sticky;
         left: 0;
+        min-width: 102px;
+        max-width: 175px;
+        overflow-wrap: anywhere;
+        padding-left: 13px;
+      }
+      #matrix thead th:first-child {
+        z-index: 3;
+      }
+      #matrix thead th {
+        white-space: nowrap;
+      }
+      #matrix tbody th {
+        border-right: 1px solid #e1e6ea;
+        font-weight: 500;
+      }
+      #matrix tbody tr > * {
         background: #fff;
       }
-      tr:last-child td,
-      tr:last-child th {
-        border-bottom: 0;
+      #matrix tbody tr:nth-child(even) > * {
+        background: #fafbfc;
       }
-      td,
-      thead th:not(:first-child) {
+      #matrix tbody tr:hover > * {
+        background: #f0f4f7;
+      }
+      #matrix tbody tr.selected > * {
+        background: #e6eef7;
+      }
+      #matrix tbody tr.selected th {
+        box-shadow: inset 3px 0 var(--blue);
+        font-weight: 600;
+        color: #193e60;
+      }
+      #matrix td,
+      #matrix th:not(:first-child) {
         text-align: center;
       }
-      .selected th,
-      .selected td {
-        background: #eaf3fb;
+      #matrix tbody tr:last-child > * {
+        border-bottom: 0;
       }
       .pair {
         display: flex;
@@ -285,154 +377,278 @@
         justify-content: center;
         border: 1px solid transparent;
         background: transparent;
-        padding: 2px 3px;
+        padding: 1px 3px;
         margin: auto;
         width: 100%;
-        min-width: 56px;
+        min-width: 50px;
+        min-height: 24px;
+      }
+      .pair:hover {
+        border-color: #7992a8;
+        background: #f8fafc;
       }
       .pair[aria-pressed='true'] {
-        border-color: #144f7e;
-        box-shadow: 0 0 0 1px #144f7e;
+        border-color: var(--blue);
+        box-shadow: inset 0 0 0 1px var(--blue);
+        background: #fff;
       }
       .symbol {
-        display: inline-block;
         font:
-          bold 12px/20px ui-monospace,
+          600 12px/18px ui-monospace,
           monospace;
         text-align: center;
-        min-width: 24px;
+        min-width: 22px;
         border-radius: 2px;
+        display: inline-block;
       }
       .supported,
       .abstained {
-        background: #c9eee4;
-        color: #065c4e;
+        background: #dceee9;
+        color: #035a4d;
       }
       .citation {
-        background: #f8dfaf;
-        color: #7f4706;
+        background: #f7e3d8;
+        color: #843218;
       }
       .mismatch {
-        background: #f5d6d5;
-        color: #8c2f35;
+        background: #f5eae6;
+        color: #783921;
       }
-      .unanswerable {
-        background: #ddd8f4;
-        color: #503b85;
-      }
+      .unanswerable,
       .missed {
-        background: #dde7f0;
-        color: #335675;
+        background: #e5e9ed;
+        color: #3c5165;
       }
       .legend {
         display: flex;
-        gap: 8px 12px;
+        gap: 6px 13px;
         flex-wrap: wrap;
         border-top: 1px solid var(--line);
-        padding: 11px 12px;
+        padding: 9px 12px;
         font-size: 12px;
+        color: #485967;
+      }
+      .legend strong {
+        font-weight: 600;
       }
       .legend .symbol {
-        margin-right: 4px;
-        min-width: 19px;
+        margin-right: 5px;
+        min-width: 18px;
+      }
+      #matrix.listing th,
+      #matrix.listing td {
+        white-space: nowrap;
+        text-align: left;
+      }
+      #matrix.listing .pair {
+        justify-content: flex-start;
+        min-width: 42px;
+        width: auto;
+        padding-inline: 5px;
+        margin: 0;
+        color: var(--blue);
+        font-weight: 600;
+      }
+      #matrix.listing tr {
+        cursor: pointer;
+      }
+      #matrix.listing .decisionState {
+        color: #495e6d;
+        font-size: 12px;
       }
       .inside {
-        padding: 16px 17px;
+        padding: 13px 15px;
       }
       .eyebrow {
-        font-size: 11px;
-        text-transform: uppercase;
-        letter-spacing: 1px;
-        font-weight: 650;
-        color: #5d7180;
-        margin-bottom: 5px;
+        font-size: 12px;
+        color: #516578;
+        font-weight: 600;
+        margin-bottom: 3px;
       }
       .question {
-        font-size: 18px;
+        font-size: 17px;
+        line-height: 1.35;
         font-weight: 600;
-        margin-bottom: 9px;
+        margin-bottom: 12px;
+        overflow-wrap: anywhere;
+        text-align: start;
+      }
+      .runBox {
+        border: 1px solid var(--line);
+        border-radius: 2px;
+        overflow: auto;
+      }
+      .runs {
+        table-layout: fixed;
+      }
+      .runs th,
+      .runs td {
+        text-align: left;
+        padding: 7px 10px;
         overflow-wrap: anywhere;
       }
-      .source {
+      .runs th:first-child {
+        width: 23%;
+      }
+      .runs th:nth-child(3) {
+        width: 17%;
+      }
+      .runs th:last-child {
+        width: 29%;
+      }
+      .runs tbody th {
+        font-weight: 500;
+      }
+      .runs td:nth-child(2) {
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .runs td:nth-child(3) {
+        font-family: ui-monospace, monospace;
+      }
+      .runs tr:last-child td,
+      .runs tbody tr:last-child th {
+        border: 0;
+      }
+      .runs tbody tr:last-child {
+        background: #fbfcfd;
+      }
+      .result {
+        font-size: 12px;
+        font-weight: 600;
+        padding: 2px 6px;
+        display: inline-block;
+        border-radius: 2px;
+      }
+      .evidenceTitle {
+        margin-top: 15px;
+        font-size: 15px;
+      }
+      .checks {
+        margin: 5px 0 10px;
         display: flex;
-        gap: 11px;
+        gap: 6px 18px;
+        font-size: 13px;
+        flex-wrap: wrap;
+      }
+      .checks .ok,
+      .source.good strong {
+        color: var(--teal);
+      }
+      .checks .wrong,
+      .source.bad strong {
+        color: var(--amber);
+      }
+      .checks .ok:before {
+        content: '✓ ';
+        font-weight: 700;
+      }
+      .checks .wrong:before {
+        content: '× ';
+        font-weight: 700;
+      }
+      .checks strong {
+        font-weight: 600;
+      }
+      .accepted {
+        margin: 0 0 8px;
+        color: #45596b;
+        font-size: 13px;
+      }
+      .accepted b {
+        margin-left: 8px;
+        color: #1c2a38;
+        font-size: 14px;
+      }
+      .references {
+        border: 1px solid var(--line);
+        border-radius: 2px;
+        overflow: hidden;
+      }
+      .source {
+        display: grid;
+        grid-template-columns: minmax(78px, 17%) minmax(34px, 10%) minmax(
+            0,
+            1fr
+          );
+        gap: 10px;
         align-items: baseline;
-        padding: 10px 9px;
-        border: 1px solid #dfe6eb;
-        margin-bottom: 5px;
-        border-radius: 4px;
+        padding: 10px 11px;
+        border-left: 3px solid #aebac4;
+        overflow-wrap: anywhere;
+      }
+      .source + .source {
+        border-top: 1px solid #d5dfe3;
       }
       .source.good {
-        background: #edf9f5;
-        border-color: #8ec9b8;
+        background: #eff7f4;
+        border-left-color: var(--teal);
       }
       .source.bad {
-        background: #fff8ea;
-        border-color: #e4bf81;
+        background: #fcf1ec;
+        border-left-color: var(--amber);
+      }
+      .source strong {
+        font-size: 13px;
+        font-weight: 600;
       }
       .source b,
       .id {
         font:
           600 13px ui-monospace,
           monospace;
-        color: #305574;
+        color: #344b60;
       }
       .source span {
-        flex: 1;
-        overflow-wrap: anywhere;
+        color: #172834;
+        line-height: 1.45;
+        text-align: start;
       }
-      .source small {
-        font-weight: 600;
-      }
-      .source.good small {
-        color: var(--teal);
-      }
-      .source.bad small {
-        color: var(--amber);
-      }
-      .key {
-        margin: 13px 0 15px;
+      .otherLines {
+        margin: 9px 0;
         font-size: 13px;
       }
-      .runs {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
-        margin-bottom: 17px;
+      .otherLines summary {
+        color: var(--blue);
+        cursor: pointer;
       }
-      .version {
-        border: 1px solid var(--line);
-        border-radius: 4px;
-        padding: 12px;
-        min-width: 0;
-        overflow-wrap: anywhere;
+      .otherLines .source {
+        margin-top: 6px;
+        background: #f7f9fa;
       }
-      .version b {
-        display: block;
-        font-size: 20px;
-        margin: 6px 0;
+      .decisions {
+        border-top: 1px solid #dce2e7;
+        padding-top: 12px;
+        margin-top: 12px;
+        gap: 6px;
       }
-      .version .label {
-        display: inline-block;
-        font-size: 12px;
-        padding: 3px 7px;
-        font-weight: 600;
-        border-radius: 3px;
+      .decisions strong {
+        margin-right: 6px;
+        font-size: 13px;
       }
       .callout {
-        border-left: 3px solid #3773a0;
-        background: #f1f6fa;
         font-size: 13px;
-        padding: 10px 12px;
-        margin: 12px 0 0;
+        color: #465c6a;
+        line-height: 1.44;
+        margin: 10px 0 0;
       }
       .foot {
         padding: 10px 0;
+        font-size: 12px;
       }
       .error {
-        color: #8f2424;
-        background: #fff3f1;
+        color: #872a16;
+        background: #fff2ec;
       }
+      button:focus-visible,
+      select:focus-visible,
+      a:focus-visible,
+      summary:focus-visible,
+      .scroll:focus-visible {
+        outline: 2px solid var(--blue);
+        outline-offset: 1px;
+      }
+
       .article {
         max-width: 850px;
         margin: 0 auto;
@@ -483,11 +699,7 @@
         color: #183852;
         padding: 2px;
       }
-      .choice[aria-pressed='true'] {
-        background: #e3f0fa;
-        border-color: #145c94;
-        box-shadow: 0 0 0 1px #145c94;
-      }
+
       .flag {
         margin-left: auto;
         font-size: 11px;
@@ -523,101 +735,234 @@
         text-align: center;
         color: #5a7184;
       }
-      @media (max-width: 900px) {
+      @media (max-width: 1180px) {
         .wrap {
-          padding: 14px 12px;
-        }
-        .cols {
-          grid-template-columns: 1fr;
-        }
-        .metrics {
-          grid-template-columns: 1fr 1fr;
+          padding: 12px;
         }
         .metric {
-          border-bottom: 1px solid var(--line);
-          padding: 8px 12px;
+          padding: 8px 11px;
+        }
+        .metric h3 {
+          font-size: 12px;
         }
         .metric b {
-          font-size: 20px;
+          font-size: 19px;
+        }
+        .tagline {
+          gap: 6px;
+          padding: 7px 9px;
+        }
+        .switch {
+          margin-left: 1px;
+        }
+        .tagline button {
+          padding: 4px 8px;
+        }
+        #filter {
+          font-size: 12px;
+          max-width: 150px;
+        }
+        .cols {
+          grid-template-columns: minmax(410px, 0.95fr) minmax(0, 1.05fr);
+        }
+        #matrix th,
+        #matrix td {
+          padding-inline: 5px;
+        }
+        .inside {
+          padding: 12px;
+        }
+      }
+      @media (max-width: 950px) {
+        .cols {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .cols > section:nth-child(2) {
+          grid-row: 1;
+        }
+        .metrics {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .metric:nth-child(n + 3) {
+          border-top: 1px solid var(--line);
+        }
+        .metric:nth-child(3) {
+          border-left: 0;
         }
         .scroll {
-          max-height: 310px;
+          max-height: 390px;
         }
         nav {
           gap: 12px;
           padding: 0 12px;
-          font-size: 13px;
+        }
+        header {
+          padding: 0 12px;
         }
         .article {
-          padding: 17px;
+          padding: 16px;
         }
         .bar button {
           font-size: 13px;
         }
-        header {
-          padding: 10px 12px;
-        }
-        .bar .grow {
+      }
+      @media (max-width: 700px) {
+        .bar .grow,
+        nav .subtle {
           display: none;
         }
         .bar > div:first-child {
           width: 100%;
         }
-        nav .subtle {
+        h1 {
+          font-size: 18px;
+        }
+        .metric small {
           display: none;
+        }
+        .metric {
+          padding: 7px 9px;
         }
         header .app {
           font-size: 13px;
         }
-        th,
-        td {
-          padding: 3px 5px;
+        .tagline select {
+          margin-left: auto;
         }
       }
-      @media (max-width: 490px) {
-        .article .runs {
-          grid-template-columns: 1fr;
+      @media (max-width: 530px) {
+        .wrap {
+          padding: 10px 8px;
         }
         nav {
-          gap: 9px;
+          gap: 12px;
         }
         nav button {
           font-size: 12px;
         }
-        .source {
-          flex-wrap: wrap;
+        header .app {
+          margin: 0;
+          padding-left: 8px;
         }
-        .source span {
-          min-width: 65%;
+        header {
+          gap: 6px;
+          font-size: 14px;
+        }
+        .bar {
+          gap: 6px;
+          margin-bottom: 9px;
+        }
+        .bar button {
+          padding: 5px 9px;
+        }
+        .metrics {
+          margin-bottom: 9px;
+        }
+        .metric {
+          display: block;
+        }
+        .metric h3 {
+          font-size: 12px;
+        }
+        .metric b {
+          font-size: 17px;
+        }
+        .inside {
+          padding: 11px;
         }
         .tagline {
+          min-height: 43px;
           gap: 6px;
         }
-        .metric small {
-          font-size: 11px;
+        .runs {
+          font-size: 12px;
+        }
+        .runs th,
+        .runs td {
+          padding: 6px 4px;
+        }
+        .runs th:first-child {
+          width: 26%;
+        }
+        .runs th:nth-child(3) {
+          width: 18%;
+        }
+        .runs td:nth-child(2) {
+          font-size: 13px;
+        }
+        .result {
+          font-size: 12px;
+          padding: 1px 3px;
+        }
+        .question {
+          font-size: 16px;
+        }
+        .source {
+          padding: 8px;
+          grid-template-columns: minmax(65px, auto) minmax(28px, 1fr);
+        }
+        .source strong {
+          font-size: 12px;
+        }
+        .source span {
+          grid-column: 1/-1;
+        }
+        .source b {
+          font-size: 12px;
+        }
+        .decisions {
+          gap: 4px;
+        }
+        .decisions strong {
+          flex-basis: 100%;
+        }
+        .decisions button {
+          padding: 5px 8px;
+          font-size: 12px;
         }
         .article td,
         .article th {
-          padding: 5px;
+          padding: 6px;
         }
-        .inside {
-          padding: 14px;
+        #matrix th:first-child {
+          min-width: 82px;
+          padding-left: 7px;
+          font-size: 12px;
         }
-        .version {
-          padding: 9px;
-        }
-        .metric {
-          padding: 8px;
+        #matrix th,
+        #matrix td {
+          padding-inline: 3px;
         }
         .pair {
-          min-width: 51px;
+          min-width: 43px;
+        }
+        .symbol {
+          min-width: 18px;
+        }
+        #filter {
+          max-width: 134px;
+        }
+      }
+      @media (max-width: 390px) {
+        .tagline .grow {
+          display: none;
+        }
+        .tagline #casePosition {
+          margin-left: auto;
+        }
+        .tagline #filter {
+          margin-left: 0;
+          max-width: 100%;
+        }
+        .checks {
+          column-gap: 9px;
         }
       }
     </style>
   </head>
   <body>
     <header>
-      <span class="brand"><i></i><i></i><i></i></span
+      <span class="brand" aria-hidden="true"><i></i><i></i><i></i></span
       ><strong>PlotWitness</strong><span class="app">Evidence review</span
       ><span class="grow"></span><button id="close" hidden>Close</button>
     </header>
@@ -658,18 +1003,29 @@
         <div class="cols">
           <section class="panel">
             <div class="tagline">
-              <h2>Case matrix</h2>
+              <h2>Cases</h2>
+              <span id="count" class="subtle"></span>
+              <div class="switch" role="group" aria-label="Case display">
+                <button id="gridMode" aria-pressed="true">Matrix</button>
+                <button id="listMode" aria-pressed="false">List</button>
+              </div>
               <span class="grow"></span
-              ><select id="filter" aria-label="Filter by outcome"></select
-              ><span id="count" class="subtle"></span>
+              ><select id="filter" aria-label="Filter by outcome"></select>
             </div>
-            <div class="scroll" id="matrix"></div>
+            <div
+              class="scroll"
+              id="matrix"
+              role="region"
+              aria-label="Review cases"
+              tabindex="0"
+            ></div>
             <div class="legend" id="legend"></div>
           </section>
           <section class="panel">
             <div class="tagline">
-              <h2 id="selectedId">Case</h2>
+              <h2 id="selectedId" aria-live="polite">Case</h2>
               <span class="grow"></span>
+              <span id="casePosition" class="subtle"></span>
               <div id="moves">
                 <button id="prev" aria-label="Previous case">←</button>
                 <button id="next" aria-label="Next case">→</button>
@@ -690,10 +1046,13 @@
         <h2>1. Read one pair</h2>
         <p>
           The left symbol represents the earlier run and the right symbol
-          represents the candidate. A green check requires both the expected
+          represents the candidate. A check mark requires both the expected
           answer and an accepted source ID. A correct answer with a bad citation
           is marked C. Select a case to compare the cited sentence with the
-          expected one.
+          expected one. Use List to read both outcomes and your decision in
+          words. Use the left and right arrow keys on a case to step through the
+          filtered set. A citation match means the ID appears in the key. It
+          does not validate the answer.
         </p>
         <h2>2. Bring your own examples</h2>
         <p>
@@ -889,6 +1248,7 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
       }
       for (let [k, x] of Object.entries(choices))
         $('filter').add(new Option(x, k))
+      put($('legend'), 'strong', 'Earlier → Candidate')
       for (let [k, [s, l]] of Object.entries(kinds)) {
         let a = put($('legend'), 'span')
         put(a, 'span', s, 'symbol ' + k)
@@ -971,6 +1331,14 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
           put(a, 'small', k)
         }
       }
+      let listMode = false
+      for (const id of ['gridMode', 'listMode']) {
+        $(id).onclick = () => {
+          listMode = id === 'listMode'
+          draw()
+          revealSelection()
+        }
+      }
       function draw() {
         stats()
         let f = $('filter').value
@@ -992,6 +1360,16 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
         const keys = [...new Set(visible.map((r) => r.id))],
           langs = [...new Set(visible.map((r) => r.lang))],
           idx = new Map(visible.map((r) => [r.key, r]))
+        const dense = keys.length > 20 || keys.length * langs.length > 10000
+        const showList = listMode || dense
+        $('gridMode').disabled = dense
+        $('gridMode').title = dense
+          ? 'Use the list for very wide sets of cases.'
+          : 'Group by language'
+        $('gridMode').setAttribute('aria-pressed', String(!showList))
+        $('listMode').setAttribute('aria-pressed', String(showList))
+        m.classList.toggle('listing', showList)
+        $('legend').hidden = showList
         if (!visible.length) {
           put(m, 'div', 'No cases match this filter.', 'none')
           inspect()
@@ -999,11 +1377,16 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
         }
         let t = put(m, 'table'),
           head = t.createTHead().insertRow()
-        let compact = keys.length > 20 || keys.length * langs.length > 10000
-        for (let h of compact
-          ? ['Language', 'Case', 'Earlier → Candidate']
-          : ['Language', ...keys])
-          put(head, 'th', h)
+        const headings = showList
+          ? ['Language', 'Case', 'Earlier', 'Candidate', 'Decision']
+          : ['Language', ...keys]
+        for (const h of headings) put(head, 'th', h).scope = 'col'
+        t.setAttribute(
+          'aria-label',
+          showList
+            ? 'Case outcomes and decisions'
+            : 'Outcomes by language and case, earlier then candidate',
+        )
         let body = t.createTBody()
         let cell = (tr, v) => {
           let td = tr.insertCell()
@@ -1017,35 +1400,120 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
             () => {
               chosen = v
               inspect()
+              if (window.matchMedia?.('(max-width: 950px)').matches) {
+                $('selectedId').scrollIntoView({ block: 'start' })
+              }
             },
             'pair',
           )
           b.dataset.key = v.key
-          for (let s of [v.a, v.b]) put(b, 'span', kinds[s][0], 'symbol ' + s)
+          if (showList) {
+            b.textContent = v.id
+            for (const result of [v.a, v.b]) {
+              const item = tr.insertCell()
+              put(item, 'span', kinds[result][1], 'result ' + result)
+            }
+            put(tr, 'td', reviews.get(v.key), 'decisionState')
+            tr.onclick = (event) => {
+              if (!b.contains(event.target)) b.click()
+            }
+          } else {
+            for (let s of [v.a, v.b]) put(b, 'span', kinds[s][0], 'symbol ' + s)
+          }
           b.title =
             v.lang + ' ' + v.id + ' · ' + kinds[v.a][1] + ' → ' + kinds[v.b][1]
           b.setAttribute('aria-label', b.title)
         }
-        if (compact) {
+        if (showList) {
           for (let v of visible) {
             let tr = body.insertRow()
-            put(tr, 'th', v.lang)
-            put(tr, 'td', v.id)
+            put(tr, 'th', v.lang).scope = 'row'
             cell(tr, v)
           }
         } else
           for (let l of langs) {
             let tr = body.insertRow()
-            put(tr, 'th', l)
+            put(tr, 'th', l).scope = 'row'
             for (let id of keys) cell(tr, idx.get(JSON.stringify([l, id])))
           }
         inspect()
+      }
+      function sourceComparison(d, r) {
+        const cite = clean(r.after.cite)
+        const answer = clean(r.after.answer)
+        const accepted = r.accepted.length ? r.accepted : ['UNKNOWN']
+        const expected = r.evidence.length ? r.evidence : ['NONE']
+        const matched = expected.includes(cite)
+        const agrees = accepted.includes(answer)
+        const checks = put(d, 'div', '', 'checks')
+        put(
+          checks,
+          'strong',
+          agrees ? 'Answer matches' : 'Answer mismatch',
+          agrees ? 'ok' : 'wrong',
+        )
+        put(
+          checks,
+          'strong',
+          matched ? 'Citation matches' : 'Citation mismatch',
+          matched ? 'ok' : 'wrong',
+        )
+        const key = put(d, 'div', '', 'accepted')
+        put(
+          key,
+          'span',
+          r.accepted.length ? 'Accepted answer' : 'Expected abstention',
+        )
+        put(key, 'b', accepted.join(' / ')).dir = 'auto'
+        const lines = put(d, 'div', '', 'references')
+        lines.setAttribute('role', 'group')
+        lines.setAttribute(
+          'aria-label',
+          'Candidate citation and expected evidence',
+        )
+        function line(parent, label, k, state) {
+          const el = put(parent, 'div', '', 'source ' + state)
+          put(el, 'strong', label)
+          put(el, 'b', k).dir = 'auto'
+          const value =
+            k === 'NONE'
+              ? 'No source cited.'
+              : Object.hasOwn(r.sources, k)
+                ? r.sources[k]
+                : 'Source ID absent from this case.'
+          put(
+            el,
+            'span',
+            k === 'NONE' && state === 'good'
+              ? 'The key requires no citation.'
+              : value,
+          ).dir = 'auto'
+        }
+        line(
+          lines,
+          matched ? 'Cited & expected' : 'Cited',
+          cite,
+          matched ? 'good' : 'bad',
+        )
+        for (const k of expected)
+          if (k !== cite)
+            line(lines, matched ? 'Also accepted' : 'Expected', k, 'good')
+        const rest = Object.keys(r.sources).filter(
+          (k) => k !== cite && !expected.includes(k),
+        )
+        if (rest.length) {
+          const more = put(d, 'details', '', 'otherLines')
+          put(more, 'summary', 'Other source lines (' + rest.length + ')')
+          for (const k of rest) line(more, 'Source', k, 'other')
+        }
       }
       function inspect() {
         let d = $('detail')
         d.replaceChildren()
         d.className = 'inside'
         let pos = visible.indexOf(chosen)
+        $('casePosition').textContent =
+          pos < 0 ? '' : pos + 1 + ' of ' + visible.length
         $('prev').disabled = pos <= 0
         $('next').disabled = pos < 0 || pos + 1 >= visible.length
         $('selectedId').textContent = chosen
@@ -1055,57 +1523,47 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
           put(d, 'p', 'Choose another filter to inspect cases.')
           return
         }
-        for (let b of document.querySelectorAll('.pair')) {
-          let on = b.dataset.key === chosen.key
-          b.setAttribute('aria-pressed', String(on))
-          b.closest('tr').classList.toggle(
-            'selected',
-            on || !!b.closest('tr').querySelector('[aria-pressed=true]'),
-          )
+        for (const tr of $('matrix').querySelectorAll('tr.selected'))
+          tr.classList.remove('selected')
+        for (const b of $('matrix').querySelectorAll('.pair')) {
+          const on = b.dataset.key === chosen.key
+          if (b.getAttribute('aria-pressed') !== String(on))
+            b.setAttribute('aria-pressed', String(on))
+          if (on) {
+            const tr = b.closest('tr')
+            tr.classList.add('selected')
+            const decision = tr.querySelector('.decisionState')
+            if (decision) decision.textContent = reviews.get(chosen.key)
+          }
         }
         let { r, a, b } = chosen
         put(d, 'div', 'Question', 'eyebrow')
         put(d, 'div', r.question, 'question').dir = 'auto'
-        let pair = put(d, 'div', '', 'runs')
-        for (let [v, s, title] of [
+        const runBox = put(d, 'div', '', 'runBox')
+        const pair = put(runBox, 'table', '', 'runs')
+        pair.setAttribute('aria-label', 'Earlier and candidate responses')
+        const head = pair.createTHead().insertRow()
+        for (const h of ['Run', 'Answer', 'Source', 'Result'])
+          put(head, 'th', h).scope = 'col'
+        const body = pair.createTBody()
+        for (const [v, s, title] of [
           [r.before, a, demo ? 'Direct' : 'Earlier'],
           [r.after, b, demo ? 'Verification' : 'Candidate'],
         ]) {
-          let c = put(pair, 'div', '', 'version')
-          put(c, 'h3', title)
-          put(c, 'b', v.answer).dir = 'auto'
-          put(c, 'p', 'Cites ' + v.cite, 'note')
-          let t = put(c, 'p')
-          put(t, 'span', kinds[s][1], 'label ' + s)
-        }
-        put(d, 'div', 'Source lines', 'eyebrow')
-        for (let [k, x] of Object.entries(r.sources)) {
-          let good = r.evidence.includes(k),
-            cited = k === clean(r.after.cite)
-          let line = put(
-            d,
-            'div',
-            '',
-            'source ' + (good ? 'good' : cited ? 'bad' : ''),
-          )
-          put(line, 'b', k)
-          put(line, 'span', x).dir = 'auto'
-          if (good || cited)
-            put(
-              line,
-              'small',
-              good && cited ? 'Expected · cited' : good ? 'Expected' : 'Cited',
-            )
+          const row = body.insertRow()
+          put(row, 'th', title).scope = 'row'
+          put(row, 'td', v.answer).dir = 'auto'
+          put(row, 'td', v.cite).dir = 'auto'
+          put(row.insertCell(), 'span', kinds[s][1], 'result ' + s)
         }
         put(
           d,
-          'p',
-          r.accepted.length
-            ? 'Accepted values · ' + r.accepted.join(' / ')
-            : 'No supported value. The expected response is UNKNOWN with NONE.',
-          'key',
+          'h3',
+          demo ? 'Verification evidence' : 'Candidate evidence',
+          'evidenceTitle',
         )
-        let line = put(d, 'div', '', 'row')
+        sourceComparison(d, r)
+        const line = put(d, 'div', '', 'row decisions')
         put(line, 'strong', 'Decision')
         for (let choice of ['Confirm', 'Follow up', 'Unreviewed']) {
           let c = btn(line, choice, () => recordDecision(choice), 'choice')
@@ -1120,7 +1578,7 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
           {
             supported: 'Both the value and the source match the key.',
             citation:
-              'The candidate chose the expected answer but cited a different source. Check whether the reference needs correction.',
+              'The answer matches the key. Check whether the cited source supports it or the reference needs correction.',
             mismatch:
               'The returned value is outside the accepted set. Check the source before treating this as a factual error.',
             missed:
@@ -1136,11 +1594,37 @@ plotwitness-facts responses.json --max-unsupported 0 --out review.html</pre
       function step(dx) {
         chosen = visible[visible.indexOf(chosen) + dx]
         inspect()
-        let el = document.querySelector('.pair[aria-pressed=true]')
-        if (el) {
-          let m = $('matrix')
-          m.scrollTop = el.offsetTop - m.offsetTop - m.clientHeight / 2
-        }
+        revealSelection()
+      }
+      function revealSelection() {
+        const el = $('matrix').querySelector('.pair[aria-pressed=true]')
+        if (!el) return
+        const m = $('matrix'),
+          box = m.getBoundingClientRect(),
+          r = el.getBoundingClientRect()
+        const rowLabel = el.closest('tr').querySelector('th').offsetWidth
+        const head = m.querySelector('thead').offsetHeight
+        if (r.top < box.top + head || r.bottom > box.bottom)
+          m.scrollTop += r.top - box.top - m.clientHeight / 2
+        if (r.left < box.left + rowLabel || r.right > box.right)
+          m.scrollLeft += r.left - box.left - m.clientWidth / 2
+      }
+      $('matrix').onkeydown = (event) => {
+        if (!event.target.matches('.pair')) return
+        const dx =
+          event.key === 'ArrowRight' ? 1 : event.key === 'ArrowLeft' ? -1 : 0
+        if (!dx) return
+        event.preventDefault()
+        const start = visible.findIndex(
+          (v) => v.key === event.target.dataset.key,
+        )
+        if (start < 0 || !visible[start + dx]) return
+        chosen = visible[start + dx]
+        inspect()
+        revealSelection()
+        $('matrix')
+          .querySelector('.pair[aria-pressed=true]')
+          .focus({ preventScroll: true })
       }
       $('next').onclick = () => step(1)
       $('prev').onclick = () => step(-1)
