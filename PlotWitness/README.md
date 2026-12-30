@@ -8,7 +8,7 @@ PlotWitness is an offline evaluation workspace for developers and researchers. C
 
 ## Try it in a minute
 
-Download the source ZIP, extract it, then open `site/evidence.html` in a recent browser. Select **English · H02**. The model says 11:15 and cites the sentence about opening the doors. The next sentence supports the answer. Select **Follow up** to flag the case. Wait for the draft to save, then reopen Evidence and select **Resume review**. See [local recovery](docs/EVIDENCE.md#local-recovery).
+Download the source ZIP, extract it, then open `site/evidence.html` in a recent browser. Select **English · H02**. The model says 11:15 and cites the sentence about opening the doors. The **Cited** row shows S1. The **Expected** row shows S2, the sentence that gives the start time. Select **Follow up** to flag the case and switch to **List** to see the decision next to both outcomes. Wait for the draft to save, then reopen Evidence and select **Resume review**. See [local recovery](docs/EVIDENCE.md#local-recovery).
 
 ![The source inspector separates the model’s cited line from the accepted line for an English question](docs/evidence.png)
 

@@ -27,8 +27,8 @@ Choose **Open data** to paste your own spreadsheet. Select a label and 2–8 mea
 ## Try it in a minute
 
 1. Open [Evidence review](https://nabilalharethi.github.io/plotwitness/evidence.html). The example opens on **English · H02**.
-2. Compare the sentence marked **Cited** with the one marked **Expected**. Which one gives the start time?
-3. Choose **Follow up** to flag the answer. Wait for the local save message, then reopen Evidence and choose **Resume review**. Select **Export review** for a portable copy.
+2. The answer **11:15** matches the key. Compare **Cited · S1** (doors open at 09:30) with **Expected · S2** (the talk begins at 11:15). The answer is right, but the model pointed to the wrong sentence.
+3. Choose **Follow up**, then switch from **Matrix** to **List** to see the decision next to both outcomes. Wait for the local save message, then reopen Evidence and choose **Resume review**. Select **Export review** for a portable copy.
 
 Review recovery stores decisions, a selection and a fingerprint of your input in this browser. Reopen the same data to resume. Study recovery is optional and saves completed tasks. Use **Delete draft** or **Discard session** to clear local progress. [Recovery and privacy](PlotWitness/docs/EVIDENCE.md#local-recovery)
 
@@ -52,9 +52,9 @@ The separate model experiment below examines what a single accuracy score can hi
 
 **Two runs scored 277 out of 1,024. Only 19 cases were correct in both.**
 
-[![Four bands of correct and incorrect answers with the path for English question B006 highlighted in white.](PlotWitness/docs/atlas.png)](https://nabilalharethi.github.io/plotwitness/atlas.html)
+[![Four bands of correct and incorrect answers with the path for English question B006 traced in dark blue.](PlotWitness/docs/atlas.png)](https://nabilalharethi.github.io/plotwitness/atlas.html)
 
-[Open Answer Atlas](https://nabilalharethi.github.io/plotwitness/atlas.html) and choose **Isolate case**. Follow the white line as the correct answer moves. Switch models or select one of 16 languages, then save an SVG figure or a CSV of the underlying cases.
+[Open Answer Atlas](https://nabilalharethi.github.io/plotwitness/atlas.html) and choose **Isolate case**. Follow the dark line as the correct answer moves. Switch models or select one of 16 languages, then save an SVG figure or a CSV of the underlying cases.
 
 What happens when you change the order of the four answer choices? I tested mT0-small on 64 Belebele reading questions in 16 languages. The passage, question and possible answers stayed the same. I matched the selected answers by their original identity after rotating the choices.
 

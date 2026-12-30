@@ -5,7 +5,7 @@
 ## Trace a recorded answer
 
 1. Open **Answer order** with mT0-small and all languages. The four vertical lines represent the four arrangements of the same answer choices. Band width counts cases. Color compares the first and fourth layouts, even when the middle answers change.
-2. Select **Isolate case**. In English B006 the model picks the fourth position every time. The answer in that position changes from D to A to B to C. D is correct, so the white line starts in the upper band and drops to the lower one.
+2. Select **Isolate case**. In English B006 the model picks the fourth position every time. The answer in that position changes from D to A to B to C. D is correct, so the dark line starts in the upper band and drops to the lower one.
 3. Choose **Gained** or **Lost** to highlight the 258 cases in either direction. Choose a band to cycle through its cases. Use the arrows in the case inspector or move across the matrix with the keyboard. Select a language name to narrow the chart. The square colors encode the same outer comparison as the legend.
 4. Switch to mT0-base. The first and fourth counts now differ. **Save figure** exports an SVG of the displayed paths and **Save CSV** exports all cases in the current model and language selection, including dimmed ones. A, B, C and D are stable answer identities.
 
