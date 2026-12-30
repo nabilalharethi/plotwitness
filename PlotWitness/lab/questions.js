@@ -139,7 +139,7 @@ function selectItem(i, l, focus = false) {
       const td = el(
         tr,
         'td',
-        (pick === k ? '▶ ' : '') + raw.toFixed(4),
+        (pick === k ? '▸ ' : '') + raw.toFixed(4),
         pick === k ? 'pickedScore' : '',
       )
       td.dir = 'ltr'
@@ -148,7 +148,7 @@ function selectItem(i, l, focus = false) {
   })
   const key = el(root, 'div', '', 'qKey')
   el(key, 'b', '✓ ' + t('expected') + ' ' + correct)
-  el(key, 'span', '▶︎ ' + t('qPick'))
+  el(key, 'span', '▸ ' + t('qPick'))
   el(key, 'span', sample === 'qa' ? t('qaScore') : t('qCosine'))
   el(root, 'strong', t('qPassage'))
   const passageText = el(root, 'p', data.passages[passage])

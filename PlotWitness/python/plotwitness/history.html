@@ -13,20 +13,21 @@
         box-sizing: border-box;
       }
       :root {
-        --ink: #203750;
-        --muted: #526980;
+        --ink: #1e3042;
+        --muted: #4b6175;
         --line: #c8d4df;
-        --bg: #edf2f6;
+        --bg: #f3f5f7;
         --sel: #e2eef9;
-        --brand: #245d91;
-        --good: #00695e;
-        --bad: #a34021;
+        --brand: #224f77;
+        --good: #006458;
+        --bad: #963b1f;
       }
       body {
         margin: 0;
         color: var(--ink);
         font:
-          14px/1.48 'Segoe UI',
+          14px/1.45 'Segoe UI',
+          Arial,
           system-ui,
           sans-serif;
         background: var(--bg);
@@ -42,7 +43,7 @@
         margin: 0;
       }
       h1 {
-        font-size: 21px;
+        font-size: 20px;
         font-weight: 625;
         letter-spacing: -0.4px;
       }
@@ -99,19 +100,18 @@
         flex-wrap: wrap;
       }
       header {
-        background: #245781;
-        color: white;
+        background: #fff;
+        border-bottom: 1px solid var(--line);
         justify-content: space-between;
-        padding: 8px 18px;
+        padding: 6px 18px;
         font-size: 15px;
       }
       .brand b {
-        font-size: 17px;
-        font-weight: 630;
-        letter-spacing: -0.3px;
+        font-size: 16px;
+        font-weight: 650;
       }
       .brand span {
-        border-inline-start: 1px solid #6691b4;
+        border-inline-start: 1px solid var(--line);
         padding-left: 13px;
         font-size: 14px;
       }
@@ -125,14 +125,14 @@
       }
       nav button:hover:enabled,
       nav button[aria-pressed='true'] {
-        background: #19466a;
-        border-color: #6f99b7;
+        background: #edf2f7;
+        border-color: #9eb1c5;
       }
       nav button.primary {
-        background: white;
-        color: #1b5082;
+        background: var(--brand);
+        color: white;
         margin-left: 6px;
-        border-color: #e4edf5;
+        border-color: var(--brand);
         font-weight: 580;
       }
       .tools {
@@ -267,7 +267,7 @@
       .version span.mini {
         display: block;
         color: #567089;
-        font-size: 11.5px;
+        font-size: 12px;
         margin: 1px 0 7px;
         overflow: hidden;
         text-overflow: ellipsis;
@@ -519,7 +519,7 @@
       #credit {
         max-width: 110ch;
         overflow-wrap: anywhere;
-        font-size: 11.5px;
+        font-size: 12px;
       }
       #message {
         font-size: 13px;
@@ -705,19 +705,13 @@
     <header>
       <div class="brand">
         <svg
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          fill="none"
+          width="16"
+          height="17"
+          viewBox="0 0 16 17"
+          fill="#224f77"
           aria-hidden="true"
         >
-          <rect x="1" y="1" width="22" height="22" rx="3" stroke="#bfd9ed" />
-          <path
-            d="M5 5v13h15M7 14l4-5 4 3 5-7"
-            stroke="white"
-            stroke-width="1.7"
-          />
-          <circle cx="15" cy="12" r="2" fill="#70e0ca" />
+          <path d="M0 7h4v10H0zM6 0h4v17H6zM12 4h4v13h-4z" />
         </svg>
         <b>PlotWitness</b>
         <span>Run history</span>

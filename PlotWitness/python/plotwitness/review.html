@@ -5,18 +5,18 @@
 <title>PlotWitness · Paired review</title>
 <style>
 *{box-sizing:border-box}
-:root{--ink:#203750;--muted:#52677b;--stroke:#cfdae3;--blue:#245b88;--pale:#e2eef9;--loss:#a33f25;--gain:#007468;--sheet:#f4f7f9}
-body{margin:0;color:var(--ink);font:14px/1.45 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums;background:#e6ecf1}
+:root{--ink:#1e3042;--muted:#52677b;--stroke:#cfdae3;--blue:#224f77;--pale:#e2eef9;--loss:#963b1f;--gain:#006458;--sheet:#f4f7f9}
+body{margin:0;color:var(--ink);font:14px/1.45 "Segoe UI",Arial,system-ui,sans-serif;font-variant-numeric:tabular-nums;background:#f3f5f7}
 button,input,select{font:inherit;color:inherit;background:white;border:1px solid #b2c2d0;border-radius:3px;min-height:31px;padding:4px 10px}
 button{cursor:pointer}button:disabled{opacity:.45;cursor:default}
 button:hover:enabled{background:#edf5fc}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #3980b1;outline-offset:-2px}
 header,footer,.row,.toolbar,.scale,.brand,nav{display:flex;align-items:center;gap:12px}
-header{height:48px;padding:0 20px;justify-content:space-between;color:#fff;background:#244d73}
+header{min-height:44px;padding:0 20px;justify-content:space-between;color:var(--ink);background:white;border-bottom:1px solid var(--stroke)}
 .brand{font-size:16px;font-weight:650;gap:9px}
-header small{color:#d2e0ee;font-weight:400;border-left:1px solid #6084a6;margin-left:6px;padding-left:13px;font-size:13px}
-header button{color:white;background:#2c557b;border:1px solid #8da6bf;font-size:13px}header button:hover:enabled{background:#416c92}
+header small{color:var(--muted);font-weight:400;border-left:1px solid var(--stroke);margin-left:6px;padding-left:13px;font-size:13px}
+header button{color:white;background:var(--blue);border:1px solid #8da6bf;font-size:13px}header button:hover:enabled{background:#193d60}
 main{max-width:1640px;margin:auto;padding:17px 20px}
-h1,h2,h3,p{margin:0}h1{font-size:21px;font-weight:600;letter-spacing:-.3px}h2{font-size:15px;font-weight:630}h3{font-size:14px}
+h1,h2,h3,p{margin:0}h1{font-size:20px;font-weight:600}h2{font-size:15px;font-weight:630}h3{font-size:14px}
 small,.subtle{font-size:12px;color:var(--muted)}
 .row{justify-content:space-between;flex-wrap:wrap}
 .intro{margin:0 0 14px}
@@ -26,7 +26,7 @@ small,.subtle{font-size:12px;color:var(--muted)}
 .metricbar{display:grid;grid-template-columns:repeat(5,1fr);background:white;border:1px solid #bfcfdb;margin-bottom:14px}
 .metricbar div{padding:10px 16px;border-inline-end:1px solid var(--stroke);min-width:0}
 .metricbar div:last-child{border:0}.metricbar span{display:block;color:var(--muted);font-size:12.5px;overflow-wrap:anywhere}
-.metricbar b{font-size:23px;font-weight:590;display:block;letter-spacing:-.7px;line-height:1.55}
+.metricbar b{font-size:20px;font-weight:600;display:block;line-height:1.55}
 section,aside{border:1px solid #bccbd8;background:white;min-width:0}
 .paneltop,.toolbar,footer{padding:10px 14px;background:var(--sheet);border-bottom:1px solid var(--stroke)}
 .workspace{display:grid;grid-template-columns:minmax(430px, .94fr) 1.65fr;gap:13px}
@@ -69,7 +69,7 @@ footer{justify-content:space-between;padding:11px 1px;color:#4f6578;background:n
 @media print{body{background:white}header button,nav,.toolbar input,.toolbar select,.paneltop button{display:none}.workspace{display:block}.scroll,#groupScroll{max-height:none}section{margin-top:12px}tr{break-inside:avoid}*{print-color-adjust:exact}}
 </style></head>
 <body>
-<header><div class="brand"><svg width="25" height="25" viewBox="0 0 25 25" fill="none" aria-hidden="true"><rect x="1" y="1" width="23" height="23" rx="3" stroke="#dbeaf6"/><path d="M5 18V7M5 18H20M8 14l4-5 4 3 4-7" stroke="#fff" stroke-width="1.7"/><circle cx="16" cy="12" r="2" fill="#6fe0cc"/></svg> PlotWitness <small>Paired review</small></div><button id="print">Print view</button></header>
+<header><div class="brand"><svg width="16" height="17" viewBox="0 0 16 17" fill="#224f77" aria-hidden="true"><path d="M0 7h4v10H0zM6 0h4v17H6zM12 4h4v13h-4z"/></svg> PlotWitness <small>Paired review</small></div><button id="print">Print view</button></header>
 <main>
 <div class="row intro"><div><h1 id="title"></h1><p id="subtitle"></p></div><strong id="verdict"></strong></div>
 <div class="metricbar" id="metrics"></div>

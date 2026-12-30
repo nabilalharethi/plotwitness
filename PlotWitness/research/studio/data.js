@@ -192,7 +192,7 @@ export function example(rows, name) {
     info: `${name} · 64 questions per language · related translations`,
     kind: 'rank',
     title: 'How answer order reshuffles the rankings',
-    note: 'Each layout rotates the same four options. Follow a language across the page to see how its position changes.',
+    note: 'Each layout rotates the four answer options. Select a language to follow its rank.',
     unit: 'Correct answers',
     source: 'Belebele · PlotWitness answer-order study',
     focus: name === 'mT0-small' ? 'Arabic' : 'Swedish',

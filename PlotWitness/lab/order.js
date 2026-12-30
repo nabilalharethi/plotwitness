@@ -218,7 +218,7 @@ function selectOrderQuestion() {
       const td = el(
         row,
         'td',
-        (picked ? '▶ ' : '') + record.scores[slot].toFixed(4),
+        (picked ? '▸ ' : '') + record.scores[slot].toFixed(4),
         picked ? 'pickedScore' : '',
       )
       td.dir = 'ltr'
@@ -226,7 +226,7 @@ function selectOrderQuestion() {
     }
   }
   const key = el(container, 'div', '', 'qKey')
-  el(key, 'span', '▶ ' + t('qPick') + ' · ' + t('qaScore'))
+  el(key, 'span', '▸ ' + t('qPick') + ' · ' + t('qaScore'))
   const jump = el(key, 'button', t('qItems') + ' → ' + orderId, 'itemLink')
   jump.onclick = () => {
     selectedItem = i

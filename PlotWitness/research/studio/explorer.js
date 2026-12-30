@@ -42,8 +42,8 @@ function comparison(p, analysis, f, i) {
         svg += '</g>'
       }
       if (!rank)
-        svg += `<path d="M${x(median)} 12 l7 9 -7 9 -7 -9 z" fill="#fffdf7" stroke="#b84618" stroke-width="2.2"><title>Median · ${median}</title></path>`
-      svg += `<circle cx="${x(chosen)}" cy="21" r="6.4" fill="#006e67" stroke="#fff" stroke-width="1.7"><title>${esc(selected.name)} · ${chosen}</title></circle>`
+        svg += `<path d="M${x(median)} 12 l7 9 -7 9 -7 -9 z" fill="#fff" stroke="#b84618" stroke-width="2.2"><title>Median · ${median}</title></path>`
+      svg += `<circle cx="${x(chosen)}" cy="21" r="6.4" fill="#224f77" stroke="#fff" stroke-width="1.7"><title>${esc(selected.name)} · ${chosen}</title></circle>`
       return `<tr><th scope="row">${esc(columns[j])}</th><td><svg aria-hidden="true" viewBox="0 0 416 42" preserveAspectRatio="none">${svg}</svg></td><td>${selected.v[j]}</td><td>${rank ? chosen : median}</td></tr>`
     })
     .join('')
