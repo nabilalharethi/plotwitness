@@ -1,0 +1,106 @@
+<dialog id="questions" aria-labelledby="askTitle">
+  <div class="askTop">
+    <div>
+      <h1 id="askTitle">Ask the data</h1>
+      <span id="askInfo"></span>
+    </div>
+    <div class="flex">
+      <button id="askHelp" aria-expanded="false" aria-controls="askLabels">
+        Table labels
+      </button>
+      <button id="askClose" aria-label="Close Ask the data">Close</button>
+    </div>
+  </div>
+  <div id="askScroll">
+    <div class="askForm">
+      <div id="askForm" role="group" aria-label="Ask about this table">
+        <input
+          id="askText"
+          aria-label="Question about this table"
+          type="text"
+          maxlength="240"
+          autocomplete="off"
+          placeholder="Ask a question about the plotted rows…"
+          aria-describedby="askError"
+        />
+        <button id="askSubmit" type="button" class="primary">Ask</button>
+      </div>
+      <div id="askError" role="alert"></div>
+      <div id="askLabels" hidden>
+        <p>
+          Choose a label to insert it. Ask in English using the exact names from
+          the table. Double quotes distinguish labels from common words.
+        </p>
+        <strong>Rows</strong>
+        <div class="flex" id="askRows"></div>
+        <strong>Measures</strong>
+        <div class="flex" id="askMeasures"></div>
+      </div>
+      <div id="askExamples" aria-label="Example questions" role="group"></div>
+    </div>
+    <div class="askGrid">
+      <div class="askMain">
+        <div id="askSummary" role="status" aria-atomic="true">
+          <div class="askMeta">
+            <span id="askMetric"></span><span id="askScope"></span>
+          </div>
+          <h2 id="askHeadline"></h2>
+          <div id="askDetail"></div>
+          <div id="askContrast" hidden></div>
+        </div>
+        <div class="askChartWrap">
+          <div
+            id="askChart"
+            tabindex="0"
+            role="region"
+            aria-label="Answer chart, exact values below"
+          ></div>
+          <div id="askLegend"></div>
+        </div>
+        <details id="askAudit">
+          <summary>Show calculation and exact values</summary>
+          <p id="askMethod"></p>
+          <p id="askSource"></p>
+          <div
+            id="askExact"
+            role="region"
+            tabindex="0"
+            aria-label="Source values used in the answer"
+          ></div>
+        </details>
+      </div>
+      <div class="askRail">
+        <section>
+          <h3 id="checkTitle"></h3>
+          <p id="askCheck"></p>
+          <div
+            id="askAlternatives"
+            role="group"
+            aria-labelledby="checkTitle"
+          ></div>
+        </section>
+        <section>
+          <div class="row">
+            <h3>Questions</h3>
+            <button id="clearQuestions">Clear</button>
+          </div>
+          <div
+            id="askHistory"
+            role="group"
+            aria-label="Revisit a question"
+          ></div>
+          <p id="askNote">
+            History stays in this tab. Changing the data clears it.
+          </p>
+        </section>
+      </div>
+    </div>
+  </div>
+  <div class="askBottom">
+    <span>English questions · Local rules and calculations</span>
+    <div class="flex">
+      <button id="askSVG">Save answer SVG</button>
+      <button id="askApply" class="primary">Show in Studio</button>
+    </div>
+  </div>
+</dialog>

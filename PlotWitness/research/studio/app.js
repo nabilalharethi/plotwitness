@@ -8,6 +8,7 @@ import {
   highlights,
 } from './data.js'
 import { esc, figure, fmt } from './figure.js'
+import { questions } from './ask.js'
 import { explorer } from './explorer.js'
 import { setup } from './builder.js'
 
@@ -116,10 +117,10 @@ function endSuggestion() {
   previous = null
   $('undoBar').hidden = true
 }
-const showPatterns = explorer({
+const suggestions = {
   project: () => p,
-  apply: (next) => {
-    previous = { p, figureDirty }
+  apply: (next, from = 'findPatterns') => {
+    previous = { p, figureDirty, from }
     p = { ...p, ...next }
     $('note').value = p.note
     figureDirty = true
@@ -132,16 +133,22 @@ const showPatterns = explorer({
     $('undoPattern').focus({ preventScroll: true })
     $('undoBar').scrollIntoView({ block: 'nearest' })
   },
+}
+const showPatterns = explorer(suggestions)
+const showAsk = questions({
+  project: suggestions.project,
+  apply: (next) => suggestions.apply(next, 'askData'),
 })
 $('undoPattern').onclick = () => {
   if (!previous) return
+  const { from } = previous
   p = previous.p
   figureDirty = previous.figureDirty
   $('note').value = p.note
   endSuggestion()
   draw()
   notify()
-  $('findPatterns').focus()
+  $(from).focus()
 }
 function setProject(next) {
   const apply = () => {
@@ -382,10 +389,13 @@ setProject(example(models['mT0-small'], 'mT0-small'))
 // Keep its figure and private study in memory, including any unsaved edits.
 function followSection() {
   const section = location.hash
-  if (!['', '#study', '#patterns'].includes(section)) return
-  if (document.querySelector('dialog[open]:not(#explorer)')) return
+  if (!['', '#study', '#patterns', '#ask'].includes(section)) return
+  if (document.querySelector('dialog[open]:not(#explorer):not(#questions)'))
+    return
   if ($('explorer').open && section !== '#patterns') $('explorer').close()
+  if ($('questions').open && section !== '#ask') $('questions').close()
   showStudy(section === '#study')
+  if (section === '#ask' && !$('questions').open) showAsk()
   if (section === '#patterns' && !$('explorer').open) showPatterns()
 }
 window.addEventListener('hashchange', followSection)
