@@ -10,6 +10,7 @@ import {
   analyze,
 } from './protocol.js'
 import { esc } from './figure.js'
+import { reviewer } from './reviewer.js'
 export function setup({
   $,
   bank,
@@ -189,13 +190,13 @@ export function setup({
       code,
     ]
   }
-  $('preview').onclick = safe(async () => {
-    const [html] = await study()
-    $('runner').querySelector('iframe').srcdoc = html
+  const practice = $('practice').attachShadow({ mode: 'open' })
+  $('preview').onclick = safe(() => {
+    const plan = publicView(normalize(d), 'preview')
+    reviewer(practice, plan, true)
     $('runner').showModal()
   })
-  $('runner').onclose = () =>
-    $('runner').querySelector('iframe').removeAttribute('srcdoc')
+  $('runner').onclose = () => practice.replaceChildren()
   $('publish').onclick = safe(async () => {
     if (changed)
       return message(

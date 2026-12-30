@@ -247,6 +247,7 @@ const atlasViewer = read('research/atlas/page.html')
   )
   .replace('/*DRAW*/', () => draw.outputFiles[0].text)
 save(output + '/atlas.html', atlasViewer)
+const participantJS = await bundle('research/studio/participant.js')
 const studioJS = await bundle('research/studio/app.js')
 const shareJS = await bundle('research/studio/interactive.js')
 const share = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline';connect-src 'none';base-uri 'none';form-action 'none'"><title>PlotWitness figure</title>
@@ -271,7 +272,10 @@ const studioViewer = read('research/studio/page.html')
       models,
       counts: atlasDataSet.example,
       bank: JSON.parse(read('python/plotwitness/study.json')),
-      runner: read('research/studio/runner.html'),
+      runner: read('research/studio/runner.html').replace(
+        '/*REVIEWER*/',
+        () => participantJS.outputFiles[0].text,
+      ),
       share,
     }).replaceAll('<', '\\u003c'),
   )

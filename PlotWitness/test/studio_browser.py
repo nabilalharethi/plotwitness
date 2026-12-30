@@ -144,25 +144,32 @@ def study(page, tmp):
     )
 
 
-def sandbox(page):
+def sandbox(page, tmp):
     page.goto((SITE / "index.html").as_uri())
     page.click("#studio")
     frame = page.frame_locator("#runViewer iframe")
     frame.locator("#expTab").click()
     frame.locator("#preview").click()
-    expect(frame.frame_locator("#runner iframe").locator("#heading")).to_have_text(
+    expect(frame.locator("#practice").locator("#heading")).to_have_text(
         "Checking the evidence"
     )
-    preview = frame.frame_locator("#runner iframe")
-    expect(preview.locator("body")).to_contain_text("Practice only")
+    preview = frame.locator("#practice")
+    expect(preview.locator("#body")).to_contain_text("Practice only")
     preview.locator("input").check()
     preview.get_by_role("button", name="Begin").click()
     for i in range(8):
         for name in ["Accept", "High", "Next" if i < 7 else "Finish"]:
             preview.get_by_role("button", name=name, exact=True).click()
-    expect(preview.locator("body")).to_contain_text("discarded")
+    expect(preview.locator("#body")).to_contain_text("discarded")
     expect(preview.get_by_role("button", name="Save result")).to_have_count(0)
-    frame.locator("#runner button").click()
+    frame.locator("#runner [data-cancel]").click()
+    expect(frame.locator("#runner")).to_be_hidden()
+    assert frame.locator("#studyName").evaluate("() => !!crypto.subtle"), (
+        "Missing Web Crypto inside the workspace"
+    )
+    saved = save(page, frame.locator("#savePlan"), tmp)
+    assert json.loads(saved.read_bytes())["format"] == "plotwitness/design-1"
+    assert save(page, frame.locator("#publish"), tmp).suffix == ".html"
     frame.locator("#studyName").fill("Unsaved work")
     frame.locator("#close").click()
     expect(frame.locator("#confirm")).to_be_visible()
@@ -190,7 +197,7 @@ if __name__ == "__main__":
         )
         exports(page, Path(tmp))
         study(page, Path(tmp))
-        sandbox(page)
+        sandbox(page, Path(tmp))
         assert not errors, errors
         browser.close()
         print(
