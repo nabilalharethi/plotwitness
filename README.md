@@ -6,7 +6,19 @@ PlotWitness is an independent research project by [Nabil Al-Harethi](https://git
 
 Imagine asking an AI when a talk begins. It says **11:15**, which is correct. But the sentence it cites says the doors open at **09:30**. PlotWitness puts the answer, the cited sentence and the supporting evidence side by side so you can see the mistake.
 
-[**Find patterns**](https://nabilalharethi.github.io/plotwitness/studio.html#patterns) · [Create a figure](https://nabilalharethi.github.io/plotwitness/studio.html) · [Open Answer Atlas](https://nabilalharethi.github.io/plotwitness/atlas.html) · [Try the example](https://nabilalharethi.github.io/plotwitness/evidence.html) · [Compare two runs](https://nabilalharethi.github.io/plotwitness/same-score.html) · [Open the full app](https://nabilalharethi.github.io/plotwitness/) · [Download](#download)
+[**Ask the data**](https://nabilalharethi.github.io/plotwitness/studio.html#ask) · [Find patterns](https://nabilalharethi.github.io/plotwitness/studio.html#patterns) · [Create a figure](https://nabilalharethi.github.io/plotwitness/studio.html) · [Open Answer Atlas](https://nabilalharethi.github.io/plotwitness/atlas.html) · [Try the example](https://nabilalharethi.github.io/plotwitness/evidence.html) · [Compare two runs](https://nabilalharethi.github.io/plotwitness/same-score.html) · [Open the full app](https://nabilalharethi.github.io/plotwitness/) · [Download](#download)
+
+## Does the answer change if you move the starting point?
+
+[Open Ask the data](https://nabilalharethi.github.io/plotwitness/studio.html#ask). The opening question is **Who gained the most?** Swedish and Arabic both gain six correct answers between Layouts 1 and 4.
+
+Ask **What if we start at Layout 2?** French now leads with a gain of eight, from 11 to 19. The final scores stayed the same. Only the baseline changed.
+
+[![The chart shows French gaining eight correct answers. The previous comparison tied Swedish and Arabic at six.](PlotWitness/docs/ask.png)](https://nabilalharethi.github.io/plotwitness/studio.html#ask)
+
+Try **Compare Arabic and Swedish** and then **Challenge that**. The chart shows where the lead reverses. Open **Show calculation and exact values** to inspect the numbers, or **Save answer SVG** for a figure with the method and source. The four layouts rearrange the same options. They are not dates.
+
+Questions use a local English grammar. Only unusual-profile questions fit a machine learning model. [Supported questions and limits](PlotWitness/research/STUDIO.md#ask-the-data)
 
 ## What did the comparison miss?
 

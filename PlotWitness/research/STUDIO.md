@@ -8,6 +8,37 @@ In the default mT0-small example, the model got 17 of 64 Arabic questions right 
 
 These are [recorded predictions](../examples/order/) on different arrangements of the same four answer options. The 16 languages share translated items. The four layouts have no time dimension. This example does not establish a general ranking of language ability. Use [Answer Atlas](ATLAS.md) to trace individual questions behind the totals.
 
+## Ask the data
+
+[Open the worked example](https://nabilalharethi.github.io/plotwitness/studio.html#ask) or use **Ask the data** in Studio. Load a table first to work with your own values. The opening answer is an example calculated on the current table. For a table with no increase, it shows the largest absolute change.
+
+### Try a conversation
+
+| Ask | What to check in the recorded example |
+| --- | --- |
+| Who gained the most? | Swedish goes from 12 to 18 and Arabic from 17 to 23. Both gain six correct answers. |
+| What if we start at Layout 2? | French moves from 11 to 19. Its gain of eight is the largest. |
+| Why? | Inspect the subtraction and the exact input rows. The explanation describes the calculation. |
+| Compare Arabic and Swedish | The gaps in layout order are +5, +4, −2 and +5. The square and circle markers distinguish the paths. |
+| Challenge that | Layout 3 reverses the direction of the first gap. Arabic has 16 and Swedish has 18. |
+| Which row is most unusual? | The Isolation Forest gives Swedish the highest score, 0.5524. |
+| Without Layout 1? | The model fits the three remaining measures. Arabic ranks first by isolation score, and Swedish moves to ninth. |
+
+Select a previous question to continue from it. **Compare them** works when exactly two rows shared the lead. **Table labels** inserts the spelling from the file. Quote a name such as “Rank” that could also be part of a question. Give rows and measures different names.
+
+### How to read the answers
+
+- A short English grammar maps a question to column indices, row indices and a supported calculation. It accepts Unicode labels. Check the displayed operation and scope before interpreting the answer. Rephrase unsupported requests using an example. This tool cannot establish causation, forecast outcomes, or test significance.
+- Ask about the largest increase, decrease, absolute change or rank movement. The default comparison uses the first and last measures. A single starting measure changes the baseline. Two named measures set the direction explicitly. Rank 1 follows the figure’s rank setting. A gain always means a numerical increase. “Improved” follows the ranking direction.
+- Ask “Highest in Layout 3?” or “Lowest in Layout 2?” for a single column. If no column is specified, the last column is used. Tied leaders are all marked. A query for an increase returns no leader if every change is zero or negative.
+- Ask “Show the mean” or “Show the median” for a summary across the plotted rows of each measure. After grouping, each group mean has equal weight. A single named row is compared with the column median. For two named rows the gap is the first row minus the second.
+- **Challenge that** opens the first available alternative with a different result, or the first available check if they all agree. For changes, the panel enumerates every other column pair in the same direction, prioritizing the current finish. The count requires an identical set of leaders, including ties. For extrema, it checks other columns. For row comparisons it checks signs against the first displayed gap. Mean and median are compared with one another.
+- For unusual profiles the tool fits the [local Isolation Forest](#find-patterns) again after omitting each selected measure. The same minimum of eight rows and four distinct profiles applies to each question. Unavailable fits are marked and excluded from the count. The comparison counts describe sensitivity to the selected inputs. They are not confidence estimates.
+- Calculations use the plotted JavaScript numbers. Scores and chart labels are rounded for display. Ties use unrounded scores. **Show calculation and exact values** gives the source rows and computed values. **Save answer SVG** exports the current comparison with its scope, labels, method and data source. Check the contents before sharing.
+- The full-table button applies a suggested chart type and, when possible, highlights one row. The original columns and caption stay in the editor. Use **Undo** to restore the previous figure. Ask the data is also available in newly exported interactive HTML figures.
+
+The latest 30 turns stay in memory while this table and ranking direction are active. **Clear** returns to the example. Project files and interactive exports omit the question history. They include the plotted data. No questions or table values are sent to an external service.
+
 ## Find patterns
 
 Open the [Pattern explorer](https://nabilalharethi.github.io/plotwitness/studio.html#patterns) or select **Find patterns** after creating a figure. Each option answers a different question about your plotted rows. The model runs locally on demand. No account, external model, telemetry or network request is needed.
@@ -19,7 +50,7 @@ Open the [Pattern explorer](https://nabilalharethi.github.io/plotwitness/studio.
 | Whose position changed most? | Absolute difference between first and last rank, respecting your ranking direction | Rank paths |
 | Which endpoints differ most? | Absolute difference between the last and first values | Change plot |
 
-Choose any row from the menu. Each strip uses the same horizontal scale. A green point marks the selection. The hollow diamond marks the median in value comparisons. In the rank comparison, rank 1 is at the left. Multiple rows can share a value or rank. Use **Check the method and all rows** for unrounded numbers, input values, ties and the model sensitivity table. Selecting a row in that table updates the comparison.
+Choose any row from the menu. Each strip uses the same horizontal scale. A blue point marks the selection. The hollow diamond marks the median in value comparisons. In the rank comparison, rank 1 is at the left. Multiple rows can share a value or rank. Use **Check the method and all rows** for unrounded numbers, input values, ties and the model sensitivity table. Selecting a row in that table updates the comparison.
 
 The first row shown is a starting point for inspection. Ties use input order. For tied middle extremes the first one is shown. Disabled comparisons state why they are unavailable. A flat table offers a heatmap with no highlighted row. The three calculated comparisons use plain arithmetic. The suggestion rules above and caption templates are fixed. Only the unusual-profile calculation fits a machine learning model.
 
