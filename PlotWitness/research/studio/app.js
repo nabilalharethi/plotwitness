@@ -378,5 +378,15 @@ setup({
   },
 })
 setProject(example(models['mT0-small'], 'mT0-small'))
-if (location.hash === '#study') showStudy(true)
-if (location.hash === '#patterns') showPatterns()
+// Following a fragment link from the current tab does not reload the app.
+// Keep its figure and private study in memory, including any unsaved edits.
+function followSection() {
+  const section = location.hash
+  if (!['', '#study', '#patterns'].includes(section)) return
+  if (document.querySelector('dialog[open]:not(#explorer)')) return
+  if ($('explorer').open && section !== '#patterns') $('explorer').close()
+  showStudy(section === '#study')
+  if (section === '#patterns' && !$('explorer').open) showPatterns()
+}
+window.addEventListener('hashchange', followSection)
+followSection()

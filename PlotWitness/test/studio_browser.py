@@ -144,7 +144,19 @@ def study(page, tmp):
     )
 
 
+    # A same-document link should retain the current results.
+    page.evaluate("location.hash = 'patterns'")
+    expect(page.locator("#explorer")).to_be_visible()
+    expect(page.locator("#patternInfo")).to_contain_text("4 trials per condition")
+    expect(page.locator("[data-topic=profile]")).to_be_disabled()
+    page.evaluate("location.hash = 'study'")
+    expect(page.locator("#explorer")).to_be_hidden()
+    expect(page.locator("#question")).to_have_value(INERT)
+
+
 def explore(page, tmp):
+    # A fresh visit should show the language example.
+    page.goto("about:blank")
     page.goto(STUDIO + "#patterns")
     modal = page.locator("#explorer")
     expect(modal).to_be_visible()
