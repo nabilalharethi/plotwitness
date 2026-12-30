@@ -1,3 +1,4 @@
+import { questions } from './ask.js'
 import { explorer } from './explorer.js'
 import { clean, kinds } from './data.js'
 import { figure, names } from './figure.js'
@@ -39,13 +40,15 @@ art.onclick = (e) => {
   }
 }
 const start = { kind: p.kind, focus: p.focus, note: p.note }
-explorer({
+const suggestions = {
   project: () => p,
   apply: (next) => {
     Object.assign(p, next)
     draw()
   },
-})
+}
+explorer(suggestions)
+questions({ ...suggestions, shared: true })
 document.querySelector('#explorer [data-cancel]').onclick = () =>
   document.getElementById('explorer').close()
 document.getElementById('resetShare').onclick = () => {

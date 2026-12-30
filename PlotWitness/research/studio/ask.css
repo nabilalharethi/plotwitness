@@ -1,0 +1,466 @@
+#questions {
+  width: min(1130px, 96vw);
+  max-width: 96vw;
+  max-height: 94dvh;
+  padding: 0;
+  overflow: hidden;
+  font-size: 14px;
+}
+#questions[open] {
+  display: flex;
+  flex-direction: column;
+}
+.askTop,
+.askBottom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 11px 18px;
+  flex-shrink: 0;
+}
+.askTop {
+  border-bottom: 1px solid var(--line);
+}
+#askInfo,
+.askBottom > span {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 2px;
+  overflow-wrap: anywhere;
+}
+.askTop h1 {
+  font-size: 18px;
+}
+.askBottom {
+  border-top: 1px solid var(--line);
+  background: #f7f9fb;
+}
+#questions button {
+  font-size: 13px;
+}
+#askScroll {
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.askForm {
+  padding: 12px 18px 10px;
+  background: #f6f8fa;
+  border-bottom: 1px solid var(--line);
+}
+#askForm {
+  display: flex;
+  gap: 7px;
+}
+#askForm input {
+  flex: 1;
+  min-width: 0;
+  font-size: 15px;
+}
+#askForm button {
+  padding-inline: 24px;
+}
+#askError:not(:empty) {
+  border-left: 3px solid #963b1f;
+  padding: 6px 9px;
+  margin: 8px 0;
+  background: #fcf1ec;
+  color: #773319;
+  overflow-wrap: anywhere;
+}
+#askExamples {
+  display: flex;
+  gap: 6px 15px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+#askExamples button,
+#clearQuestions {
+  border: 0;
+  background: transparent;
+  padding: 1px 0;
+  color: var(--accent);
+  font-weight: 500;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+#askExamples button:hover,
+#clearQuestions:hover {
+  text-decoration: underline;
+}
+#askLabels {
+  margin: 9px 0;
+  background: white;
+  border: 1px solid var(--line);
+  padding: 10px 12px;
+}
+#askLabels p {
+  margin: 0 0 7px;
+  font-size: 13px;
+}
+#askLabels .flex {
+  margin: 5px 0;
+  gap: 5px;
+}
+#askLabels button {
+  padding: 3px 7px;
+  font-weight: 400;
+  overflow-wrap: anywhere;
+}
+.askGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 270px;
+  align-items: stretch;
+}
+.askMain {
+  padding: 16px 18px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.askMeta {
+  display: flex;
+  gap: 4px 12px;
+  flex-wrap: wrap;
+  align-items: baseline;
+  color: var(--muted);
+  font-size: 13px;
+}
+#askMetric {
+  font-weight: 600;
+  color: var(--accent);
+}
+#askScope {
+  margin-left: auto;
+  max-width: 70%;
+}
+#askHeadline {
+  font-size: 20px;
+  line-height: 1.32;
+  margin: 5px 0 3px;
+}
+#askDetail {
+  font-size: 14px;
+  line-height: 1.45;
+  color: #354b60;
+}
+#askContrast:not([hidden]) {
+  margin-top: 7px;
+  font-size: 13px;
+  padding: 6px 9px;
+  background: #eff4f9;
+  border-inline-start: 3px solid var(--accent);
+}
+.askChartWrap {
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  margin-top: 12px;
+}
+#askChart,
+#askExact {
+  overflow: auto;
+  max-width: 100%;
+}
+#askChart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-width: 0;
+}
+#askLegend {
+  padding: 7px 12px;
+  color: #465e73;
+  font-size: 12px;
+}
+#askAudit {
+  border: 0;
+  padding: 0;
+  margin: 12px 0 0;
+  font-size: 13px;
+}
+#askAudit summary {
+  color: var(--accent);
+}
+#askAudit p {
+  font-size: 13px;
+  margin: 6px 0;
+}
+#askExact {
+  max-height: 320px;
+}
+#askExact th,
+#askExact td {
+  padding: 6px 10px;
+  white-space: nowrap;
+  max-width: none;
+}
+#askExact thead th {
+  position: sticky;
+  top: 0;
+  background: #eef2f6;
+}
+#askExact .highlight,
+#askExact tfoot {
+  background: var(--light);
+}
+.askRail {
+  background: #f7f9fb;
+  border-left: 1px solid var(--line);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.askRail section {
+  padding: 14px;
+}
+.askRail h3 {
+  margin: 0;
+  font-size: 15px;
+}
+.askRail section + section {
+  border-top: 1px solid var(--line);
+}
+.askRail p {
+  margin: 6px 0 10px;
+  font-size: 13px;
+}
+#askAlternatives,
+#askHistory {
+  max-height: 318px;
+  overflow: auto;
+}
+#askHistory {
+  margin-top: 8px;
+  max-height: 192px;
+}
+#askAlternatives button,
+#askHistory button {
+  display: block;
+  text-align: left;
+  width: 100%;
+  border-color: #cdd7df;
+  border-radius: 2px;
+  padding: 7px 9px;
+  overflow-wrap: anywhere;
+  font-weight: 400;
+  line-height: 1.35;
+}
+#askAlternatives button + button,
+#askHistory button + button {
+  margin-top: 5px;
+}
+#askAlternatives button:enabled:hover,
+#askHistory button:hover {
+  border-color: var(--accent);
+  background: #edf3f9;
+}
+#askAlternatives button:focus-visible,
+#askHistory button:focus-visible {
+  outline-offset: -2px;
+}
+.askRail button > span,
+.askRail button > strong {
+  display: block;
+}
+.askRail button > span {
+  color: #4b6176;
+}
+.askRail button > strong {
+  margin-top: 2px;
+  font-weight: 600;
+  color: #1e3042;
+}
+#askHistory button[aria-pressed='true'] {
+  border-left: 3px solid var(--accent);
+}
+#askNote {
+  font-size: 12px;
+  margin: 9px 0 0;
+}
+#askData {
+  border-color: #a4b7ca;
+  color: var(--accent);
+}
+#shareTools {
+  flex-wrap: wrap;
+}
+@media (max-width: 1100px) {
+  .askGrid {
+    grid-template-columns: minmax(0, 1fr) 236px;
+  }
+  .askMain,
+  .askRail section {
+    padding: 12px;
+  }
+}
+@media (max-width: 950px) {
+  .askGrid {
+    display: flex;
+    flex-direction: column;
+  }
+  .askRail {
+    border-top: 1px solid var(--line);
+    border-left: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .askRail section {
+    min-width: 0;
+  }
+  .askRail section + section {
+    border: 0;
+    border-left: 1px solid var(--line);
+  }
+  #askAlternatives {
+    max-height: 202px;
+  }
+  .askForm,
+  .askBottom,
+  .askTop {
+    padding: 10px 12px;
+  }
+}
+@media (max-width: 650px) {
+  .askTop > div:first-child {
+    width: 100%;
+  }
+  .askTop {
+    gap: 4px;
+  }
+  .askTop .flex {
+    position: absolute;
+    right: 12px;
+    top: 6px;
+    gap: 6px;
+  }
+  .askTop button {
+    padding: 5px 6px;
+  }
+  #askInfo {
+    font-size: 12px;
+    margin-top: 8px;
+  }
+  #askHeadline {
+    font-size: 18px;
+  }
+  #askForm button {
+    padding-inline: 12px;
+  }
+  #askExamples {
+    gap: 8px 16px;
+  }
+  #askExamples button:nth-child(n + 4) {
+    display: none;
+  }
+  .askGrid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .askMain {
+    display: contents;
+  }
+  #askSummary {
+    padding: 12px;
+  }
+  #askScope {
+    margin: 0;
+    max-width: none;
+  }
+  .askRail {
+    display: contents;
+  }
+  .askRail section {
+    grid-row: 2;
+    background: #f7f9fb;
+    border-block: 1px solid var(--line);
+  }
+  .askRail section + section {
+    grid-row: 5;
+    border: 0;
+    border-top: 1px solid var(--line);
+  }
+  #askAlternatives {
+    display: flex;
+    gap: 6px;
+    scroll-snap-type: x proximity;
+  }
+  #askAlternatives button {
+    flex: 0 0 min(82%, 245px);
+    scroll-snap-align: start;
+  }
+  #askAlternatives button + button {
+    margin-top: 0;
+  }
+
+  .askChartWrap {
+    margin: 12px 9px 0;
+  }
+  #askAudit {
+    margin: 12px;
+  }
+  .askBottom > span {
+    font-size: 12px;
+    margin: 0;
+  }
+  .askBottom .flex {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .askBottom button {
+    padding: 6px 8px;
+  }
+  #questions {
+    width: 100vw;
+    max-width: 100vw;
+    max-height: 99dvh;
+    border: 0;
+  }
+}
+@media (max-height: 500px) {
+  #askInfo,
+  .askBottom > span {
+    display: none;
+  }
+  .askTop,
+  .askBottom {
+    padding: 7px 12px;
+  }
+  .askBottom {
+    justify-content: flex-end;
+  }
+}
+
+#askChart svg + svg {
+  display: none;
+}
+@media (max-width: 740px) {
+  #askChart svg:first-child {
+    display: none;
+  }
+  #askChart svg + svg {
+    display: block;
+    max-width: 500px;
+    margin: auto;
+  }
+}
+@media (min-width: 951px) and (max-width: 1050px) {
+  .askGrid {
+    grid-template-columns: minmax(0, 1fr) 218px;
+  }
+}
+@media (max-width: 355px) {
+  #askTitle {
+    font-size: 15px;
+  }
+  .askTop .flex {
+    gap: 4px;
+    right: 6px;
+  }
+  .askBottom .flex {
+    gap: 3px;
+  }
+  #questions .askBottom button {
+    padding-inline: 6px;
+    font-size: 12px;
+  }
+}

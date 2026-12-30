@@ -16,6 +16,10 @@ For your own data, select **How to use → Save sample JSON**. The tool checks s
 
 After running `npm ci` and `npm run build` in this directory, open `site/index.html` for the full desktop workspace or `site/guide.html` for the offline user manual. A separate [oversight task](research/PROTOCOL.md) compares highlighted citations with plain text using simulated recommendations. No human performance result is claimed.
 
+## Ask about a figure
+
+[Ask the data](https://nabilalharethi.github.io/plotwitness/studio.html#ask) opens a worked example. Ask “Which row is most unusual?” and then “Without Layout 1?” to rerun the model and compare the results. Open a CSV in Studio to ask about your own rows. [Question examples and methods](research/STUDIO.md#ask-the-data)
+
 ## Other comparisons
 
 [Open the workspace](https://nabilalharethi.github.io/plotwitness/) · [Desktop builds](desktop/README.md) · [16 languages and answer order](docs/WORLD.md) · [Reading study](docs/QA.md) · [Altair tutorial](site/how-to-test-altair-charts.html) · [Chart benchmark](reports/benchmark.json)
