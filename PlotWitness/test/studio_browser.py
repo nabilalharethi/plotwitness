@@ -46,6 +46,9 @@ def exports(page, tmp):
     page.check("#mean")
     page.click("#make")
     expect(page.locator("[data-kind=change]")).to_have_attribute("aria-pressed", "true")
+    page.select_option("#focus", label="Largest increase · West")
+    expect(page.locator("#focus")).to_have_value("West")
+    page.select_option("#focus", value="")
     page.locator("summary").click()
     page.click("#table [data-row='1']")
     expect(page.locator("#chartStatus")).to_contain_text(
@@ -150,6 +153,15 @@ def sandbox(page):
     expect(frame.frame_locator("#runner iframe").locator("#heading")).to_have_text(
         "Checking the evidence"
     )
+    preview = frame.frame_locator("#runner iframe")
+    expect(preview.locator("body")).to_contain_text("Practice only")
+    preview.locator("input").check()
+    preview.get_by_role("button", name="Begin").click()
+    for i in range(8):
+        for name in ["Accept", "High", "Next" if i < 7 else "Finish"]:
+            preview.get_by_role("button", name=name, exact=True).click()
+    expect(preview.locator("body")).to_contain_text("discarded")
+    expect(preview.get_by_role("button", name="Save result")).to_have_count(0)
     frame.locator("#runner button").click()
     frame.locator("#studyName").fill("Unsaved work")
     frame.locator("#close").click()

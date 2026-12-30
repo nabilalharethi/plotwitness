@@ -18,6 +18,7 @@ button:disabled{opacity:.5}label{display:block;margin:12px 0}.line{display:flex;
 const get=id=>document.getElementById(id)
 const plan=JSON.parse(get('plan').textContent)
 const body=get('body'),actions=get('actions')
+const practice=window!==window.top
 const put=(parent,tag,text='',cls='')=>{
  const element=document.createElement(tag);element.textContent=text;element.className=cls;parent.append(element);return element
 }
@@ -33,6 +34,7 @@ window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.return
 document.addEventListener('visibilitychange',()=>{if(document.hidden)interrupted=true})
 function start(){
  clear('PLOTWITNESS   /   REVIEWER STUDY',plan.title)
+ if(practice)put(body,'p','Practice only. No result file will be created.')
  put(body,'p',`Review ${plan.tasks.length} proposed answers. Accept only if the answer is correct and the line it cites supports it. Otherwise reject it. Any advice shown is simulated.`)
  put(body,'p','This page records decisions, confidence, elapsed time, interruptions and a random session code. Progress stays in memory. You can stop and discard it. No results are sent automatically.')
  const label=put(body,'label','Assignment   '),choose=put(label,'select')
@@ -82,6 +84,12 @@ function trial(){
 }
 function finish(){
  clear('COMPLETE','Review complete')
+ if(practice){
+   record=null;dirty=false
+   put(body,'p','Practice complete. The test responses have been discarded.')
+   button(actions,'Try again',start,true)
+   return
+ }
  put(body,'p','Save your result and follow the study instructions for returning it. No answers have been uploaded.')
  button(actions,'Save result',()=>{
    const a=document.createElement('a')

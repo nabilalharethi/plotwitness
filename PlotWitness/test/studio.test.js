@@ -9,6 +9,7 @@ import {
   fromCounts,
   example,
   ranks,
+  highlights,
   kinds,
   styles,
 } from '../research/studio/data.js'
@@ -181,4 +182,21 @@ test('Trial denominators and group counts survive aggregation. Reject repeats, r
   assert.throws(() => analyze(plan, revision, sessions), /order/)
   sessions[0].trials.pop()
   assert.throws(() => analyze(plan, revision, sessions), /incomplete/)
+})
+
+test('Highlights identify ties and the range includes intermediate columns', () => {
+  const p = mapTable(
+    csv('group,jan,feb,mar\nOne,1,1,2\nTwo,3,3,4\nThree,1,8,1'),
+    0,
+    [1, 2, 3],
+  )
+  assert.deepEqual(highlights(p.rows), [
+    { label: 'Largest increase', row: 'One', count: 2 },
+    { label: 'Widest range', row: 'Three', count: 1 },
+  ])
+  assert.match(
+    figure({ ...p, kind: 'rank', focus: 'One' }).svg,
+    /joint rank 2 in jan to rank 2 in mar/,
+  )
+  assert.deepEqual(highlights([{ name: 'No change', v: [3, 3] }]), [])
 })

@@ -404,18 +404,43 @@ export function figure(p) {
   }
   const chosen = rows.find((r) => r.name === focus)
   if (chosen) {
-    ruleAt(y)
-    y += 29
+    // Keep the focus linked to the active scales in both the editor and exports.
     const msg =
       chosen.name +
       '    /    ' +
       chosen.v.map(fmt).join('  →  ') +
       '    /    Change ' +
       sign(delta(chosen))
-    for (const s of wrap(msg, 58)) {
-      T(40, y, s, 17, ink, 'start', 600)
-      y += 24
+    const lines = wrap(msg, 55)
+    const h = lines.length * 24 + 24
+    rect(40, y, 1040, h, tint, 3)
+    rect(40, y, 5, h, color(chosen))
+    for (const [i, s] of lines.entries())
+      T(60, y + 30 + i * 24, s, 17, ink, 'start', 600)
+    y += h
+    if (kind === 'rank') {
+      const place = (j) => {
+        const rank = ranks(rows, j, low).get(chosen.name).rank
+        const tied = rows.filter((r) => r.v[j] === chosen.v[j]).length > 1
+        return (tied ? 'joint ' : '') + 'rank ' + rank
+      }
+      const text =
+        chosen.name +
+        ' went from ' +
+        place(0) +
+        ' in ' +
+        columns[0] +
+        ' to ' +
+        place(m - 1) +
+        ' in ' +
+        last(columns) +
+        '.'
+      for (const s of wrap(text, 66)) {
+        T(40, y + 21, s, 15, ink)
+        y += 21
+      }
     }
+    y += 7
   }
   for (const s of wrap(explanation, 70)) {
     T(40, y + 15, s, 14, muted)

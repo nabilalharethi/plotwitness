@@ -246,3 +246,20 @@ export function fromCounts(x) {
     note: 'Each person saw each question once. The two values for a question come from different groups of reviewers.',
   })
 }
+
+// Ties keep input order. Show the tie count in the menu before a selection.
+export function highlights(rows) {
+  const change = (r) => r.v.at(-1) - r.v[0]
+  const choices = []
+  for (const [label, score] of [
+    ['Largest increase', change],
+    ['Largest decrease', (r) => -change(r)],
+    ['Widest range', (r) => Math.max(...r.v) - Math.min(...r.v)],
+  ]) {
+    const best = Math.max(...rows.map(score))
+    if (best <= 0) continue
+    const tied = rows.filter((r) => score(r) === best)
+    choices.push({ label, row: tied[0].name, count: tied.length })
+  }
+  return choices
+}

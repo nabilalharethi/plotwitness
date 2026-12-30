@@ -1,4 +1,12 @@
-import { clean, csv, example, mapTable, numeric, fromCounts } from './data.js'
+import {
+  clean,
+  csv,
+  example,
+  mapTable,
+  numeric,
+  fromCounts,
+  highlights,
+} from './data.js'
 import { esc, figure, fmt } from './figure.js'
 import { setup } from './builder.js'
 
@@ -107,10 +115,25 @@ function setProject(next) {
     p = next
     figureDirty = false
     if ($('load').open) $('load').close()
-    $('focus').replaceChildren(
-      new Option('All rows', ''),
-      ...p.rows.map((r) => new Option(r.name, r.name)),
-    )
+    const shortcuts = document.createElement('optgroup')
+    shortcuts.label = 'Find a pattern'
+    for (const { label, row, count } of highlights(p.rows)) {
+      const o = new Option(
+        label +
+          ' · ' +
+          row +
+          (count > 1 ? ' (first of ' + count + ' tied)' : ''),
+        '',
+      )
+      o.dataset.target = row
+      shortcuts.append(o)
+    }
+    const names = document.createElement('optgroup')
+    names.label = 'Choose a row'
+    names.append(...p.rows.map((r) => new Option(r.name, r.name)))
+    $('focus').replaceChildren(new Option('All rows', ''))
+    if (shortcuts.children.length) $('focus').append(shortcuts)
+    $('focus').append(names)
     fields.forEach((k) => ($(k).value = p[k]))
     $('table').innerHTML =
       '<table><thead><tr><th>Label</th>' +
@@ -144,7 +167,11 @@ for (const k of ['kind', 'style'])
   for (const b of document.querySelectorAll('[data-' + k + ']'))
     b.onclick = () => edit(k, b.dataset[k])
 for (const k of fields) $(k).oninput = () => edit(k, $(k).value)
-$('focus').onchange = () => edit('focus', $('focus').value)
+$('focus').onchange = () =>
+  edit(
+    'focus',
+    $('focus').selectedOptions[0].dataset.target ?? $('focus').value,
+  )
 $('low').onchange = () => edit('low', $('low').value === 'true')
 $('art').onclick = $('table').onclick = (e) => {
   const g = e.target.closest('[data-row]')
