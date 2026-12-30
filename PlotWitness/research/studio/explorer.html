@@ -1,0 +1,29 @@
+<dialog id="explorer" aria-labelledby="patternHeading">
+<div class="patternTop"><div><h1 id="patternHeading">Pattern explorer</h1><span id="patternInfo"></span></div><button data-cancel aria-label="Close pattern explorer">Close</button></div>
+<div id="patternBody">
+<div class="topicPanel">
+<h2>Compare by</h2>
+<div id="patternTypes"></div>
+<p id="patternSize"></p>
+<p>Analysis runs in this browser on the plotted values. For grouped imports, each mean counts as one row.</p>
+</div>
+<div class="patternSheet">
+<div id="noFinding" hidden><h2>No comparison stands out</h2><p id="noReason"></p><p>A heatmap will show all values on a common scale. Check the original table before drawing conclusions.</p></div>
+<div id="patternContent">
+<div class="choiceRow"><label><span id="inspectLabel"></span><select id="inspectRow"></select></label><span id="patternPosition"></span></div>
+<div aria-live="polite" aria-atomic="true"><div id="patternMethod"></div>
+<h2 id="patternTitle"></h2><p id="patternCaption"></p><p id="modelHint" hidden>Higher scores mean fewer splits were needed to separate a row. Check the original values before treating it as unusual.</p></div>
+<div class="profileChart">
+<div class="plotKey"><span><i></i><strong id="selectedName"></strong></span><span id="medianKey"><i></i>Median</span><span><i></i>Other rows</span></div>
+<div id="evidencePlot" tabindex="0" role="region" aria-label="Comparison by measure"></div>
+</div>
+<p id="sensitivity"></p>
+<div id="recommendation"><div><small>Recommended view</small><h3 id="recommendName"></h3></div><p id="reason"></p></div>
+<details id="auditScores"><summary>Check the method and all rows</summary>
+<p id="technique"></p><div id="refits"></div>
+<p>Values below are unrounded. Choose any row to inspect it. Ties appear in input order.</p>
+<div id="allScores" tabindex="0" role="region" aria-label="All rows and comparison scores"></div></details>
+</div></div></div>
+<div class="patternBottom"><label class="check" id="copyPattern"><input type="checkbox" id="useText"><span id="captionAction"></span></label>
+<button id="applyView" class="primary">Use view</button></div>
+</dialog>

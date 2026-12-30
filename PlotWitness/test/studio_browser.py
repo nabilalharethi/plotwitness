@@ -49,7 +49,7 @@ def exports(page, tmp):
     page.select_option("#focus", label="Largest increase · West")
     expect(page.locator("#focus")).to_have_value("West")
     page.select_option("#focus", value="")
-    page.locator("summary").click()
+    page.locator("#numbers summary").click()
     page.click("#table [data-row='1']")
     expect(page.locator("#chartStatus")).to_contain_text(
         "West  ·  -1 → 8", use_inner_text=False

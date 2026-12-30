@@ -8,6 +8,7 @@ import {
   highlights,
 } from './data.js'
 import { esc, figure, fmt } from './figure.js'
+import { explorer } from './explorer.js'
 import { setup } from './builder.js'
 
 const $ = (id) => document.getElementById(id)
@@ -110,8 +111,41 @@ function draw() {
   for (const b of $('table').querySelectorAll('button'))
     b.setAttribute('aria-pressed', p.rows[b.dataset.row].name === p.focus)
 }
+let previous
+function endSuggestion() {
+  previous = null
+  $('undoBar').hidden = true
+}
+const showPatterns = explorer({
+  project: () => p,
+  apply: (next) => {
+    previous = { p, figureDirty }
+    p = { ...p, ...next }
+    $('note').value = p.note
+    figureDirty = true
+    draw()
+    notify()
+    $('applied').textContent =
+      (p.focus ? 'Highlighted ' + p.focus : 'Showing all rows') +
+      (next.note ? ' · Caption updated' : '')
+    $('undoBar').hidden = false
+    $('undoPattern').focus({ preventScroll: true })
+    $('undoBar').scrollIntoView({ block: 'nearest' })
+  },
+})
+$('undoPattern').onclick = () => {
+  if (!previous) return
+  p = previous.p
+  figureDirty = previous.figureDirty
+  $('note').value = p.note
+  endSuggestion()
+  draw()
+  notify()
+  $('findPatterns').focus()
+}
 function setProject(next) {
   const apply = () => {
+    endSuggestion()
     p = next
     figureDirty = false
     if ($('load').open) $('load').close()
@@ -158,6 +192,7 @@ function setProject(next) {
   else apply()
 }
 function edit(k, v) {
+  endSuggestion()
   p[k] = v
   figureDirty = true
   draw()
@@ -193,6 +228,7 @@ $('demo').onchange = safe(() => {
 })
 $('project').onclick = safe(() => {
   download('figure.json', JSON.stringify(clean(p), null, 2), 'application/json')
+  endSuggestion()
   figureDirty = false
   notify()
 })
@@ -343,3 +379,4 @@ setup({
 })
 setProject(example(models['mT0-small'], 'mT0-small'))
 if (location.hash === '#study') showStudy(true)
+if (location.hash === '#patterns') showPatterns()
