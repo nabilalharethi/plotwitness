@@ -1,3 +1,4 @@
+import { explorer } from './explorer.js'
 import { clean, kinds } from './data.js'
 import { figure, names } from './figure.js'
 const p = clean(JSON.parse(document.getElementById('payload').textContent))
@@ -36,6 +37,20 @@ art.onclick = (e) => {
     p.focus = p.focus === name ? '' : name
     draw()
   }
+}
+const start = { kind: p.kind, focus: p.focus, note: p.note }
+explorer({
+  project: () => p,
+  apply: (next) => {
+    Object.assign(p, next)
+    draw()
+  },
+})
+document.querySelector('#explorer [data-cancel]').onclick = () =>
+  document.getElementById('explorer').close()
+document.getElementById('resetShare').onclick = () => {
+  Object.assign(p, start)
+  draw()
 }
 document.title = p.title || 'PlotWitness'
 draw()

@@ -8,6 +8,38 @@ In the default mT0-small example, the model got 17 of 64 Arabic questions right 
 
 These are [recorded predictions](../examples/order/) on different arrangements of the same four answer options. The 16 languages share translated items. The four layouts have no time dimension. This example does not establish a general ranking of language ability. Use [Answer Atlas](ATLAS.md) to trace individual questions behind the totals.
 
+## Find patterns
+
+Open the [Pattern explorer](https://nabilalharethi.github.io/plotwitness/studio.html#patterns) or select **Find patterns** after creating a figure. Each option answers a different question about your plotted rows. The model runs locally on demand. No account, external model, telemetry or network request is needed.
+
+| Question | How the rows are ordered | Suggested view |
+| --- | --- | --- |
+| Which profiles are easier to separate? | Descending isolation score across numeric measures | Heatmap |
+| What did the endpoints hide? | Largest distance above both endpoints or below both endpoints among the middle values | Small multiples |
+| Whose position changed most? | Absolute difference between first and last rank, respecting your ranking direction | Rank paths |
+| Which endpoints differ most? | Absolute difference between the last and first values | Change plot |
+
+Choose any row from the menu. Each strip uses the same horizontal scale. A green point marks the selection. The hollow diamond marks the median in value comparisons. In the rank comparison, rank 1 is at the left. Multiple rows can share a value or rank. Use **Check the method and all rows** for unrounded numbers, input values, ties and the model sensitivity table. Selecting a row in that table updates the comparison.
+
+The first row shown is a starting point for inspection. Ties use input order. For tied middle extremes the first one is shown. Disabled comparisons state why they are unavailable. A flat table offers a heatmap with no highlighted row. The three calculated comparisons use plain arithmetic. The suggestion rules above and caption templates are fixed. Only the unusual-profile calculation fits a machine learning model.
+
+**Use view** applies the chart and highlight. The caption changes only if you select the checkbox. **Undo** restores your previous figure until your next figure edit or project save. Close the explorer to leave your work untouched. Saved projects recompute the analysis when opened. Interactive HTML exports include the explorer and plotted data. Readers can use **Reset figure** to restore your original view. SVG and PNG are static.
+
+### Reproduce a sensitivity check
+
+1. Keep the default mT0-small example. Select **Unusual profiles**. Swedish has the highest isolation score (0.5524). The median score for the 16 languages is 0.4792.
+2. The four Swedish counts are 12, 13, 18 and 18. The first is five below the median for that layout. Open **Check the method and all rows**.
+3. Removing layouts 1, 2, 3 and 4 individually gives isolation ranks 9, 3, 2 and 1 for Swedish. The top position depends on which columns are included. These are ranks of model scores, separate from the ranks of correct answers.
+4. Choose **Hidden peaks and dips**. Two rows tie at a distance of five. French, the first tied row in file order, drops to 11 between endpoints of 16 and 19. Apply **Small multiples** to compare the middle layouts.
+
+### Model and limitations
+
+The implementation follows Liu, Ting and Zhou, [Isolation Forest](https://cs.nju.edu.cn/zhouzh/zhouzh.files/publication/icdm08b.pdf), ICDM 2008. Studio uses all plotted rows in each of 256 trees, a fixed seed (0x5eed0421), and a height limit of ceil(log2 n). At each node it randomly selects a varying numeric column and splits within its local range. The expected remaining path length for an unsplit group of size m is c(m) = 2 times the sum of 1/k for k from 2 through m. The score is 2 raised to the negative mean corrected path length divided by c(n). Duplicate profiles share a score. Identical profiles throughout a refit receive the neutral score 0.5.
+
+The model option requires at least eight plotted rows and four distinct profiles. Those are display safeguards chosen for this prototype. The sensitivity check refits once per omitted measure. A tied first place does not count as an outright first. The same seed helps reproduce a comparison, but changing the set or order of columns can change the partitions. Scores are relative to the selected data. They cannot establish an error, a cause or statistical significance. Analyze comparable rows and measures with common units. Use the original measurements for inference. If repeated labels were averaged, every resulting row counts once regardless of group size.
+
+Grouping suggestions by question draws on [Foresight, Recommending Visual Insights](https://arxiv.org/abs/1707.03877). The research question for this prototype is whether showing evidence and sensitivity helps readers challenge an automated suggestion. The software tests check calculations and interaction. A user study is still needed to evaluate that question.
+
 ## Make your own figure
 
 1. Select **Open data**. Choose a CSV or TSV file, or paste spreadsheet cells including column names and select **Read table**. Try the fictional data below.

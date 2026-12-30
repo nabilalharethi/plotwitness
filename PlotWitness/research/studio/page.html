@@ -9,7 +9,7 @@
 <div class="flex end"><span id="privacy">Local only</span><button id="help">Guide</button><button id="close" hidden>Close</button></div></header>
 <noscript>Enable JavaScript to design your figure.</noscript>
 <section id="studio">
-<div class="bar"><button id="open" class="primary">Open data</button><select id="demo" aria-label="Example data"><option value="">Examples</option><option>mT0-small</option><option>mT0-base</option><option value="pilot">Simulated review</option></select><span id="size"></span>
+<div class="bar"><button id="open" class="primary">Open data</button><select id="demo" aria-label="Example data"><option value="">Examples</option><option>mT0-small</option><option>mT0-base</option><option value="pilot">Simulated review</option></select><button id="findPatterns" aria-haspopup="dialog"><svg width="20" height="19" viewBox="0 0 22 21" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="9" cy="9" r="7.5"/><path d="M14.4 14.4L20 20M5 11l3-4 3 3 2-4"/></svg>Find patterns</button><span id="size"></span>
 <div class="flex end"><button id="project">Save project</button><button class="primary" id="export">Export figure ↓</button></div></div>
 <main><aside>
 <h2>Chart type</h2>
@@ -28,6 +28,7 @@
 <label>Source<input id="source" maxlength="90" placeholder="Dataset or citation"></label>
 </aside>
 <div id="canvas"><div class="viewer">
+<div id="undoBar" hidden><span id="applied" role="status"></span><button id="undoPattern">Undo</button></div>
 <div class="row"><span id="chartStatus" role="status"></span><button id="fit">Actual size</button></div>
 <div id="scroll"><div id="art"></div></div>
 <details id="numbers"><summary>Read exact values and select a row</summary><div id="table"></div></details>
@@ -69,10 +70,13 @@
 <p id="mappingInfo"></p><button id="make" class="primary">Create figure</button></div><p id="loadError" role="alert"></p></dialog>
 <dialog id="save"><div class="row"><h1>Export figure</h1><button data-cancel>Close</button></div>
 <p>Export the entire figure with its caption, source and current highlight.</p>
-<div class="exports"><button id="svg"><b>SVG</b> Scalable vector figure</button><button id="png"><b>PNG</b> High-resolution image</button><button id="interactive"><b>HTML</b> Interactive offline figure with data</button></div>
+<div class="exports"><button id="svg"><b>SVG</b> Scalable vector figure</button><button id="png"><b>PNG</b> High-resolution image</button><button id="interactive"><b>HTML</b> Interactive offline figure with data and pattern explorer</button></div>
 <p>The interactive file contains all plotted values. Share only data you have permission to distribute.</p><p id="saveStatus" role="status"></p></dialog>
+<!--EXPLORER-->
 <dialog id="guide"><div class="row"><h1>Field guide</h1><button data-cancel>Close</button></div>
 <h3>Choose a question first</h3><p>Use ranks to compare position. Switch to small multiples to see values on a shared scale. The change plot compares the outer two columns. The heatmap uses one color scale for the entire table.</p>
+<h3>Find a pattern</h3><p>Choose <b>Find patterns</b> to compare rows. Unusual profiles uses an Isolation Forest with at least eight rows and four distinct profiles. It ranks rows by how easily they separate. Treat the results as leads to inspect. The other comparisons use direct calculations. Check ties and exact values under <b>Check the method and all rows</b>.</p>
+<p>Select a measure of interest and a row. Apply the suggested view, optionally use its summary as a caption, or close without editing. Undo is available until your next figure edit or save.</p>
 <h3>Bring your data</h3><p>Choose <b>Open data</b>. Load a CSV or paste cells from a spreadsheet. Use one label column and 2–8 numeric measures in the same unit, in the order you want to read them. Rearrange columns in your spreadsheet first. Use up to 40 distinct labels. Empty values need review and are never silently set to zero.</p>
 <h3>Prepare for publication</h3><p>Select a mark to highlight a series. Use Highlight to find the largest increase, decrease or range. If several rows tie, the menu identifies the first one in input order. Check exact numbers below the figure. Add the source and unit, then export. To continue editing later, save a project. Reloading clears unsaved work.</p>
 <h3>Run a study</h3><p>Label two presentations, edit one pair of tasks at a time and inspect both previews. Save the private design with its answer key. Export only the study HTML for reviewers. Try study runs a practice session without saving results. Test with fictional responses first and arrange informed consent and retention separately.</p>
