@@ -5,7 +5,10 @@ import { ranks } from './data.js'
 export const trees = 256
 export function isolationScores(values) {
   const n = values.length
-  if (n < 2) return values.map(() => 0.5)
+  // Unsplit identical profiles have h(x) = c(n), exactly. Avoid accumulating
+  // floating point noise over repeated identical leaves or assigning a winner.
+  if (n < 2 || values.every((row) => row.every((x, j) => x === values[0][j])))
+    return values.map(() => 0.5)
   const limit = Math.ceil(Math.log2(n))
   const cost = [0, 0]
   for (let k = 2; k <= n; k++) cost[k] = cost[k - 1] + 2 / k
