@@ -238,16 +238,54 @@ copyFileSync(
   output + '/study.pdf',
 )
 copyFileSync('lab/manual.html', output + '/guide.html')
+const atlasDataSet = atlasData(read)
 const draw = await bundle('research/atlas/draw.js')
 const atlasViewer = read('research/atlas/page.html')
   .replace('/*STYLE*/', () => read('research/atlas/style.css'))
   .replace('/*PAYLOAD*/', () =>
-    JSON.stringify(atlasData(read)).replaceAll('<', '\\u003c'),
+    JSON.stringify(atlasDataSet).replaceAll('<', '\\u003c'),
   )
   .replace('/*DRAW*/', () => draw.outputFiles[0].text)
 save(output + '/atlas.html', atlasViewer)
+const studioJS = await bundle('research/studio/app.js')
+const shareJS = await bundle('research/studio/interactive.js')
+const share = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline';connect-src 'none';base-uri 'none';form-action 'none'"><title>PlotWitness figure</title>
+<style>body{background:#e2e8e9;max-width:1120px;margin:12px auto;font:15px Arial}nav{display:flex;flex-wrap:wrap;gap:6px;padding:12px}button,select{background:white;border:1px solid #87969a;border-radius:4px;padding:8px;cursor:pointer}button[aria-pressed=true]{background:#00675e;color:white}main{overflow:auto}svg{width:100%;height:auto;min-width:680px}g[data-row]{cursor:pointer}</style></head>
+<body><nav></nav><main></main><script type="application/json" id="payload">/*FIGURE*/</script><script>${shareJS.outputFiles[0].text}</script></body></html>`
+const models = {}
+for (const [name, rows] of Object.entries(atlasDataSet.models)) {
+  models[name] = atlasDataSet.languages.map((lang) => {
+    const group = rows.filter((row) => row[0] === lang)
+    return {
+      name: lang,
+      v: [3, 4, 5, 6].map(
+        (j) => group.filter((row) => row[j] === row[2]).length,
+      ),
+    }
+  })
+}
+const studioViewer = read('research/studio/page.html')
+  .replace('/*STYLE*/', () => read('research/studio/style.css'))
+  .replace('/*PAYLOAD*/', () =>
+    JSON.stringify({
+      models,
+      counts: atlasDataSet.example,
+      bank: JSON.parse(read('python/plotwitness/study.json')),
+      runner: read('research/studio/runner.html'),
+      share,
+    }).replaceAll('<', '\\u003c'),
+  )
+  .replace('/*MAIN*/', () => studioJS.outputFiles[0].text)
+save(output + '/studio.html', studioViewer)
 const page = desktop({
-  data: { samples, credits, historyViewer, factsViewer, atlasViewer },
+  data: {
+    samples,
+    credits,
+    historyViewer,
+    factsViewer,
+    atlasViewer,
+    studioViewer,
+  },
   worker: worker.outputFiles[0].text,
   github,
   guide,
@@ -270,6 +308,7 @@ if (hosted) {
     'guide.html',
     'same-score.html',
     'atlas.html',
+    'studio.html',
   ]
     .map((t) => '<url><loc>' + base + t + '</loc></url>')
     .join('')

@@ -34,3 +34,6 @@ sessions/
 # Built from source by npm run build and published by Pages.
 /site/index.html
 /site/atlas.html
+/site/studio.html
+PlotWitness-result-*.json
+PlotWitness-design-*.json
