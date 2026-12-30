@@ -4,22 +4,23 @@
 <meta name="description" content="Test two Altair charts with dropdown filters in Python. Export Vega-Lite JSON, compare all four views and reproduce an AND versus OR error.">
 <!--CANONICAL-->
 <style>
-:root{font:16px/1.55 Tahoma,Arial,sans-serif;background:#007e7b;color:#161616}
-body{max-width:850px;margin:20px auto;background:#d4d0c8;padding:5px;box-shadow:inset 2px 2px white,inset -2px -2px #383838}
-main{background:white;padding:clamp(12px,4vw,36px);margin:5px 2px 2px;border:2px inset #eee}
-nav{display:flex;justify-content:space-between;background:linear-gradient(to right,#0a246a,#36759e);padding:4px 10px}
-nav a{color:white;text-decoration:none}
+:root{font:15px/1.5 "Segoe UI",Arial,system-ui,sans-serif;background:#f3f5f7;color:#1e3042}
+body{max-width:900px;margin:0 auto 20px}
+main{background:white;padding:clamp(14px,3vw,24px);border:1px solid #cdd5dc;border-radius:3px;overflow-wrap:anywhere}
+nav{display:flex;justify-content:space-between;padding:12px 0;font-size:14px}
+nav a{text-decoration:none}
 nav a:hover{text-decoration:underline}
-h1,h2{color:#082d73;line-height:1.2}
-h1{font-size:clamp(24px,4vw,31px);margin:0 0 15px}
-h2{font-size:20px;margin-top:30px;border-bottom:1px solid #bbb;padding-bottom:5px}
-a{color:#00349c;font-weight:bold}
-pre{background:#f7f7f7;color:#152959;overflow:auto;padding:14px;border:2px inset #ddd;font:14px/1.5 Consolas,monospace}
-td,th{padding:5px;text-align:left;border:1px solid #bbb}
-table{width:100%;border-collapse:collapse;font-size:14px}
-th{background:#d4d0c8}
-.note{padding:10px 12px;background:#ffffdf;border:1px solid #78785c}
-@media(max-width:860px){body{margin:0}}
+h1,h2{line-height:1.32}
+h1{font-size:20px;margin:0 0 12px}
+h2{font-size:17px;margin-top:22px;border-bottom:1px solid #cdd5dc;padding-bottom:5px}
+a{color:#224f77;font-weight:600}
+pre{background:#f6f8fa;color:#1e3042;overflow:auto;padding:12px;border:1px solid #d5dee5;font:14px/1.5 Consolas,monospace}
+td,th{padding:6px 9px;text-align:left;border-bottom:1px solid #d5dee5}
+table{width:100%;border:1px solid #cdd5dc;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+th{background:#f1f4f6}
+.note{padding:10px 12px;background:#eff4f9;border-inline-start:3px solid #224f77}
+@media(max-width:930px){body{margin:0 10px}}
+@media(max-width:490px){td,th{padding:5px 3px;font-size:13px}}
 @media print{body,main{background:white;border:0;box-shadow:none;padding:0}nav{display:none}pre{white-space:pre-wrap}}
 </style></head>
 <body><nav><a href="index.html">← PlotWitness</a><!--REPO--></nav>
