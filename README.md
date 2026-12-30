@@ -6,7 +6,15 @@ PlotWitness is an independent research project by [Nabil Al-Harethi](https://git
 
 Imagine asking an AI when a talk begins. It says **11:15**, which is correct. But the sentence it cites says the doors open at **09:30**. PlotWitness puts the answer, the cited sentence and the supporting evidence side by side so you can see the mistake.
 
-[**Create a figure**](https://nabilalharethi.github.io/plotwitness/studio.html) · [Open Answer Atlas](https://nabilalharethi.github.io/plotwitness/atlas.html) · [Try the example](https://nabilalharethi.github.io/plotwitness/evidence.html) · [Compare two runs](https://nabilalharethi.github.io/plotwitness/same-score.html) · [Open the full app](https://nabilalharethi.github.io/plotwitness/) · [Download](#download)
+[**Find patterns**](https://nabilalharethi.github.io/plotwitness/studio.html#patterns) · [Create a figure](https://nabilalharethi.github.io/plotwitness/studio.html) · [Open Answer Atlas](https://nabilalharethi.github.io/plotwitness/atlas.html) · [Try the example](https://nabilalharethi.github.io/plotwitness/evidence.html) · [Compare two runs](https://nabilalharethi.github.io/plotwitness/same-score.html) · [Open the full app](https://nabilalharethi.github.io/plotwitness/) · [Download](#download)
+
+## What did the comparison miss?
+
+[Open the Pattern explorer](https://nabilalharethi.github.io/plotwitness/studio.html#patterns) and choose **Hidden peaks and dips**. In the recorded mT0-small example, the model got 16 French questions right in the first layout and 19 in the last. A comparison of those two values misses the dip to 11 in the second layout. Choose **Use small multiples** to see it alongside the other languages.
+
+[![PlotWitness highlights the Swedish row across four answer layouts. Its isolation rank falls from first to ninth when the first layout is omitted.](PlotWitness/docs/patterns.png)](https://nabilalharethi.github.io/plotwitness/studio.html#patterns)
+
+**Unusual profiles** fits a small Isolation Forest in your browser. Open **Check the method and all rows** to inspect the scores and see how the ranking changes when each measure is removed. Chart suggestions follow explicit rules. You choose which view and caption to use. [Methods, limits and a reproducible example](PlotWitness/research/STUDIO.md#find-patterns).
 
 ## Make a figure from your own data
 
