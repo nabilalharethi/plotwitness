@@ -39,6 +39,7 @@
     ['runHistory', props?.historyViewer],
     ['facts', props?.factsViewer],
     ['atlas', props?.atlasViewer],
+    ['studio', props?.studioViewer],
   ]) {
     if (lab && html) {
       $(id).onclick = () => {
@@ -58,8 +59,8 @@
         const receive = async (e) => {
           if (e.source !== frame.contentWindow) return
           if (e.data === 'pw-close-history') return dialog.close()
-          if (id !== 'facts') return
           if (e.data?.type === 'pw-dirty') unsaved = e.data.value === true
+          if (id !== 'facts') return
           if (e.data?.type !== 'pw-draft' || !e.ports[0]) return
           const reply = e.ports[0]
           try {
@@ -71,7 +72,7 @@
           }
         }
         // Escape and Close must use the same guard, including the sandbox.
-        if (id === 'facts')
+        if (id === 'facts' || id === 'studio')
           dialog.oncancel = (e) => {
             e.preventDefault()
             frame.contentWindow.postMessage('pw-request-close', '*')

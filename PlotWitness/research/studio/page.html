@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline';img-src data:;connect-src 'none';frame-src 'self';base-uri 'none';form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Figure Studio · PlotWitness</title><style>/*STYLE*/</style></head>
+<body>
+<header><div class="brand"><svg width="35" height="28" viewBox="0 0 42 32" fill="none" stroke-width="3" aria-hidden="true"><path stroke="#59e0cb" d="M1 4C17 4 24 28 41 28M1 10C17 10 24 22 41 22"/><path stroke="#ff976c" d="M1 28C17 28 24 4 41 4M1 22C17 22 24 10 41 10"/></svg> PlotWitness</div>
+<nav><button id="figTab" aria-pressed="true">Figure studio</button><button id="expTab" aria-pressed="false">Experiment builder</button></nav>
+<div class="flex end"><span id="privacy">Local only</span><button id="help">Guide</button><button id="close" hidden>Close</button></div></header>
+<noscript>Enable JavaScript to design your figure.</noscript>
+<section id="studio">
+<div class="bar"><button id="open" class="primary">Open data</button><select id="demo" aria-label="Example data"><option value="">Examples</option><option>mT0-small</option><option>mT0-base</option><option value="pilot">Simulated review</option></select><span id="size"></span>
+<div class="flex end"><button id="project">Save project</button><button class="primary" id="export">Export figure ↓</button></div></div>
+<main><aside>
+<h2>Chart type</h2>
+<div id="kinds" class="split">
+<button data-kind="rank"><svg viewBox="0 0 96 34"><path d="M3 5C25 5 25 27 48 27S72 4 93 4"/><path d="M3 28C25 28 25 4 48 4S72 27 93 27"/><path d="M3 17H93"/></svg>Rank paths</button>
+<button data-kind="panels"><svg viewBox="0 0 96 34"><path d="M5 6L20 13L38 4M54 26L70 30L91 21"/><path d="M5 20L20 24L38 29M54 4L70 11L91 8"/><path d="M47 0V34M0 17H96"/></svg>Small multiples</button>
+<button data-kind="change"><svg viewBox="0 0 96 34"><path d="M10 6H68M26 27H55"/><path d="M27 17H86"/><g fill="#007c76"><circle cx="68" cy="6" r="3.5"/><circle cx="55" cy="27" r="3.5"/></g><circle cx="27" cy="17" r="3.5" fill="#c44820"/></svg>Change plot</button>
+<button data-kind="matrix"><svg viewBox="0 0 96 34"><path style="stroke-width:9;stroke-dasharray:13 3" d="M1 5H96M1 28H96"/><path style="stroke:#70b2ab;stroke-width:9;stroke-dasharray:13 3" d="M1 16.5H96M1 28H14M49 5H62"/><path style="stroke:#c3deda;stroke-width:9;stroke-dasharray:13 3" d="M1 5H30M49 16H78M33 28H62"/></svg>Heatmap</button></div>
+<p id="why"></p><label id="orderSettings">Ranking<select id="low"><option value="false">Highest first</option><option value="true">Lowest first</option></select></label>
+<label>Highlight<select id="focus"></select></label>
+<h2>Appearance</h2>
+<div id="themes" class="flex"><button data-style="coast"><i></i>Coast</button><button data-style="dusk"><i></i>Night</button><button data-style="print"><i></i>Print</button></div>
+<label>Title<input id="title" maxlength="90"></label>
+<label>Caption<textarea id="note" rows="3" maxlength="150"></textarea></label>
+<label>Unit<input id="unit" maxlength="26" placeholder="e.g. Accuracy (%)"></label>
+<label>Source<input id="source" maxlength="90" placeholder="Dataset or citation"></label>
+</aside>
+<div id="canvas"><div class="viewer">
+<div class="row"><span id="chartStatus" role="status"></span><button id="fit">Actual size</button></div>
+<div id="scroll"><div id="art"></div></div>
+<details id="numbers"><summary>Read exact values and select a row</summary><div id="table"></div></details>
+</div></div></main></section>
+<section id="builder" hidden>
+<div class="bar"><button id="openPlan">Open design</button><button id="importTasks">Import tasks</button><button id="template">CSV template</button>
+<div class="flex end"><button id="savePlan">Save design</button><button id="preview">Try study</button><button id="publish" class="primary">Export study ↓</button></div></div>
+<main><aside>
+<h2>Study design</h2>
+<label>Study name<input id="studyName" maxlength="70"></label>
+<h3>Condition A</h3>
+<label>Label<input id="nameA" maxlength="26"></label><label>Presentation<select id="modeA"></select></label>
+<h3>Condition B</h3>
+<label>Label<input id="nameB" maxlength="26"></label><label>Presentation<select id="modeB"></select></label>
+<h2>Compare results</h2>
+<p>With the original design open, choose completed result files together. Each session contributes equally.</p>
+<button id="analyse" class="primary">Open study results</button><p id="analysisStatus" role="status"></p></aside>
+<div class="sheet">
+<div class="row"><h1>Review tasks</h1><div class="flex"><button id="add">Add pair</button><button id="remove">Remove pair</button></div></div>
+<p>Each reviewer sees both blocks, one per condition. Four possible orders rotate the blocks and the conditions.</p>
+<div id="tasks"></div><div class="row"><h3 id="current"></h3><span id="progress"></span></div>
+<div id="editor">
+<label>Question<input id="question" maxlength="160"></label>
+<div class="split"><label>Line 1<textarea rows="2" id="first" maxlength="400"></textarea></label><label>Line 2<textarea rows="2" id="second" maxlength="400"></textarea></label></div>
+<div class="split"><label>Proposed answer<input id="answer" maxlength="100"></label><label>Citation<select id="cite"><option value="1">Line 1</option><option value="2">Line 2</option></select></label>
+<label>Simulated advice<select id="advice"><option>Accept</option><option>Reject</option></select></label>
+<label>Correct decision<select id="correct"><option>Accept</option><option>Reject</option></select></label></div>
+</div>
+<div class="row"><h3>Participant preview</h3><span>Answer key excluded</span></div>
+<div class="split" id="comparison"></div><p id="audit"></p></div></main></section>
+<input type="file" id="pick" hidden>
+<dialog id="load"><div class="row"><h1>Open data</h1><button data-cancel>Cancel</button></div>
+<p>Choose a CSV, saved figure project or Atlas counts file. Files stay on this device.</p>
+<div class="flex"><button id="choose" class="primary">Choose file</button><button id="sampleCSV">Save example CSV</button></div>
+<label>Or paste a table with headers<textarea rows="5" spellcheck="false" id="paste" placeholder="Language,Before,After&#10;Swedish,12,18&#10;English,17,19"></textarea></label>
+<button id="read">Read table</button>
+<div id="mapping" hidden><label>Row label<select id="labels"></select></label><h3>Measures in column order</h3><div id="measures"></div>
+<label class="check"><input type="checkbox" id="mean">Average repeated labels</label>
+<p id="mappingInfo"></p><button id="make" class="primary">Create figure</button></div><p id="loadError" role="alert"></p></dialog>
+<dialog id="save"><div class="row"><h1>Export figure</h1><button data-cancel>Close</button></div>
+<p>Export the entire figure with its caption, source and current highlight.</p>
+<div class="exports"><button id="svg"><b>SVG</b> Scalable vector figure</button><button id="png"><b>PNG</b> High-resolution image</button><button id="interactive"><b>HTML</b> Interactive offline figure with data</button></div>
+<p>The interactive file contains all plotted values. Share only data you have permission to distribute.</p><p id="saveStatus" role="status"></p></dialog>
+<dialog id="guide"><div class="row"><h1>Field guide</h1><button data-cancel>Close</button></div>
+<h3>Choose a question first</h3><p>Use ranks to compare position. Switch to small multiples to see values on a shared scale. The change plot compares the outer two columns. The heatmap uses one color scale for the entire table.</p>
+<h3>Bring your data</h3><p>Choose <b>Open data</b>. Load a CSV or paste cells from a spreadsheet. Use one label column and 2–8 numeric measures in the same unit, in the order you want to read them. Rearrange columns in your spreadsheet first. Use up to 40 distinct labels. Empty values need review and are never silently set to zero.</p>
+<h3>Prepare for publication</h3><p>Select a mark to highlight a series. Use Highlight to find the largest increase, decrease or range. If several rows tie, the menu identifies the first one in input order. Check exact numbers below the figure. Add the source and unit, then export. To continue editing later, save a project. Reloading clears unsaved work.</p>
+<h3>Run a study</h3><p>Label two presentations, edit one pair of tasks at a time and inspect both previews. Save the private design with its answer key. Export only the study HTML for reviewers. Try study runs a practice session without saving results. Test with fictional responses first and arrange informed consent and retention separately.</p>
+<p>The participant opens the file and saves one JSON result. Reopen the unchanged design and choose <b>Open study results</b> to compare completed sessions. Keep practice and research sessions separate. The result is descriptive.</p>
+<p>Design reference · Beautiful Visualization, edited by Julie Steele and Noah Iliinsky. Chapters 4, 13 and 19.</p></dialog>
+<dialog id="runner"><div class="row"><strong>Practice session</strong><button data-cancel>End preview</button></div><div id="practice"></div></dialog>
+<dialog id="message"><div class="row"><h2 id="messageTitle"></h2><button data-cancel>Close</button></div><p id="messageBody"></p></dialog>
+<dialog id="confirm"><h2>Discard unsaved changes?</h2><p id="confirmText"></p><div class="flex"><button data-cancel>Keep editing</button><button id="discard">Discard changes</button></div></dialog>
+<script id="data" type="application/json">/*PAYLOAD*/</script>
+<script>/*MAIN*/</script></body></html>

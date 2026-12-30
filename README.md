@@ -6,7 +6,15 @@ PlotWitness is an independent research project by [Nabil Al-Harethi](https://git
 
 Imagine asking an AI when a talk begins. It says **11:15**, which is correct. But the sentence it cites says the doors open at **09:30**. PlotWitness puts the answer, the cited sentence and the supporting evidence side by side so you can see the mistake.
 
-[**Open Answer Atlas**](https://nabilalharethi.github.io/plotwitness/atlas.html) · [Try the example](https://nabilalharethi.github.io/plotwitness/evidence.html) · [Compare two runs](https://nabilalharethi.github.io/plotwitness/same-score.html) · [Open the full app](https://nabilalharethi.github.io/plotwitness/) · [Download](#download)
+[**Create a figure**](https://nabilalharethi.github.io/plotwitness/studio.html) · [Open Answer Atlas](https://nabilalharethi.github.io/plotwitness/atlas.html) · [Try the example](https://nabilalharethi.github.io/plotwitness/evidence.html) · [Compare two runs](https://nabilalharethi.github.io/plotwitness/same-score.html) · [Open the full app](https://nabilalharethi.github.io/plotwitness/) · [Download](#download)
+
+## Make a figure from your own data
+
+[![PlotWitness Figure Studio showing the Arabic series moving from joint eighth to first across four answer layouts.](PlotWitness/docs/studio.png)](https://nabilalharethi.github.io/plotwitness/studio.html)
+
+[Open Figure Studio](https://nabilalharethi.github.io/plotwitness/studio.html) and switch from **Rank paths** to **Small multiples**. Arabic and Swedish both gain six correct answers between the first and last layouts. What happens in the middle?
+
+Choose **Open data** to paste your own spreadsheet. Select a label and 2–8 measures, then choose **Create figure**. Highlight a row, add a caption and export an SVG, PNG or interactive HTML file. [See the examples and chart guide](PlotWitness/research/STUDIO.md).
 
 ## Try it in a minute
 
@@ -25,6 +33,8 @@ The demo uses 128 recorded SmolLM2 responses to four fictional questions in 16 l
 **Does highlighting a citation help people notice when the source is wrong, or could it make a misleading citation look more convincing?**
 
 I designed a [pilot study](PlotWitness/research/PROTOCOL.md) in which each person reviews eight simulated cases. Four show a highlighted citation and four show plain text. The main question is how often people correctly accept or reject an answer. You can [try the reviewer task](https://nabilalharethi.github.io/plotwitness/evidence.html#study). The study is at the planning stage. No participant results are reported.
+
+[Build your own experiment](https://nabilalharethi.github.io/plotwitness/studio.html#study) to compare two ways of presenting evidence. Edit the tasks, try a practice session and save your private design. Share the study HTML with reviewers. Open the returned results together to create a change plot. [Read the study instructions and limitations](PlotWitness/research/STUDIO.md#build-a-reviewer-experiment).
 
 The separate model experiment below examines what a single accuracy score can hide.
 

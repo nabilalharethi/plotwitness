@@ -92,6 +92,7 @@ jobs:
         env:
           PW_DISPOSABLE_TEST_PG: postgresql://atlas:local_ci_only@127.0.0.1:5432/atlas_ci
       - run: python test/atlas_browser.py
+      - run: python test/studio_browser.py
 
   build:
     needs: [checks, atlas]

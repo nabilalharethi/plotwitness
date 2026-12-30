@@ -77,7 +77,7 @@ app.whenReady().then(() => {
     const name = path.basename(item.getFilename())
     if (
       !item.getURL().startsWith('blob:') ||
-      !/^[\w. -]+\.(csv|html|json)$/i.test(name)
+      !/^[\w. -]+\.(csv|html|json|svg|png)$/i.test(name)
     ) {
       event.preventDefault()
       return
