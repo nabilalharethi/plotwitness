@@ -464,3 +464,146 @@
     font-size: 12px;
   }
 }
+
+#localBar,
+#localIntro,
+#localStatus,
+#localReview,
+.askMode,
+#askOrigin,
+#askHistory small {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+  color: var(--muted);
+}
+#localBar {
+  margin-bottom: 9px;
+}
+#localBar strong,
+#localIntro strong,
+#reviewTitle {
+  color: var(--ink);
+  font-size: 14px;
+}
+#localMode {
+  max-width: min(100%, 290px);
+}
+#localNotice,
+#localIntro p {
+  margin: 5px 0;
+}
+#localIntro,
+#localReview {
+  background: white;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+}
+#localIntro {
+  margin-bottom: 10px;
+}
+#localIntro a {
+  color: var(--accent);
+  margin-right: 12px;
+}
+#localStatus,
+#localReview {
+  margin-top: 9px;
+}
+#localStatus {
+  justify-content: space-between;
+}
+#localReview {
+  border-inline-start: 3px solid var(--accent);
+}
+#localReview .row,
+#localFields,
+#localArgs {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+#localFields {
+  margin: 8px 0;
+  align-items: flex-end;
+}
+#localReview label {
+  margin: 0;
+  color: var(--ink);
+  min-width: 0;
+  max-width: 100%;
+}
+#localArgs {
+  min-width: 0;
+  max-width: 100%;
+}
+#localScope {
+  display: flex;
+  align-items: center;
+  gap: 5px 12px;
+  flex-wrap: wrap;
+  margin: 8px 0;
+}
+#localScope label {
+  flex-direction: row;
+  align-items: center;
+  font-weight: 400;
+}
+#localScope input {
+  width: auto;
+  margin: 0;
+}
+#localHint {
+  flex: 1 1 270px;
+}
+#localHelp {
+  color: var(--accent);
+  border: 0;
+  background: transparent;
+  padding: 2px;
+  text-decoration: underline;
+}
+#askOrigin:not(:empty) {
+  margin: 0 0 6px;
+}
+#askPlan:empty {
+  display: none;
+}
+#askHistory small {
+  display: block;
+  font-size: 12px;
+  margin-top: 3px;
+}
+@media (max-width: 740px) {
+  .askBottom .askMode {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .askMode #askEngine {
+    flex: 1;
+    min-width: 120px;
+  }
+  #localBar .flex,
+  #localFields,
+  #localArgs {
+    gap: 5px;
+  }
+  #localBar strong {
+    display: none;
+  }
+  #localMode {
+    flex: 1;
+  }
+  #localReview .row {
+    align-items: baseline;
+  }
+  #localFields label {
+    flex: 1 1 104px;
+  }
+  #localArgs {
+    flex: 1 1 100%;
+  }
+}
+@media (max-height: 500px) {
+  .askBottom .askMode {
+    display: none;
+  }
+}

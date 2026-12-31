@@ -20,6 +20,8 @@ After running `npm ci` and `npm run build` in this directory, open `site/index.h
 
 [Ask the data](https://nabilalharethi.github.io/plotwitness/studio.html#ask) opens a worked example. Ask “Which row is most unusual?” and then “Without Layout 1?” to rerun the model and compare the results. Open a CSV in Studio to ask about your own rows. [Question examples and methods](research/STUDIO.md#ask-the-data)
 
+For free-form questions, [download Studio with local AI](https://nabilalharethi.github.io/plotwitness/PlotWitness-Local.zip). After a source build, run `python research/local/plotwitness_local.py`. Check the model’s proposed rows and measures before calculating. [Setup and troubleshooting](research/LOCAL.md)
+
 ## Other comparisons
 
 [Open the workspace](https://nabilalharethi.github.io/plotwitness/) · [Desktop builds](desktop/README.md) · [16 languages and answer order](docs/WORLD.md) · [Reading study](docs/QA.md) · [Altair tutorial](site/how-to-test-altair-charts.html) · [Chart benchmark](reports/benchmark.json)

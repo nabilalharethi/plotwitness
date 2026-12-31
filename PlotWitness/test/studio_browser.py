@@ -235,6 +235,10 @@ def ask_data(page, tmp):
     page.goto(STUDIO + "#ask")
     dialog = page.locator("#questions")
     expect(dialog).to_be_visible()
+    expect(page.locator("#localBar")).to_be_hidden()
+    page.click("#localHelp")
+    expect(page.locator("#localIntro")).to_contain_text("Python and Ollama")
+    page.click("#localHelp")
 
     def ask(question):
         page.fill("#askText", question)
@@ -375,6 +379,9 @@ if __name__ == "__main__":
         ask_data(page, Path(tmp))
         sandbox(page, Path(tmp))
         assert not errors, errors
+        from ollama_browser import local_browser
+
+        local_browser(browser, Path(tmp))
         browser.close()
         print(
             "Ask the data, Pattern explorer, Studio imports, figure exports, participant workflow and sandbox passed."

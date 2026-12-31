@@ -63,7 +63,7 @@ function values(p, r) {
 }
 // A session belongs to one table and rank convention. It is never put into
 // a project file, a shared figure or browser storage.
-export function questions({ project, apply, shared = false }) {
+export function questions({ project, apply, shared = false, attach }) {
   const dialog = $('questions'),
     input = $('askText')
   let history = [],
@@ -74,8 +74,14 @@ export function questions({ project, apply, shared = false }) {
     text('askError', message)
     input.setAttribute('aria-invalid', String(!!message))
   }
-  function enter(label, r, previous, example = false) {
-    const entry = { label, r, prior: previous?.r, example }
+  const analyst = attach?.({
+    project,
+    error,
+    previous: () => current.r,
+    accept: (q, r, record) => enter(q, r, current, false, record),
+  })
+  function enter(label, r, previous, example = false, record) {
+    const entry = { label, r, prior: previous?.r, example, record }
     if (!example) {
       if (!history.length && current?.example) history.push(current)
       history.push(entry)
@@ -84,6 +90,7 @@ export function questions({ project, apply, shared = false }) {
     showEntry(entry)
   }
   function submit(q) {
+    if (analyst?.submit(q)) return
     try {
       const r = ask(project(), q, current?.r)
       enter(q, r, current)
@@ -120,6 +127,7 @@ export function questions({ project, apply, shared = false }) {
     }
   }
   function showEntry(entry) {
+    analyst?.stop()
     const p = project(),
       { r, prior } = entry
     current = entry
@@ -130,6 +138,8 @@ export function questions({ project, apply, shared = false }) {
     text('askScope', r.scope)
     text('askHeadline', r.headline)
     text('askDetail', r.detail)
+    text('askOrigin', entry.record?.origin || '')
+    text('askPlan', entry.record?.plan || '')
     $('askLabels').hidden = true
     $('askHelp').setAttribute('aria-expanded', 'false')
     const changed =
@@ -203,6 +213,7 @@ export function questions({ project, apply, shared = false }) {
       const b = button(log, '', () => showEntry(h))
       item(b, 'span', h.example ? 'Example · ' + h.label : h.label)
       item(b, 'strong', h.r.headline)
+      if (h.record) item(b, 'small', h.record.origin)
       b.setAttribute('aria-pressed', String(h === entry))
     }
     $('clearQuestions').disabled = !history.length
@@ -223,6 +234,7 @@ export function questions({ project, apply, shared = false }) {
     if (r.explain) $('askAudit').scrollIntoView({ block: 'nearest' })
   }
   function reset() {
+    analyst?.reset()
     const p = project()
     history = []
     source = p.rows
@@ -240,6 +252,7 @@ export function questions({ project, apply, shared = false }) {
           const v = quote(s) + ' '
           const prefix = input.value && !input.value.endsWith(' ') ? ' ' : ''
           input.value = (input.value + prefix + v).slice(0, 240)
+          input.dispatchEvent(new Event('input'))
           input.focus()
         })
     }
@@ -279,7 +292,11 @@ export function questions({ project, apply, shared = false }) {
     e.preventDefault()
     $('askSubmit').click()
   }
-  input.oninput = () => error('')
+  input.oninput = () => {
+    analyst?.stop()
+    error('')
+  }
+  dialog.addEventListener('close', () => analyst?.stop())
   $('clearQuestions').onclick = reset
   $('askSVG').onclick = () => {
     const a = document.createElement('a')
