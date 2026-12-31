@@ -44,11 +44,16 @@ To use your own spreadsheet, close the question window, choose **Open data** and
 | Did a chart hide a peak or dip? | [Explore patterns](https://nabilalharethi.github.io/plotwitness/studio.html#patterns) |
 | Does highlighting evidence help people spot mistakes? | [Try the pilot study](https://nabilalharethi.github.io/plotwitness/evidence.html#study) or [design a study](https://nabilalharethi.github.io/plotwitness/studio.html#study) |
 
+## Larger datasets
+
+[Open Database in Answer Atlas](https://nabilalharethi.github.io/plotwitness/atlas.html#database). Compare gains and losses by language or any other group. PlotWitness Data reads large CSV files into a local SQLite database. Only the group totals and labels go into the report.
+
 ## Download
 
 | Edition | How to start |
 | --- | --- |
 | [Offline workspace](https://nabilalharethi.github.io/plotwitness/PlotWitness-Offline.zip) | Extract the ZIP and open `index.html`. No model needed. |
+| [PlotWitness Data](https://nabilalharethi.github.io/plotwitness/PlotWitness-Data.zip) | Includes an example CSV and an offline viewer. [Three steps to your first report](PlotWitness/research/data/DATA.md) |
 | [Studio with local AI](https://nabilalharethi.github.io/plotwitness/PlotWitness-Local.zip) | Extract the ZIP and follow `START.txt`. Requires Python and Ollama. [Setup guide](PlotWitness/research/LOCAL.md) |
 | [Original desktop release](https://github.com/nabilalharethi/plotwitness/releases/tag/v1.0.0) | Earlier Windows, macOS and Linux builds. These predate local AI. [Platform and signing notes](PlotWitness/desktop/README.md) |
 

@@ -1,3 +1,4 @@
+import { database } from './database.js'
 import { uncertainty } from './uncertainty.js'
 import { connectConsole } from './local.js'
 
@@ -591,6 +592,7 @@ $('counts').onclick = () =>
     JSON.stringify(stats, null, 2),
     'application/json',
   )
+database(models['mT0-small'], saveAs)
 const intervals = uncertainty(models, languages, saveAs)
 $('save').onclick = () => {
   if (screen === 'interval') return intervals.save()
@@ -660,6 +662,8 @@ function show(next) {
   $('studyTab').setAttribute('aria-pressed', next === 'study')
   $('intervalTab').setAttribute('aria-pressed', next === 'interval')
   $('interval').hidden = next !== 'interval'
+  $('databaseTab').setAttribute('aria-pressed', next === 'database')
+  $('database').hidden = next !== 'database'
   $('order').hidden = !order
   $('study').hidden = next !== 'study'
   $('save').hidden = false
@@ -674,9 +678,13 @@ function show(next) {
   } else if (next === 'interval') {
     $('foot').textContent = 'Paired outcomes · Question-level bootstrap'
     intervals.open(mode(), lang())
+  } else if (next === 'database') {
+    $('save').hidden = true
+    $('foot').textContent = 'SQLite · Aggregate reports · No uploads'
   } else study()
 }
 $('orderTab').onclick = () => show('order')
+$('databaseTab').onclick = () => show('database')
 $('intervalTab').onclick = () => show('interval')
 $('studyTab').onclick = () => show('study')
 if (window.parent !== window) {
@@ -694,7 +702,9 @@ show(
     ? 'study'
     : location.hash === '#uncertainty'
       ? 'interval'
-      : 'order',
+      : location.hash === '#database'
+        ? 'database'
+        : 'order',
 )
 let previous = 0
 window.addEventListener('resize', () => {

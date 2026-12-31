@@ -84,6 +84,20 @@ def atlas(page, tmp):
     expect(page.locator("#intervalPlot")).to_contain_text("50.39%")
     page.select_option("#intervalSource", "mT0-base")
     page.locator("#studyTab").click()
+    page.locator("#databaseTab").click()
+    expect(page.locator("#dbOverview")).to_contain_text("50.4%")
+    page.locator("#dbQuery").fill("Swedish")
+    expect(page.locator("#dbList button")).to_have_count(1)
+    page.locator("#dbList button").click()
+    expect(page.locator("#dbN")).to_contain_text("64 cases")
+    download(page, "#dbExport", tmp / "segments.json")
+    page.locator("#dbFile").set_input_files(tmp / "segments.json")
+    expect(page.locator("#dbSource")).to_contain_text("Imported summary")
+    expect(page.locator("#dbList button")).to_have_count(16)
+    page.locator("#dbFile").set_input_files({"name":"bad.json","mimeType":"application/json","buffer":b"{}"})
+    expect(page.locator("#dbAlert")).to_contain_text("Could not open")
+    expect(page.locator("#dbList button")).to_have_count(16)
+    page.locator("#studyTab").click()
     expect(page.locator("#local")).to_be_hidden()
     expect(page.locator("#source")).to_contain_text("Simulation only")
     expect(page.locator("#pairLegend b")).to_have_text(["17", "12", "19"])
@@ -91,7 +105,7 @@ def atlas(page, tmp):
     assert "SIMULATION ONLY" in figure and ET.fromstring(figure).tag.endswith("svg")
     for width in [320, 390, 768, 1024]:
         page.set_viewport_size({"width": width, "height": 900})
-        for tab in ["#orderTab", "#intervalTab", "#studyTab"]:
+        for tab in ["#orderTab", "#intervalTab", "#databaseTab", "#studyTab"]:
             page.locator(tab).click()
             assert page.evaluate(
                 "document.documentElement.scrollWidth <= innerWidth"

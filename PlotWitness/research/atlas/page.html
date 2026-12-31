@@ -12,7 +12,7 @@
 <body>
 <header><div class="wrap mast">
 <div class="brand"><svg width="16" height="17" viewBox="0 0 16 17" fill="#224f77" aria-hidden="true"><path d="M0 7h4v10H0zM6 0h4v17H6zM12 4h4v13h-4z"/></svg> PlotWitness <span>Atlas</span></div>
-<nav aria-label="Research view"><button id="orderTab" aria-pressed="true">Answer order</button><button id="intervalTab" aria-pressed="false">Uncertainty</button><button id="studyTab" aria-pressed="false">Reviewer study</button></nav>
+<nav aria-label="Research view"><button id="orderTab" aria-pressed="true">Answer order</button><button id="intervalTab" aria-pressed="false">Uncertainty</button><button id="databaseTab" aria-pressed="false">Database</button><button id="studyTab" aria-pressed="false">Reviewer study</button></nav>
 <div class="end"><button id="save"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5" aria-hidden="true"><path d="M8 1v9M4 6l4 4 4-4M2 10v4h12v-4"/></svg>Save figure</button><button id="close" hidden>Close</button></div>
 </div></header>
 <noscript>Enable JavaScript to explore the recorded answers.</noscript>
@@ -74,6 +74,35 @@
 <p>This assumes independent source questions and a fixed language mix for the recorded example. The intervals describe variation under question resampling. They do not address bias, shared passages across questions or generalization to new languages. The first and fourth layouts were chosen after looking at results. All intervals are exploratory and unadjusted for multiple comparisons.</p>
 <p>Use a UTF-8 CSV with the header <code>case,question,before,after</code>. Give each case a unique ID, repeat the same question ID for related cases and use 1 for correct and 0 for wrong. If every pair is independent, repeat its case ID in the question column. Maximum 20,000 cases, 2,000 questions and 1 MB. Imports stay in memory and exports contain aggregate counts only.</p>
 </details>
+</section>
+<section id="database" hidden>
+<div class="intro">
+<div><div class="label" id="dbSource"></div><h1>Where did the answers change?</h1>
+<p id="dbOverview" role="status"></p></div>
+<div class="controls"><button id="dbOpen">Open report</button><input id="dbFile" type="file" accept=".json,application/json" hidden>
+<button id="dbReset">Reset example</button><button id="dbExport">Save report</button></div></div>
+<p role="alert" id="dbAlert"></p>
+<div class="dbPlate">
+<div class="dbLeft">
+<div class="controls"><label>Find a segment<input id="dbQuery" type="search" placeholder="Search names"></label>
+<label>Sort by<select id="dbSort"><option value="switches">Most switches</option><option value="loss">Highest loss rate</option>
+<option value="gain">Highest gain rate</option><option value="delta">Largest increase</option><option value="n">Most cases</option></select></label></div>
+<div class="dbRow dbHead"><span>Segment</span><span>Cases</span><span>Lost ← 0 → Gained</span><span>Switched</span><span>Change</span></div>
+<div id="dbList"></div>
+<div class="row dbPager"><button id="dbPrev">Previous</button><span id="dbPage" role="status"></span><button id="dbNext">Next</button></div>
+</div>
+<section class="dbSide">
+<div class="row"><div class="label">Breakdown</div><button id="dbAll">All segments</button></div>
+<div aria-live="polite"><h2 id="dbName"></h2><p id="dbN"></p><dl id="dbDetail"></dl></div>
+<p>Orange extends left for lost answers. Green extends right for gains. Each side runs from 0 to 100% of that row. Change is the net difference in percentage points.</p>
+<p>Select a row for counts. Search filters the list only. The headline and saved report always cover all segments.</p>
+</section>
+</div>
+<details open><summary>Use a large CSV with SQLite</summary>
+<p>Extract <a href="https://nabilalharethi.github.io/plotwitness/PlotWitness-Data.zip" target="_blank" rel="noopener">PlotWitness Data</a>. Run these commands in the extracted folder with Python 3.10 or later. On Windows use <code>py</code> in place of <code>python3</code>.</p>
+<pre>python3 pairs.py load sample.csv demo
+python3 pairs.py report demo results.json</pre>
+<p>Choose <b>Open report</b> above and select results.json. Your rows and IDs stay in the local database. Reports include names and counts, which can still be sensitive. This view gives descriptive totals. For question-level intervals on smaller datasets use Uncertainty.</p></details>
 </section>
 <section id="study" hidden>
 <div class="intro"><div><div class="label">Citation highlighting · English pilot</div>

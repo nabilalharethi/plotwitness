@@ -828,3 +828,167 @@ footer {
     font-size: 20px;
   }
 }
+
+/* Reports from the local SQLite loader. */
+#dbAlert {
+  color: var(--orange);
+}
+#dbAlert:empty {
+  display: none;
+}
+#database :is(pre, #dbSource, #dbName, .dbRow b) {
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+#database pre {
+  white-space: pre-wrap;
+}
+#database .intro {
+  flex-wrap: wrap;
+}
+#database .controls {
+  max-width: 100%;
+}
+.dbPlate {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 302px;
+  border: 1px solid var(--rule);
+  background: white;
+}
+.dbLeft {
+  min-width: 0;
+}
+.dbLeft .controls,
+.dbPager,
+.dbSide {
+  padding: 14px;
+}
+.dbSide {
+  background: #f9fbfc;
+  border-left: 1px solid var(--rule);
+}
+.dbRow {
+  display: grid;
+  grid-template-columns: 1.2fr 0.72fr 2.4fr 0.7fr 0.8fr;
+  align-items: center;
+  text-align: right;
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid #e3e8ec;
+  border-radius: 0;
+  font-weight: 400;
+  padding: 8px 14px;
+  gap: 14px;
+}
+.dbHead {
+  color: var(--muted);
+  font-size: 12px;
+  background: #f0f3f6;
+  font-weight: 600;
+  border-top: 1px solid var(--rule);
+}
+.dbRow > :first-child {
+  text-align: left;
+}
+.dbRow > :nth-child(3) {
+  text-align: center;
+}
+.dbDiverge {
+  position: relative;
+  height: 14px;
+  background: linear-gradient(
+    90deg,
+    transparent calc(50% - 0.5px),
+    #8694a0 calc(50% - 0.5px),
+    #8694a0 calc(50% + 0.5px),
+    transparent calc(50% + 0.5px)
+  );
+}
+.dbDiverge i {
+  position: absolute;
+  height: 100%;
+  right: 50%;
+  background: #af5633;
+}
+.dbDiverge i + i {
+  left: 50%;
+  right: auto;
+  background: #21796f;
+}
+.dbRow[aria-pressed='true'],
+#dbAll[aria-pressed='true'] {
+  background: #e2eef8;
+  box-shadow: inset 3px 0 var(--accent);
+}
+.dbSide h2 {
+  margin-top: 22px;
+}
+.dbSide p {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 10px 0;
+}
+#dbDetail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+#dbDetail div {
+  border-top: 1px solid var(--rule);
+  padding-top: 7px;
+}
+#dbDetail dt {
+  font-size: 12px;
+  color: var(--muted);
+}
+#dbDetail dd {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 600;
+}
+@media (max-width: 980px) {
+  .dbPlate {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .dbSide {
+    border: 0;
+    border-top: 1px solid var(--rule);
+  }
+  #dbDetail {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .mast {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 650px) {
+  .dbRow {
+    gap: 7px;
+    grid-template-columns: 1fr 0.8fr 1fr 1.15fr;
+    padding: 9px;
+    font-size: 12px;
+  }
+  .dbRow > :nth-child(3) {
+    grid-column: 1/-1;
+    grid-row: 2;
+  }
+  .dbDiverge {
+    height: 9px;
+  }
+  #dbDetail {
+    grid-template-columns: 1fr 1fr;
+  }
+  .dbLeft label {
+    max-width: 100%;
+  }
+  nav {
+    gap: 6px;
+    max-width: 100%;
+    justify-content: space-between;
+  }
+  nav button {
+    min-width: 0;
+    white-space: normal;
+    font-size: 12px;
+  }
+}

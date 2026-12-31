@@ -330,6 +330,28 @@ if (hosted) {
   ])
   execFileSync(python, ['-m', 'zipfile', '-t', archive])
   console.log('Verified ' + archive)
+  const sample =
+    'case,question,before,after,segment\n' +
+    atlasDataSet.models['mT0-small']
+      .map(([language, id, key, a, , , b], i) =>
+        [i + 1, id, +(key === a), +(key === b), language].join(','),
+      )
+      .join('\n') +
+    '\n'
+  save(output + '/sample.csv', sample)
+  const dataArchive = output + '/PlotWitness-Data.zip'
+  execFileSync(python, [
+    '-m',
+    'zipfile',
+    '-c',
+    dataArchive,
+    output + '/atlas.html',
+    output + '/sample.csv',
+    'research/data/pairs.py',
+    'research/data/DATA.md',
+    'NOTICE',
+  ])
+  execFileSync(python, ['-m', 'zipfile', '-t', dataArchive])
   const urls = [
     '',
     name,
