@@ -60,6 +60,29 @@ def atlas(page, tmp):
     )
     rows = list(csv.DictReader(download(page, "#csv", tmp / "export.csv").splitlines()))
     assert len(rows) == 1024 and rows[0]["question"] == "B006"
+    page.click("#intervalTab")
+    page.select_option("#intervalSource", "mT0-small")
+    expect(page.locator("#intervalStory")).to_contain_text("64 source questions")
+    expect(page.locator("#intervalPlot")).to_contain_text("50.39%")
+    expect(page.locator("#intervalPlot svg")).to_have_count(2)
+    svg = download(page, "#save", tmp / "intervals.svg")
+    assert ET.fromstring(svg).tag.endswith("svg") and "1729" in svg
+    page.select_option("#level", label="99%")
+    page.select_option("#intervalLang", "English")
+    page.select_option("#intervalPair", "2,4")
+    expect(page.locator("#intervalStory")).to_contain_text("64 cases")
+    sample = tmp / "pairs.csv"
+    download(page, "#pairsTemplate", sample)
+    page.set_input_files("#pairsFile", sample)
+    expect(page.locator("#intervalStory")).to_contain_text("Imported pairs")
+    data = download(page, "#intervalCsv", tmp / "intervals.csv")
+    change, flips = list(csv.DictReader(data.splitlines()))
+    assert float(flips["observed"]) == 50.390625 and change["confidence_percent"] == "99"
+    sample.write_text("case,question,before,after\nid,q,0,2\n", encoding="utf-8")
+    page.set_input_files("#pairsFile", sample)
+    expect(page.locator("#intervalError")).to_contain_text("Import failed")
+    expect(page.locator("#intervalPlot")).to_contain_text("50.39%")
+    page.select_option("#intervalSource", "mT0-base")
     page.locator("#studyTab").click()
     expect(page.locator("#local")).to_be_hidden()
     expect(page.locator("#source")).to_contain_text("Simulation only")
@@ -68,7 +91,7 @@ def atlas(page, tmp):
     assert "SIMULATION ONLY" in figure and ET.fromstring(figure).tag.endswith("svg")
     for width in [320, 390, 768, 1024]:
         page.set_viewport_size({"width": width, "height": 900})
-        for tab in ["#orderTab", "#studyTab"]:
+        for tab in ["#orderTab", "#intervalTab", "#studyTab"]:
             page.locator(tab).click()
             assert page.evaluate(
                 "document.documentElement.scrollWidth <= innerWidth"

@@ -12,7 +12,7 @@
 <body>
 <header><div class="wrap mast">
 <div class="brand"><svg width="16" height="17" viewBox="0 0 16 17" fill="#224f77" aria-hidden="true"><path d="M0 7h4v10H0zM6 0h4v17H6zM12 4h4v13h-4z"/></svg> PlotWitness <span>Atlas</span></div>
-<nav aria-label="Research view"><button id="orderTab" aria-pressed="true">Answer order</button><button id="studyTab" aria-pressed="false">Reviewer study</button></nav>
+<nav aria-label="Research view"><button id="orderTab" aria-pressed="true">Answer order</button><button id="intervalTab" aria-pressed="false">Uncertainty</button><button id="studyTab" aria-pressed="false">Reviewer study</button></nav>
 <div class="end"><button id="save"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5" aria-hidden="true"><path d="M8 1v9M4 6l4 4 4-4M2 10v4h12v-4"/></svg>Save figure</button><button id="close" hidden>Close</button></div>
 </div></header>
 <noscript>Enable JavaScript to explore the recorded answers.</noscript>
@@ -49,6 +49,31 @@
 <p>The four layouts are separate evaluations, not a time series. A case can be wrong in both outer layouts even if it changes from one wrong answer to another. The middle layouts stay visible so you can see those differences in correctness.</p>
 <p>The comparison of the first and fourth layouts was selected after inspecting results. Translations are related observations. These results describe the recorded sample and do not establish overall language performance. Each CSV contains every case for the selected model and language scope, including dimmed cases.</p>
 <div id="plainData"></div></details>
+</section>
+<section id="interval" hidden>
+<div class="intro">
+<div><div class="label" id="sampleLabel"></div>
+<h1>How stable is the comparison?</h1>
+<p>Compare the change in accuracy with how often an answer switches between right and wrong.</p></div>
+<div class="controls"><button id="pairsTemplate">Example CSV</button><button id="pairsOpen">Open paired CSV</button>
+<input type="file" id="pairsFile" accept=".csv,text/csv" hidden></div></div>
+<div id="intervalBar" class="controls">
+<label>Data<select id="intervalSource"><option>mT0-small</option><option>mT0-base</option></select></label>
+<label>Language<select id="intervalLang"><option value="">All 16 languages</option></select></label>
+<label>Compare<select id="intervalPair"></select></label>
+<label>Confidence level<select id="level"><option>90%</option><option selected>95%</option><option>99%</option></select></label>
+<button id="intervalCsv">Save estimates</button></div>
+<div id="intervalError" role="alert"></div>
+<p id="intervalStory" role="status"></p>
+<div id="intervalPlot"></div>
+<div id="intervalNote"></div>
+<div id="intervalCounts"></div>
+<details><summary>Method, assumptions and CSV format</summary>
+<p>Each row pairs the same case before and after a change. Accuracy change is the number of gains minus losses divided by all cases, in percentage points. The switch rate counts gains plus losses divided by all cases.</p>
+<p>PlotWitness draws the same number of source questions with replacement 5,000 times, keeping their translations and both scores together. It recomputes both rates over the sampled cases and uses the central percentiles for each interval. Seed 1729 makes this repeatable. Each bar counts estimates in one range. The vertical line marks the observed value.</p>
+<p>This assumes independent source questions and a fixed language mix for the recorded example. The intervals describe variation under question resampling. They do not address bias, shared passages across questions or generalization to new languages. The first and fourth layouts were chosen after looking at results. All intervals are exploratory and unadjusted for multiple comparisons.</p>
+<p>Use a UTF-8 CSV with the header <code>case,question,before,after</code>. Give each case a unique ID, repeat the same question ID for related cases and use 1 for correct and 0 for wrong. If every pair is independent, repeat its case ID in the question column. Maximum 20,000 cases, 2,000 questions and 1 MB. Imports stay in memory and exports contain aggregate counts only.</p>
+</details>
 </section>
 <section id="study" hidden>
 <div class="intro"><div><div class="label">Citation highlighting · English pilot</div>

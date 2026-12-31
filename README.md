@@ -25,6 +25,8 @@ This example compares layouts 1 and 4 for mT0-small on 64 Belebele questions in 
 
 </details>
 
+[Explore uncertainty](https://nabilalharethi.github.io/plotwitness/atlas.html#uncertainty) to see how much the result varies when different questions are sampled. You can also compare two sets of your own results with a CSV.
+
 ## Ask your own question
 
 [Open Ask the data](https://nabilalharethi.github.io/plotwitness/studio.html#ask). The example asks **“Who gained the most?”** Swedish and Arabic tie at +6. Type **“What if we start at Layout 2?”** French now leads at +8. Open **Show calculation and exact values** to check the arithmetic.
