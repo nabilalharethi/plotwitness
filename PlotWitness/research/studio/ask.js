@@ -1,6 +1,7 @@
 import { answer, ask, labels } from './answer.js'
 import { answerChart } from './answer-chart.js'
 import { paired, endpoints } from './question.js'
+import { reportHTML, describePlan } from './investigation.js'
 import { names } from './figure.js'
 
 const quote = (s) => '"' + s.replaceAll('"', '""') + '"'
@@ -126,11 +127,51 @@ export function questions({ project, apply, shared = false, attach }) {
       button(el, q, () => submit(q))
     }
   }
+  function showResearch(p, entry) {
+    const run = entry.record?.run
+    const box = $('researchNote'),
+      list = $('researchEvidence')
+    box.hidden = !run
+    list.replaceChildren()
+    $('saveResearch').onclick = null
+    if (!run) {
+      text('researchQuestion', '')
+      text('researchSummary', '')
+      return
+    }
+    text('researchQuestion', run.question)
+    text('researchSummary', run.summary)
+    for (const [index, result] of run.results.entries()) {
+      const el = button(list, '', () => {
+        showEntry({
+          ...entry,
+          r: result,
+          record: { ...entry.record, plan: describePlan(p, result.plan) },
+        })
+        $('askAudit').open = true
+        $('askSummary').scrollIntoView({ block: 'nearest' })
+        list.children[index].focus({ preventScroll: true })
+      })
+      item(el, 'span', '[' + (index + 1) + '] ' + describePlan(p, result.plan))
+      item(el, 'strong', result.headline)
+      el.setAttribute('aria-pressed', String(result === entry.r))
+    }
+    $('saveResearch').onclick = () => {
+      const a = document.createElement('a')
+      a.href = URL.createObjectURL(
+        new Blob([reportHTML(p, run)], { type: 'text/html;charset=utf-8' }),
+      )
+      a.download = 'PlotWitness-research-note.html'
+      a.click()
+      setTimeout(() => URL.revokeObjectURL(a.href), 30000)
+    }
+  }
   function showEntry(entry) {
     analyst?.stop()
     const p = project(),
       { r, prior } = entry
     current = entry
+    showResearch(p, entry)
     error('')
     input.value = ''
     const op = r.plan.op
@@ -214,7 +255,14 @@ export function questions({ project, apply, shared = false, attach }) {
       item(b, 'span', h.example ? 'Example · ' + h.label : h.label)
       item(b, 'strong', h.r.headline)
       if (h.record) item(b, 'small', h.record.origin)
-      b.setAttribute('aria-pressed', String(h === entry))
+      b.setAttribute(
+        'aria-pressed',
+        String(
+          h === entry ||
+            (h.record?.run && h.record.run === entry.record?.run) ||
+            false,
+        ),
+      )
     }
     $('clearQuestions').disabled = !history.length
     choices(p, r)
@@ -223,7 +271,10 @@ export function questions({ project, apply, shared = false, attach }) {
       'Use the full table in ' +
       (shared ? 'the figure' : 'Studio') +
       (r.focus ? ' with ' + r.focus + ' highlighted.' : '.')
-    input.placeholder = 'Try “Why?” or “Challenge that”'
+    input.placeholder =
+      $('localMode').value === 'Investigate'
+        ? 'Ask a question and test a different assumption…'
+        : 'Try “Why?” or “Challenge that”'
     $('askScroll').scrollTop =
       log.scrollTop =
       checks.scrollTop =

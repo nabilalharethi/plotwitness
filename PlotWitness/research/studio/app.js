@@ -395,13 +395,22 @@ setProject(example(models['mT0-small'], 'mT0-small'))
 // Keep its figure and private study in memory, including any unsaved edits.
 function followSection() {
   const section = location.hash
-  if (!['', '#study', '#patterns', '#ask'].includes(section)) return
+  if (!['', '#study', '#patterns', '#ask', '#research'].includes(section))
+    return
   if (document.querySelector('dialog[open]:not(#explorer):not(#questions)'))
     return
   if ($('explorer').open && section !== '#patterns') $('explorer').close()
-  if ($('questions').open && section !== '#ask') $('questions').close()
+  const questionView = section === '#ask' || section === '#research'
+  if ($('questions').open && !questionView) $('questions').close()
   showStudy(section === '#study')
-  if (section === '#ask' && !$('questions').open) showAsk()
+  if (questionView && !$('questions').open) showAsk()
+  if (questionView && document.documentElement.dataset.planner === 'deepseek') {
+    const mode = $('localMode')
+    if (section === '#research' || mode.value === 'Investigate') {
+      mode.value = section === '#research' ? 'Investigate' : 'DeepSeek'
+      mode.dispatchEvent(new Event('change'))
+    }
+  }
   if (section === '#patterns' && !$('explorer').open) showPatterns()
 }
 window.addEventListener('hashchange', followSection)

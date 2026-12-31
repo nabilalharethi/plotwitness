@@ -8,6 +8,18 @@ In the default mT0-small example, the model got 17 of 64 Arabic questions right 
 
 These are [recorded predictions](../examples/order/) on different arrangements of the same four answer options. The 16 languages share translated items. The four layouts have no time dimension. This example does not establish a general ranking of language ability. Use [Answer Atlas](ATLAS.md) to trace individual questions behind the totals.
 
+## Research analyst
+
+Open [Research analyst](https://www.nabil.se/research/plotwitness/studio.html#research) or select it in **Question mode** in the hosted edition. Choose **Try an example plan** to work locally without contacting the provider. For the sample data, try changing the comparison from Layout 2–4 to Layout 1–4. A tie can replace a single leader.
+
+For an AI-assisted plan, type your question and select **Review**. Your current calculation, row and measure names and question are shown before sending them to DeepSeek via OrcaRouter. The current calculation supplies the baseline for follow-ups. The browser excludes prior answers and numbers. Labels may themselves contain personal information.
+
+- Review the operations and adjust the selected measures and rows. You can use two or three distinct calculations. If one fails, the complete previous result remains visible.
+- Select a numbered finding to see the chart and exact values. A follow-up question starts from the selected calculation. Reopen earlier investigations from **Questions** in the same tab.
+- The HTML research note includes the question, source description, original and final calculations, charts, results and plotted values for each measure used. Check the file before sharing. Unrelated questions and unselected numeric columns are excluded.
+
+The first finding is the main comparison. Other steps test the proposed assumptions. The count of matching leaders comes from all valid alternatives for the first operation. Ties count as matching only if the full set of leaders is the same. A change in the outcome does not establish a cause.
+
 ## Ask the data
 
 [Online Studio](https://www.nabil.se/research/plotwitness/studio.html#ask) opens the sample in DeepSeek mode. **Review** shows the fields that would be shared. **Send to DeepSeek** forwards the question, measure and row labels and previous operation through the site to OrcaRouter. Labels may identify people. Avoid sensitive data. Your cells, file, earlier questions and study records stay out of the request.

@@ -7,9 +7,11 @@ import { pathToFileURL } from 'node:url'
 export function onlineStudio(html) {
   const marker = '<html lang="en">'
   const policy = "connect-src 'none'"
+  // The embedded report template also contains an HTML root.
+  const head = html.split('</head>', 1)[0]
   if (
-    !html.includes(marker) ||
-    !html.includes(policy) ||
+    !head.includes(marker) ||
+    !head.includes(policy) ||
     !html.includes('id="localBar"')
   )
     throw Error('Run npm run build and select studio.html.')

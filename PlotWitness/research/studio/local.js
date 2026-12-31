@@ -1,3 +1,9 @@
+import {
+  investigate,
+  investigationPayload,
+  starter,
+  validateSteps,
+} from './investigation.js'
 import { answer, ask, labels } from './answer.js'
 import {
   allColumns,
@@ -71,12 +77,12 @@ function describe(p, plan) {
     .join(' · ')
 }
 
-function controls(p, proposal) {
-  const operation = $('localOp'),
-    args = $('localArgs'),
-    scope = $('localScope')
+function controls(p, proposal, group) {
+  const operation = group?.querySelector('select') || $('localOp'),
+    args = group?.querySelector('.stepArgs') || $('localArgs'),
+    scope = group?.querySelector('.stepScope') || $('localScope')
   operation.replaceChildren()
-  for (const [op, name] of Object.entries(operations))
+  for (const [op, name] of Object.entries(group ? labels : operations))
     if (op !== 'compare' || p.rows.length > 1)
       operation.add(new Option(name, op))
   operation.value = proposal.op
@@ -196,6 +202,7 @@ export function localAnalyst({ project, previous, accept, error }) {
   if (online) {
     connect.hidden = true
     mode.add(new Option('DeepSeek · online', 'DeepSeek'))
+    mode.add(new Option('Research analyst · DeepSeek', 'Investigate'))
     mode.value = 'DeepSeek'
     input.placeholder = 'Which language gained most from Layout 2 to Layout 4?'
     $('askLabels').querySelector('p').textContent =
@@ -207,6 +214,9 @@ export function localAnalyst({ project, previous, accept, error }) {
     pending = undefined
     $('localStatus').hidden = review.hidden = true
     if (online) {
+      $('researchPlan').hidden = true
+      $('researchSteps').replaceChildren()
+      $('runResearch').onclick = $('addResearchStep').onclick = null
       $('cloudCheck').hidden = true
       $('cloudFields').replaceChildren()
       $('cloudSend').onclick = null
@@ -225,16 +235,23 @@ export function localAnalyst({ project, previous, accept, error }) {
     stop()
     error('')
     if (online) {
+      const multi = mode.value === 'Investigate'
+      $('researchStarter').hidden = !multi
+      $('askTitle').textContent = multi ? 'Research analyst' : 'Ask the data'
       submit.textContent = mode.value ? 'Review' : 'Ask'
-      $('localNotice').textContent = mode.value
-        ? 'Ask in your language. Review the labels before sending. PlotWitness calculates each answer here.'
-        : 'English rules run on this device. No request goes to DeepSeek.'
+      $('localNotice').textContent = multi
+        ? 'Ask one question. Review a main calculation and up to two checks, then inspect the evidence.'
+        : mode.value
+          ? 'Ask in your language. Review the labels before sending. PlotWitness calculates each answer here.'
+          : 'English rules run on this device. No request goes to DeepSeek.'
       $('askEngine').textContent = mode.value
         ? 'DeepSeek via OrcaRouter · Free tier'
         : 'English rules'
-      input.placeholder = mode.value
-        ? 'Which language gained most from Layout 2 to Layout 4?'
-        : 'Who gained the most?'
+      input.placeholder = multi
+        ? 'Who gained most? Does it hold with a different baseline?'
+        : mode.value
+          ? 'Which language gained most from Layout 2 to Layout 4?'
+          : 'Who gained the most?'
       return
     }
     submit.textContent = mode.value ? 'Interpret' : 'Ask'
@@ -252,6 +269,25 @@ export function localAnalyst({ project, previous, accept, error }) {
   mode.onchange = change
   if (online) {
     change()
+    $('researchStarter').onclick = () => {
+      stop()
+      error('')
+      const p = project(),
+        example = starter(p)
+      input.value = example.question
+      reviewSteps(
+        p,
+        previous(),
+        example.question,
+        example.plans,
+        'Built-in example',
+      )
+    }
+    $('discardResearch').onclick = () => {
+      stop()
+      error('')
+      input.focus()
+    }
     $('cloudBack').onclick = () => {
       stop()
       input.focus()
@@ -340,8 +376,79 @@ export function localAnalyst({ project, previous, accept, error }) {
       else mode.focus()
     })
   }
+  function reviewSteps(p, prior, q, plans, source) {
+    validateSteps(plans)
+    const container = $('researchSteps')
+    const tasks = []
+    const fresh = () =>
+      project() === p &&
+      previous() === prior &&
+      input.value.trim() === q &&
+      mode.value === 'Investigate'
+    const update = () => {
+      tasks.forEach(({ box }, i) => {
+        box.querySelector('legend').textContent = i
+          ? 'Check ' + i
+          : 'Main calculation'
+        box.querySelector('button').hidden = !i || tasks.length < 3
+      })
+      $('addResearchStep').disabled = tasks.length === 3
+    }
+    function append(plan) {
+      const box = document.createElement('fieldset')
+      box.innerHTML =
+        '<legend></legend><label>Calculation<select></select></label><div class="stepArgs"></div><div class="stepScope"></div><button type="button">Remove</button>'
+      container.append(box)
+      const task = { box, read: controls(p, plan, box) }
+      tasks.push(task)
+      box.querySelector('button').onclick = () => {
+        box.remove()
+        tasks.splice(tasks.indexOf(task), 1)
+        update()
+      }
+      update()
+    }
+    plans.forEach(append)
+    $('researchOrigin').textContent = source
+    $('researchPlan').hidden = false
+    $('askExamples').hidden = true
+    $('researchTitle').focus({ preventScroll: true })
+    $('addResearchStep').onclick = () => {
+      if (tasks.length < 3)
+        append({ op: 'median', cols: allColumns(p), rows: [] })
+    }
+    $('runResearch').onclick = () => {
+      if (!fresh()) return stop()
+      try {
+        const chosen = tasks.map((t) => t.read())
+        const run = {
+          question: q,
+          source,
+          proposed: plans,
+          ...investigate(p, chosen),
+        }
+        const edited =
+          chosen.length !== plans.length ||
+          chosen.some((v, i) => !equal(v, plans[i]))
+        accept(q, run.results[0], {
+          run,
+          origin:
+            source +
+            ' · ' +
+            (edited ? 'Edited' : 'Confirmed') +
+            ' · ' +
+            chosen.length +
+            ' calculations',
+          plan: describe(p, chosen[0]),
+        })
+      } catch (e) {
+        error(e.message)
+      }
+    }
+  }
   function interpret(q) {
     const model = mode.value
+    const multi = online && model === 'Investigate'
     if (!model) return false
     stop()
     if (!q || q.length > 240) {
@@ -429,11 +536,16 @@ export function localAnalyst({ project, previous, accept, error }) {
     }
     if (online) {
       const fields = $('cloudFields')
+      const data = multi
+        ? investigationPayload(p, q, prior.plan)
+        : plannerPayload(body)
       for (const [label, value] of [
         ['Question', q],
         ['Measures', p.columns.join(' · ')],
         ['Rows', body.rows.join(' · ')],
-        ['Previous operation', body.previous],
+        multi
+          ? ['Current calculation', describe(p, prior.plan)]
+          : ['Previous operation', body.previous],
       ]) {
         const name = document.createElement('dt'),
           content = document.createElement('dd')
@@ -455,10 +567,25 @@ export function localAnalyst({ project, previous, accept, error }) {
           return stop()
         request(
           '/api/research/ai',
-          plannerPayload(body),
+          data,
           'Waiting for DeepSeek…',
-          (data) => showProposal(checkedPlan(p, data), model),
-          offerRules,
+          (result) => {
+            if (!multi) return showProposal(checkedPlan(p, result), model)
+            if (
+              !result ||
+              Object.keys(result).length !== 1 ||
+              !Array.isArray(result.plans)
+            )
+              invalid()
+            reviewSteps(
+              p,
+              prior,
+              q,
+              result.plans.map((t) => checkedPlan(p, t)),
+              'DeepSeek',
+            )
+          },
+          multi ? undefined : offerRules,
         )
       }
       return true

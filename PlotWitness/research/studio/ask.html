@@ -39,6 +39,9 @@
           <select aria-label="Question mode" id="localMode">
             <option value="">English rules</option>
           </select>
+          <button id="researchStarter" hidden type="button">
+            Try an example plan
+          </button>
           <button type="button" id="localConnect">Connect Ollama</button>
         </div>
         <p id="localNotice">
@@ -98,6 +101,27 @@
           </div>
         </div>
       </section>
+      <section id="researchPlan" hidden>
+        <div class="row">
+          <strong tabindex="-1" id="researchTitle"
+            >Review the investigation</strong
+          ><span id="researchOrigin"></span>
+        </div>
+        <p>
+          Choose your main calculation and one or two checks. All numbers are
+          computed from this table.
+        </p>
+        <div id="researchSteps"></div>
+        <div class="row">
+          <button id="addResearchStep" type="button">Add check</button>
+          <div class="flex">
+            <button id="discardResearch" type="button">Cancel</button
+            ><button type="button" class="primary" id="runResearch">
+              Run investigation
+            </button>
+          </div>
+        </div>
+      </section>
       <div id="askLabels" hidden>
         <p>
           Choose a label to insert it. Ask in English using the exact names from
@@ -110,6 +134,22 @@
       </div>
       <div id="askExamples" aria-label="Example questions" role="group"></div>
     </div>
+    <section id="researchNote" hidden>
+      <div class="row">
+        <strong id="researchQuestion"></strong
+        ><button type="button" id="saveResearch">Save research note</button>
+      </div>
+      <p id="researchSummary" role="status"></p>
+      <div
+        id="researchEvidence"
+        aria-label="Select a calculation to inspect"
+      ></div>
+      <p id="researchLimit">
+        Select a calculation to inspect the chart and source values. The HTML
+        download includes this question, plan and plotted values for the
+        measures used.
+      </p>
+    </section>
     <div class="askGrid">
       <div class="askMain">
         <div id="askSummary" role="status" aria-atomic="true">

@@ -642,3 +642,116 @@
 #localBar .flex {
   flex-wrap: wrap;
 }
+
+#researchPlan,
+#researchNote {
+  font-size: 13px;
+  background: white;
+  padding: 12px 14px;
+  margin-top: 10px;
+  border: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+#researchNote {
+  margin: 12px 18px 0;
+  border-inline-start: 3px solid var(--accent);
+}
+#researchPlan p,
+#researchNote p {
+  margin: 6px 0;
+  color: var(--muted);
+}
+#researchPlan .row,
+#researchNote .row {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+#researchQuestion {
+  font-size: 15px;
+  flex: 1 1 270px;
+}
+#researchPlan .flex {
+  flex-wrap: wrap;
+}
+#researchNote #researchSummary {
+  color: var(--ink);
+  line-height: 1.55;
+}
+#researchSteps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(224px, 100%), 1fr));
+  gap: 10px;
+  margin: 12px 0;
+}
+#researchSteps fieldset {
+  border: 1px solid var(--line);
+  min-width: 0;
+  background: #f8fafc;
+  padding: 8px 10px;
+}
+#researchSteps legend {
+  font-weight: 600;
+  color: var(--accent);
+}
+#researchSteps label {
+  display: grid;
+  gap: 4px;
+  margin: 0 0 7px;
+  min-width: 0;
+}
+#researchSteps select {
+  width: 100%;
+  max-width: 100%;
+}
+#researchSteps input {
+  width: auto;
+  margin: 0 5px 0 0;
+}
+#researchSteps .stepScope:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+}
+#researchSteps .stepScope label {
+  display: flex;
+  align-items: center;
+}
+#researchEvidence {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(224px, 100%), 1fr));
+  gap: 6px;
+  margin: 10px 0;
+}
+#researchEvidence button {
+  white-space: normal;
+  height: auto;
+  display: grid;
+  gap: 5px;
+  text-align: left;
+  align-content: start;
+  padding: 9px;
+  min-width: 0;
+  line-height: 1.3;
+}
+#researchEvidence button[aria-pressed='true'] {
+  color: var(--accent);
+  background: #edf4fa;
+  border-color: var(--accent);
+}
+#researchEvidence strong {
+  font-size: 15px;
+}
+#researchOrigin,
+#researchLimit {
+  font-size: 12px;
+  color: var(--muted);
+}
+@media (max-width: 550px) {
+  #researchNote {
+    margin: 8px 9px 0;
+    padding: 10px;
+  }
+  #researchPlan {
+    padding: 9px;
+  }
+}
