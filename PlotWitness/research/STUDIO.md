@@ -10,7 +10,13 @@ These are [recorded predictions](../examples/order/) on different arrangements o
 
 ## Ask the data
 
-The browser uses English rules by default. [Studio with local AI](LOCAL.md) adds an optional Ollama model that turns a question into an editable calculation. Check the proposed rows and measures before running it.
+[Online Studio](https://www.nabil.se/research/plotwitness/studio.html#ask) opens the sample in DeepSeek mode. **Review** shows the fields that would be shared. **Send to DeepSeek** forwards the question, measure and row labels and previous operation through the site to OrcaRouter. Labels may identify people. Avoid sensitive data. Your cells, file, earlier questions and study records stay out of the request.
+
+DeepSeek returns a proposed calculation. Check the operation, rows and measures before selecting **Calculate**. The browser computes the result and stores any corrections in the current tab. The model may misunderstand a valid question. Rejecting a plan, cancelling or hitting a usage limit leaves the last result in place. Switching tables or clearing the session resets the mode to English rules.
+
+The static edition uses English rules. Shared figures cannot contact the API. The older [offline launcher](LOCAL.md) remains available for existing installations.
+
+For a hosted build run `npm run build` in the PlotWitness directory, followed by `node scripts/online-studio.js /path/to/hosted/studio.html`. The destination directory must exist. Serve that copy with the [server handler](https://github.com/nabilalharethi/portfolio/blob/main/src/lib/research-ai.server.ts) at `/api/research/ai` on the same origin. Keep the provider key in the server environment. The build leaves the offline copy unchanged.
 
 [Open the worked example](https://nabilalharethi.github.io/plotwitness/studio.html#ask) or use **Ask the data** in Studio. Load a table first to work with your own values. The opening answer is an example calculated on the current table. For a table with no increase, it shows the largest absolute change.
 

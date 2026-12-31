@@ -4,7 +4,7 @@
 
 PlotWitness lets you compare two AI runs, trace an answer back to its source and explore your own data in a chart. The examples run in your browser without an account or installation.
 
-[**Try the interactive demo**](https://nabilalharethi.github.io/plotwitness/atlas.html) · [Ask a question](https://nabilalharethi.github.io/plotwitness/studio.html#ask) · [Download](#download)
+[**Try the interactive demo**](https://nabilalharethi.github.io/plotwitness/atlas.html) · [Ask with DeepSeek](https://www.nabil.se/research/plotwitness/studio.html#ask) · [Download](#download)
 
 ## Same score. 516 different outcomes.
 
@@ -29,11 +29,19 @@ This example compares layouts 1 and 4 for mT0-small on 64 Belebele questions in 
 
 ## Ask your own question
 
-[Open Ask the data](https://nabilalharethi.github.io/plotwitness/studio.html#ask). The example asks **“Who gained the most?”** Swedish and Arabic tie at +6. Type **“What if we start at Layout 2?”** French now leads at +8. Open **Show calculation and exact values** to check the arithmetic.
+[Ask with DeepSeek](https://www.nabil.se/research/plotwitness/studio.html#ask) in the online studio. Try this in English or Swedish.
 
-To use your own spreadsheet, close the question window, choose **Open data** and paste your table. You can save the chart as an image or share an interactive HTML figure.
+> Which language gained the most from Layout 2 to Layout 4?
+>
+> Vilket språk ökade mest från Layout 2 till Layout 4?
 
-**Optional local AI** lets you ask in your own words. Ollama suggests a calculation. You can correct the rows or columns before PlotWitness calculates the result and draws the chart. [Set up local AI](PlotWitness/research/LOCAL.md)
+1. Select **Review**. Check the question, table labels and previous operation. Only select **Send to DeepSeek** if you are comfortable sharing those fields via OrcaRouter.
+2. Check the proposed calculation. It should show **Largest increase** from Layout 2 to Layout 4. Correct any mistakes, then choose **Calculate**.
+3. French gained eight correct answers. Open **Show calculation and exact values** to see how 11 became 19.
+
+PlotWitness calculates from the original values in your browser. The AI proposes an operation and can misinterpret a question. Your file, numeric cells and answer history stay on your device. Labels can still be sensitive. The free service has usage limits.
+
+For a spreadsheet, close the question window, choose **Open data** and paste your table. New data resets the mode to **English rules**. Select DeepSeek again to opt in. You can also use the [offline rules](https://nabilalharethi.github.io/plotwitness/studio.html#ask) without a model.
 
 ## What else can I check?
 

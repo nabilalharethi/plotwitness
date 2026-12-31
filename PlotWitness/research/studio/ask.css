@@ -607,3 +607,38 @@
     display: none;
   }
 }
+
+#cloudCheck {
+  margin: 10px 0;
+  background: white;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--accent);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+#cloudCheck p {
+  margin: 6px 0;
+  color: var(--muted);
+}
+#cloudCheck .flex {
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+#cloudFields {
+  display: grid;
+  grid-template-columns: minmax(68px, 110px) minmax(0, 1fr);
+  gap: 5px 12px;
+  max-height: 180px;
+  overflow: auto;
+}
+#cloudFields dt {
+  font-weight: 600;
+}
+#cloudFields dd {
+  margin: 0;
+  unicode-bidi: plaintext;
+}
+#localBar .flex {
+  flex-wrap: wrap;
+}
