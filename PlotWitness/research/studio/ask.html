@@ -14,22 +14,23 @@
   <div id="askScroll">
     <div class="askForm">
       <div id="localIntro" hidden>
-        <strong>Ask in your own words with a local model</strong>
+        <strong>Ask in your own words</strong>
         <p>
-          Download the local edition and start it on your computer with Python
-          and Ollama. Pick a model, check the proposed comparison, then run it.
-          This page uses English rules only.
+          Use DeepSeek in the online studio. You can review what leaves your
+          device first. This offline copy also works with English rules or an
+          optional Python and Ollama launcher.
         </p>
         <a
-          href="https://nabilalharethi.github.io/plotwitness/PlotWitness-Local.zip"
-          download
-          >Download local Studio</a
+          href="https://www.nabil.se/research/plotwitness/studio.html#ask"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Open online Studio</a
         >
         <a
           href="https://github.com/nabilalharethi/plotwitness/blob/main/PlotWitness/research/LOCAL.md"
           target="_blank"
           rel="noopener noreferrer"
-          >Setup guide</a
+          >Offline guide</a
         >
       </div>
       <div id="localBar" hidden>
@@ -59,6 +60,20 @@
       </div>
       <div id="askError" role="alert"></div>
       <button id="localUseRules" hidden></button>
+      <section id="cloudCheck" hidden aria-labelledby="cloudTitle">
+        <strong id="cloudTitle" tabindex="-1">Review what you will send</strong>
+        <p>
+          Only these fields go through this site to DeepSeek via OrcaRouter.
+          Check for sensitive labels. The table values and history stay here.
+        </p>
+        <dl id="cloudFields"></dl>
+        <div class="flex">
+          <button type="button" id="cloudBack">Cancel</button>
+          <button type="button" id="cloudSend" class="primary">
+            Send to DeepSeek
+          </button>
+        </div>
+      </section>
       <div id="localStatus" class="flex" hidden>
         <span role="status" id="localProgress"></span>
         <button id="localCancel">Cancel</button>
@@ -166,7 +181,7 @@
         aria-expanded="false"
         aria-controls="localIntro"
       >
-        Local AI setup
+        Ask with DeepSeek
       </button>
     </div>
     <div class="flex">

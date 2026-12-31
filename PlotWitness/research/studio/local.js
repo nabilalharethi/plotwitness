@@ -151,11 +151,29 @@ function controls(p, proposal) {
   }
 }
 
+// Allowlist instead of serializing the project, data cells, token or session.
+export function plannerPayload({ question, columns, rows, previous }) {
+  return {
+    task: 'plotwitness',
+    question,
+    columns: [...columns],
+    rows: [...rows],
+    previous,
+  }
+}
+
 export function localAnalyst({ project, previous, accept, error }) {
   const token = document.querySelector(
     'meta[name="plotwitness-local"]',
   )?.content
-  if (!token || location.hostname !== '127.0.0.1' || window.top !== window) {
+  const online =
+    document.documentElement.dataset.planner === 'deepseek' &&
+    ['https:', 'http:'].includes(location.protocol) &&
+    window.top === window
+  if (
+    !online &&
+    (!token || location.hostname !== '127.0.0.1' || window.top !== window)
+  ) {
     const help = $('localHelp'),
       intro = $('localIntro')
     if (window.top === window) {
@@ -175,11 +193,24 @@ export function localAnalyst({ project, previous, accept, error }) {
     run = $('localRun'),
     submit = $('askSubmit')
   let pending
+  if (online) {
+    connect.hidden = true
+    mode.add(new Option('DeepSeek · online', 'DeepSeek'))
+    mode.value = 'DeepSeek'
+    input.placeholder = 'Which language gained most from Layout 2 to Layout 4?'
+    $('askLabels').querySelector('p').textContent =
+      'Choose a label to insert it. DeepSeek can interpret questions in different languages.'
+  }
   $('localBar').hidden = false
   function stop() {
     pending?.abort()
     pending = undefined
     $('localStatus').hidden = review.hidden = true
+    if (online) {
+      $('cloudCheck').hidden = true
+      $('cloudFields').replaceChildren()
+      $('cloudSend').onclick = null
+    }
     run.onclick = null
     $('localOp').onchange = null
     $('localArgs').replaceChildren()
@@ -193,16 +224,39 @@ export function localAnalyst({ project, previous, accept, error }) {
   function change() {
     stop()
     error('')
+    if (online) {
+      submit.textContent = mode.value ? 'Review' : 'Ask'
+      $('localNotice').textContent = mode.value
+        ? 'Ask in your language. Review the labels before sending. PlotWitness calculates each answer here.'
+        : 'English rules run on this device. No request goes to DeepSeek.'
+      $('askEngine').textContent = mode.value
+        ? 'DeepSeek via OrcaRouter · Free tier'
+        : 'English rules'
+      input.placeholder = mode.value
+        ? 'Which language gained most from Layout 2 to Layout 4?'
+        : 'Who gained the most?'
+      return
+    }
     submit.textContent = mode.value ? 'Interpret' : 'Ask'
     $('askEngine').textContent = mode.value
       ? 'Local model · Calculations by PlotWitness'
       : 'English questions · Local rules and calculations'
   }
+  let opened = false
   function reset() {
-    mode.value = ''
+    // The sample opens with DeepSeek. Changing data or clearing resets to offline rules.
+    if (!online || opened) mode.value = ''
+    opened = true
     change()
   }
   mode.onchange = change
+  if (online) {
+    change()
+    $('cloudBack').onclick = () => {
+      stop()
+      input.focus()
+    }
+  }
   $('localCancel').onclick = $('localDiscard').onclick = () => {
     stop()
     error('')
@@ -217,7 +271,10 @@ export function localAnalyst({ project, previous, accept, error }) {
     $('localStatus').hidden = false
     $('localProgress').textContent = status
     submit.disabled = connect.disabled = true
-    const timeout = setTimeout(() => controller.abort(), 115000)
+    const timeout = setTimeout(
+      () => controller.abort(),
+      online ? 28000 : 115000,
+    )
     try {
       const response = await fetch(path, {
         method: 'POST',
@@ -225,13 +282,22 @@ export function localAnalyst({ project, previous, accept, error }) {
         mode: 'same-origin',
         redirect: 'error',
         credentials: 'omit',
-        headers: { 'Content-Type': 'application/json', 'X-PlotWitness': token },
+        headers: online
+          ? { 'Content-Type': 'application/json' }
+          : { 'Content-Type': 'application/json', 'X-PlotWitness': token },
         body: JSON.stringify(data),
       })
-      const result = await response.json()
+      const result = await response.json().catch(() => {
+        throw Error('Service unavailable. Try English rules.')
+      })
       if (controller !== pending) return
       if (!response.ok)
-        throw Error(result.error || 'Reopen the page from your local launcher.')
+        throw Error(
+          result.error ||
+            (online
+              ? 'DeepSeek is unavailable. Try English rules.'
+              : 'Reopen the page from your local launcher.'),
+        )
       pending = undefined
       stop()
       try {
@@ -248,7 +314,9 @@ export function localAnalyst({ project, previous, accept, error }) {
         controller.signal.aborted
           ? 'Request timed out. Try English rules.'
           : e instanceof TypeError
-            ? 'Check the launcher window and reopen local Studio.'
+            ? online
+              ? 'Connection failed. Try English rules.'
+              : 'Check the launcher window and reopen local Studio.'
             : e.message,
       )
       onFailure?.()
@@ -358,6 +426,42 @@ export function localAnalyst({ project, previous, accept, error }) {
           error(e.message)
         }
       }
+    }
+    if (online) {
+      const fields = $('cloudFields')
+      for (const [label, value] of [
+        ['Question', q],
+        ['Measures', p.columns.join(' · ')],
+        ['Rows', body.rows.join(' · ')],
+        ['Previous operation', body.previous],
+      ]) {
+        const name = document.createElement('dt'),
+          content = document.createElement('dd')
+        name.textContent = label
+        content.textContent = value
+        fields.append(name, content)
+      }
+      $('cloudCheck').hidden = false
+      $('askExamples').hidden = true
+      $('askScroll').scrollTop = 0
+      $('cloudTitle').focus({ preventScroll: true })
+      $('cloudSend').onclick = () => {
+        if (
+          project() !== p ||
+          previous() !== prior ||
+          input.value.trim() !== q ||
+          mode.value !== model
+        )
+          return stop()
+        request(
+          '/api/research/ai',
+          plannerPayload(body),
+          'Waiting for DeepSeek…',
+          (data) => showProposal(checkedPlan(p, data), model),
+          offerRules,
+        )
+      }
+      return true
     }
     request(
       '/plan',

@@ -32,7 +32,11 @@ const actions = {
 const fields = ['title', 'note', 'source', 'unit']
 function notify() {
   const dirty = figureDirty || planDirty
-  $('privacy').textContent = dirty ? 'Unsaved edits' : 'Local only'
+  $('privacy').textContent = dirty
+    ? 'Unsaved edits'
+    : document.documentElement.dataset.planner === 'deepseek'
+      ? 'Calculations on device'
+      : 'Local only'
   if (parent !== window)
     parent.postMessage({ type: 'pw-dirty', value: dirty }, '*')
 }
