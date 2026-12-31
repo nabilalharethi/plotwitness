@@ -13,6 +13,38 @@
   </div>
   <div id="askScroll">
     <div class="askForm">
+      <div id="localIntro" hidden>
+        <strong>Ask in your own words with a local model</strong>
+        <p>
+          Download the local edition and start it on your computer with Python
+          and Ollama. Pick a model, check the proposed comparison, then run it.
+          This page uses English rules only.
+        </p>
+        <a
+          href="https://nabilalharethi.github.io/plotwitness/PlotWitness-Local.zip"
+          download
+          >Download local Studio</a
+        >
+        <a
+          href="https://github.com/nabilalharethi/plotwitness/blob/main/PlotWitness/research/LOCAL.md"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Setup guide</a
+        >
+      </div>
+      <div id="localBar" hidden>
+        <div class="flex">
+          <strong>Question mode</strong>
+          <select aria-label="Question mode" id="localMode">
+            <option value="">English rules</option>
+          </select>
+          <button type="button" id="localConnect">Connect Ollama</button>
+        </div>
+        <p id="localNotice">
+          Ollama receives your question, row and measure names and the previous
+          operation. Table values stay in this tab.
+        </p>
+      </div>
       <div id="askForm" role="group" aria-label="Ask about this table">
         <input
           id="askText"
@@ -26,6 +58,31 @@
         <button id="askSubmit" type="button" class="primary">Ask</button>
       </div>
       <div id="askError" role="alert"></div>
+      <button id="localUseRules" hidden></button>
+      <div id="localStatus" class="flex" hidden>
+        <span role="status" id="localProgress"></span>
+        <button id="localCancel">Cancel</button>
+      </div>
+      <section id="localReview" aria-labelledby="reviewTitle" hidden>
+        <div class="row">
+          <strong id="reviewTitle" tabindex="-1"
+            >Check the proposed calculation</strong
+          >
+          <span id="localTiming"></span>
+        </div>
+        <div id="localFields" class="flex">
+          <label>Calculation<select id="localOp"></select></label>
+          <div class="flex" id="localArgs"></div>
+        </div>
+        <div id="localScope" hidden></div>
+        <div class="row">
+          <span id="localHint"></span>
+          <div class="flex">
+            <button id="localDiscard">Discard</button>
+            <button id="localRun" class="primary">Calculate</button>
+          </div>
+        </div>
+      </section>
       <div id="askLabels" hidden>
         <p>
           Choose a label to insert it. Ask in English using the exact names from
@@ -45,6 +102,7 @@
             <span id="askMetric"></span><span id="askScope"></span>
           </div>
           <h2 id="askHeadline"></h2>
+          <div id="askOrigin"></div>
           <div id="askDetail"></div>
           <div id="askContrast" hidden></div>
         </div>
@@ -59,6 +117,7 @@
         </div>
         <details id="askAudit">
           <summary>Show calculation and exact values</summary>
+          <p id="askPlan"></p>
           <p id="askMethod"></p>
           <p id="askSource"></p>
           <div
@@ -97,7 +156,19 @@
     </div>
   </div>
   <div class="askBottom">
-    <span>English questions · Local rules and calculations</span>
+    <div class="flex askMode">
+      <span id="askEngine"
+        >English questions · Local rules and calculations</span
+      >
+      <button
+        id="localHelp"
+        hidden
+        aria-expanded="false"
+        aria-controls="localIntro"
+      >
+        Local AI setup
+      </button>
+    </div>
     <div class="flex">
       <button id="askSVG">Save answer SVG</button>
       <button id="askApply" class="primary">Show in Studio</button>

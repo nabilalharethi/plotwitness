@@ -18,6 +18,7 @@ export const allColumns = (p) => p.columns.map((_, i) => i)
 export const endpoints = (op) => ['gain', 'loss', 'change', 'rank'].includes(op)
 export const single = (op) => ['high', 'low'].includes(op)
 export const paired = (op) => ['compare', 'trace'].includes(op)
+export class UnsupportedAnalysis extends Error {}
 const clarify = (message) => {
   throw Error(message)
 }
@@ -125,11 +126,11 @@ export function parseQuestion(p, q, prev) {
       text,
     )
   )
-    clarify(
+    throw new UnsupportedAnalysis(
       'The table can show descriptive differences. It cannot establish causes, statistical significance or future outcomes.',
     )
   if (/%|\b(percent|percentage|relative|ratio)\b/.test(text))
-    clarify(
+    throw new UnsupportedAnalysis(
       'I can calculate changes in the original units. Ask for the largest gain or compare two rows.',
     )
   const all = allColumns(p),

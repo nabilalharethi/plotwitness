@@ -1,0 +1,35 @@
+PlotWitness 1.0.0  |  Studio with local AI
+
+Extract the entire ZIP. You need Python 3.10 or newer and Ollama.
+https://www.python.org/downloads/
+https://ollama.com/download
+
+1. Open Ollama. On Linux, start "ollama serve" if it is not already running.
+2. Open a terminal in this extracted folder. Download a model once.
+
+   ollama pull qwen2.5:1.5b
+
+3. Start PlotWitness and keep the terminal open.
+
+   Windows          py plotwitness_local.py
+   macOS or Linux   python3 plotwitness_local.py
+
+4. In the browser, choose Connect Ollama. If several models are installed,
+   choose one under Question mode. Ask this question.
+
+   Which language made the biggest leap from Layout 2 to Layout 4?
+
+5. Choose Interpret. Check for Largest increase, Layout 2 and Layout 4.
+   Correct the selections if needed. Choose Calculate. French went from
+   11 to 19. Open Show calculation and exact values to check the numbers.
+
+Press Ctrl+C in the terminal to stop PlotWitness. Opening studio.html
+directly gives you the built-in English rules without the model.
+
+The model can misunderstand a question. Your question, row and measure
+names and previous operation go to Ollama on this computer. Avoid sensitive
+labels and prompt text. Use a trusted local installation. For local-only
+Ollama mode set OLLAMA_NO_CLOUD=1 and restart Ollama.
+
+Help and troubleshooting
+https://github.com/nabilalharethi/plotwitness/blob/main/PlotWitness/research/LOCAL.md

@@ -2,6 +2,7 @@ import { atlasData } from './atlas.js'
 import { attachStudy } from '../src/study.js'
 import { desktop } from '../src/template.js'
 import { build } from 'esbuild'
+import { execFileSync } from 'node:child_process'
 import {
   readFileSync as file,
   writeFileSync as save,
@@ -314,6 +315,21 @@ const article = read('lab/tutorial.html')
   .replace('<!--REPO-->', () => github)
 save(output + '/' + name, article)
 if (hosted) {
+  // Package the exact same Studio HTML. No model weights or Python dependencies.
+  const python = process.platform === 'win32' ? 'python' : 'python3'
+  const archive = output + '/PlotWitness-Local.zip'
+  execFileSync(python, [
+    '-m',
+    'zipfile',
+    '-c',
+    archive,
+    output + '/studio.html',
+    'research/local/plotwitness_local.py',
+    'research/local/START.txt',
+    'NOTICE',
+  ])
+  execFileSync(python, ['-m', 'zipfile', '-t', archive])
+  console.log('Verified ' + archive)
   const urls = [
     '',
     name,

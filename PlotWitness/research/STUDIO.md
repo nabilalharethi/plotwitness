@@ -10,6 +10,8 @@ These are [recorded predictions](../examples/order/) on different arrangements o
 
 ## Ask the data
 
+The browser uses English rules by default. [Studio with local AI](LOCAL.md) adds an optional Ollama model that turns a question into an editable calculation. Check the proposed rows and measures before running it.
+
 [Open the worked example](https://nabilalharethi.github.io/plotwitness/studio.html#ask) or use **Ask the data** in Studio. Load a table first to work with your own values. The opening answer is an example calculated on the current table. For a table with no increase, it shows the largest absolute change.
 
 ### Try a conversation
@@ -37,7 +39,7 @@ Select a previous question to continue from it. **Compare them** works when exac
 - Calculations use the plotted JavaScript numbers. Scores and chart labels are rounded for display. Ties use unrounded scores. **Show calculation and exact values** gives the source rows and computed values. **Save answer SVG** exports the current comparison with its scope, labels, method and data source. Check the contents before sharing.
 - The full-table button applies a suggested chart type and, when possible, highlights one row. The original columns and caption stay in the editor. Use **Undo** to restore the previous figure. Ask the data is also available in newly exported interactive HTML figures.
 
-The latest 30 turns stay in memory while this table and ranking direction are active. **Clear** returns to the example. Project files and interactive exports omit the question history. They include the plotted data. No questions or table values are sent to an external service.
+The latest 30 turns stay in memory while this table and ranking direction are active. **Clear** returns to the example. Project files and interactive exports omit the question history. They include the plotted data. In English rules mode the browser handles questions itself. In local model mode the question, labels and previous operation go to Ollama on your computer.
 
 ## Find patterns
 

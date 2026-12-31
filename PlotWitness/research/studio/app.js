@@ -1,3 +1,4 @@
+import { localAnalyst } from './local.js'
 import {
   clean,
   csv,
@@ -136,6 +137,7 @@ const suggestions = {
 }
 const showPatterns = explorer(suggestions)
 const showAsk = questions({
+  attach: localAnalyst,
   project: suggestions.project,
   apply: (next) => suggestions.apply(next, 'askData'),
 })
