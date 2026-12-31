@@ -47,3 +47,21 @@ This is a single-researcher prototype. The HTTP server binds to 127.0.0.1 and do
 ### Verification
 
 Run `npm test`, then install `httpx==0.28.1` and `playwright==1.62.0` to run `python research/server/test_server.py -v` and `python test/atlas_browser.py`. The browser test uses Chrome or a Chromium executable specified by `PW_CHROMIUM`. CI runs database tests against both temporary SQLite files and a disposable PostgreSQL 16 service. The test database variable is separate from the application setting.
+
+## Compare paired outcomes with uncertainty
+
+[Open Uncertainty](https://nabilalharethi.github.io/plotwitness/atlas.html#uncertainty). Select a model, language and two layouts, or load paired observations. **Example CSV** gives you the first and fourth layouts of mT0-small across all languages. Change the confidence level to compare 90%, 95% and 99% intervals. **Save estimates** exports aggregate results, denominators, the level and the seed. **Save figure** exports both charts as one SVG.
+
+In the default comparison 258 gains cancel out 258 losses. Accuracy changes by 0 percentage points while 516 of 1,024 cases (50.39%) switch correctness. The exploratory 95% interval runs from −11.13 to +11.04 percentage points for accuracy change and from 45.02% to 55.76% for the switch rate. A wrong answer changing into another wrong answer contributes to neither count.
+
+### Import your own matched cases
+
+The CSV header must be `case,question,before,after`. Each unique case identifies one evaluation in both runs. The question ID identifies a group of related observations, such as translations of the same question. Use the same ID in both columns for independent cases. Scores are binary, with 1 for correct and 0 for wrong. Downloads exclude imported identifiers. The source remains in tab memory until you reload or replace it.
+
+### Reading the intervals
+
+The analysis uses a paired cluster bootstrap. Each draw samples as many question IDs as in the original dataset, with replacement. All cases attached to an ID travel together, including both scores. For each draw we divide the net number of gains and the number of switches by the total cases drawn. This gives case-weighted estimates even when groups differ in size. The central percentiles of 5,000 draws give each interval, with linear interpolation between adjacent order statistics. Groups are sorted by ID and the seed is 1729.
+
+This treats the source questions as independent draws from a relevant population of questions, conditional on the languages and model. Group related observations under a common ID if they share a passage or another sampling unit. The display suppresses intervals below ten groups and for a constant resampled statistic. Ten is a display safeguard and does not guarantee reliable coverage. Small samples and rare changes warrant caution. The recorded layouts were selected after inspection. These intervals are exploratory, with no adjustment for multiple comparisons.
+
+For background see MacKinnon, Nielsen and Webb on [pairs cluster bootstrapping](https://www.sciencedirect.com/science/article/pii/S0304407622000781).

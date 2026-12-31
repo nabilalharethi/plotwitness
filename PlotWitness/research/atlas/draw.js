@@ -1,3 +1,4 @@
+import { uncertainty } from './uncertainty.js'
 import { connectConsole } from './local.js'
 
 const $ = (id) => document.getElementById(id)
@@ -590,7 +591,9 @@ $('counts').onclick = () =>
     JSON.stringify(stats, null, 2),
     'application/json',
   )
+const intervals = uncertainty(models, languages, saveAs)
 $('save').onclick = () => {
+  if (screen === 'interval') return intervals.save()
   const order = screen === 'order'
   const figure = $(order ? 'streams' : 'paired')
     .querySelector('svg')
@@ -654,9 +657,11 @@ function show(next) {
   screen = next
   const order = next === 'order'
   $('orderTab').setAttribute('aria-pressed', order)
-  $('studyTab').setAttribute('aria-pressed', !order)
+  $('studyTab').setAttribute('aria-pressed', next === 'study')
+  $('intervalTab').setAttribute('aria-pressed', next === 'interval')
+  $('interval').hidden = next !== 'interval'
   $('order').hidden = !order
-  $('study').hidden = order
+  $('study').hidden = next !== 'study'
   $('save').hidden = false
   $('foot').textContent = order
     ? 'Belebele · 64 questions × 16 languages'
@@ -666,9 +671,13 @@ function show(next) {
   if (order) {
     if (!rows) loadOrder()
     else renderOrder()
+  } else if (next === 'interval') {
+    $('foot').textContent = 'Paired outcomes · Question-level bootstrap'
+    intervals.open(mode(), lang())
   } else study()
 }
 $('orderTab').onclick = () => show('order')
+$('intervalTab').onclick = () => show('interval')
 $('studyTab').onclick = () => show('study')
 if (window.parent !== window) {
   $('close').hidden = false
@@ -680,12 +689,18 @@ if (local)
     studyFocus = ''
     if (screen === 'study') study()
   })
-show(location.hash === '#study' || local ? 'study' : 'order')
+show(
+  location.hash === '#study' || local
+    ? 'study'
+    : location.hash === '#uncertainty'
+      ? 'interval'
+      : 'order',
+)
 let previous = 0
 window.addEventListener('resize', () => {
   cancelAnimationFrame(previous)
   previous = requestAnimationFrame(() => {
     if (screen === 'order') plot()
-    else if (stats?.sessions) paired()
+    else if (screen === 'study' && stats?.sessions) paired()
   })
 })

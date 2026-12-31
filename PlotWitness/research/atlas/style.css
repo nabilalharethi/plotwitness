@@ -149,7 +149,9 @@ footer,
 #source,
 .keyline {
   font:
-    600 12px/1.45 'Segoe UI', Arial, sans-serif;
+    600 12px/1.45 'Segoe UI',
+    Arial,
+    sans-serif;
   color: var(--muted);
 }
 
@@ -748,4 +750,81 @@ footer {
 }
 #trace {
   pointer-events: none;
+}
+#intervalBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 12px;
+  background: white;
+  padding: 12px 16px;
+  border: 1px solid var(--rule);
+}
+#intervalBar button {
+  margin-left: auto;
+}
+#intervalStory {
+  margin: 16px 0 9px;
+  font-weight: 600;
+  color: var(--ink);
+}
+#intervalError:not(:empty) {
+  padding: 10px 0;
+  color: var(--orange);
+}
+#intervalPlot {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+#intervalPlot article {
+  background: white;
+  padding: 16px 20px 10px;
+  border: 1px solid var(--rule);
+}
+#intervalPlot strong {
+  font-size: 27px;
+  line-height: 1.55;
+}
+#intervalPlot svg {
+  width: 100%;
+  display: block;
+  max-height: 300px;
+}
+#intervalNote,
+#intervalCounts {
+  padding: 10px 0;
+  max-width: 95ch;
+}
+#intervalCounts {
+  font-weight: 600;
+  padding-top: 0;
+}
+@media (max-width: 800px) {
+  #intervalPlot {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 500px) {
+  nav {
+    gap: 4px;
+    justify-content: space-between;
+  }
+  nav button {
+    font-size: 12px;
+  }
+  #intervalBar,
+  #intervalPlot article {
+    padding: 10px;
+  }
+  #intervalBar button {
+    margin: 0;
+  }
+  #interval .controls {
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  #intervalPlot svg text {
+    font-size: 20px;
+  }
 }
