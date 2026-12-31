@@ -4,7 +4,7 @@
 
 PlotWitness lets you compare two AI runs, trace an answer back to its source and explore your own data in a chart. The examples run in your browser without an account or installation.
 
-[**Try the interactive demo**](https://nabilalharethi.github.io/plotwitness/atlas.html) · [Ask with DeepSeek](https://www.nabil.se/research/plotwitness/studio.html#ask) · [Download](#download)
+[**Try the interactive demo**](https://nabilalharethi.github.io/plotwitness/atlas.html) · [Research analyst](https://www.nabil.se/research/plotwitness/studio.html#research) · [Download](#download)
 
 ## Same score. 516 different outcomes.
 
@@ -26,6 +26,14 @@ This example compares layouts 1 and 4 for mT0-small on 64 Belebele questions in 
 </details>
 
 [Explore uncertainty](https://nabilalharethi.github.io/plotwitness/atlas.html#uncertainty) to see how much the result varies when different questions are sampled. You can also compare two sets of your own results with a CSV.
+
+## Does the result hold if I change the starting point?
+
+[Open the research analyst](https://www.nabil.se/research/plotwitness/studio.html#research) and select **Try an example plan**. The first calculation compares Layout 2 with Layout 4. A second calculation starts at Layout 1. Review the steps and select **Run investigation**.
+
+The leader changes. French gains eight from Layout 2, while Swedish and Arabic tie at six when starting from Layout 1. Choose a numbered result to inspect the chart and source values. **Save research note** downloads the question, original plan, reviewed calculations, charts and data for the measures used as one offline HTML file.
+
+To investigate another question, type it in your language and select **Review**. Check the fields you are sharing before sending them. DeepSeek proposes two or three calculations. You can change them before running them. The chart and written findings use the values calculated by PlotWitness. These are exploratory checks.
 
 ## Ask your own question
 
